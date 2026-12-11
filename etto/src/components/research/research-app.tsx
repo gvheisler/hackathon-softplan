@@ -6,7 +6,6 @@ import { MessageSquare } from "lucide-react";
 
 import { analyzePrices, buildEtpEstimate, buildPriceMap, priceMapToCsv } from "@/core";
 import {
-  respond,
   summarize,
   type AssistantAction,
   type AssistantReply,
@@ -32,7 +31,6 @@ import { PriceReport } from "./report/price-report";
 type View = "home" | "loading" | "dash" | "empty";
 
 const PHASE_MS = 650;
-const REPLY_MS = 650;
 const SERVIDOR = "Excluído pelo servidor";
 
 const phasesFor = (dataset: ResearchDataset | null) => [
@@ -87,7 +85,6 @@ export function ResearchApp() {
   const busca = useRef<AbortController | null>(null);
   const regionIds = useRef<string[]>([]);
   const [fonte, setFonte] = useState<"pncp" | "ilustrativo" | null>(null);
-  const [chatMode, setChatMode] = useState<"ia" | "simulado" | null>(null);
   const nextId = useRef(0);
   const docRef = useRef<HTMLElement>(null);
 
@@ -226,21 +223,7 @@ export function ResearchApp() {
     }
   }
 
-  function respondMock(text: string) {
-    if (!dataset || !analysis) return;
-    const reply = respond(text, {
-      dataset,
-      analysis,
-      hasExclusions: Object.keys(exclusions).length > 0,
-    });
-    later(() => {
-      setTyping(false);
-      setMessages((m) => [...m, message("assistant", reply.text, reply)]);
-      apply(reply.actions);
-    }, REPLY_MS);
-  }
-
-  /** Chat real (/api/chat, Claude + tools) com streaming; sem chave no servidor, usa o simulado. */
+  /** Chat real (/api/chat, Claude + tools) com streaming. */
   async function send(text: string) {
     if (!dataset || !analysis) return;
     const historico = [...messages, message("user", text)];
@@ -281,12 +264,12 @@ export function ResearchApp() {
           }
         },
       );
-      if (status === "indisponivel") {
-        setChatMode("simulado");
-        return respondMock(text);
-      }
-      setChatMode("ia");
       setTyping(false);
+      if (status === "indisponivel") {
+        texto =
+          "O assistente de IA não está configurado no servidor. Coloque ANTHROPIC_API_KEY=sua-chave em etto/.env.local e reinicie o npm run dev.";
+        atualizar();
+      }
     } catch {
       setTyping(false);
       texto += `${texto ? "\n\n" : ""}Não consegui falar com o assistente agora.`;
@@ -404,7 +387,6 @@ export function ResearchApp() {
               </div>
             </main>
             <ChatPanel
-              mode={chatMode}
               messages={messages}
               typing={typing}
               hints={hints}
