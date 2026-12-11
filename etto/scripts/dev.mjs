@@ -83,31 +83,28 @@ function pythonDoSistema() {
   return null;
 }
 
-function prepararAgente() {
-  if (!existsSync(agente)) return false;
+function rodar(cmd, args) {
+  return new Promise((ok) => {
+    const f = spawn(cmd, args, { cwd: agente, stdio: ["ignore", "pipe", "pipe"] });
+    prefixar(f.stdout, "[agente]");
+    prefixar(f.stderr, "[agente]");
+    f.on("error", () => ok(false));
+    f.on("exit", (c) => ok(c === 0));
+  });
+}
+
+/** Cria o .venv e instala só o que a API precisa. Roda em paralelo ao Next. */
+async function prepararAgente() {
   if (existsSync(py) && existsSync(marcador)) return true;
-  const sistema = pythonDoSistema();
-  if (!sistema) {
-    console.warn(
-      `[agente] Python 3.11+ não encontrado (${achados.join(", ") || "nenhum Python no PATH"}): /revisar fica indisponível. Instale com: winget install -e --id Python.Python.3.12 e abra um terminal novo.`,
-    );
-    return false;
-  }
   console.log(
-    "[agente] primeira execução: criando revisa-preco/.venv e instalando dependências...",
+    "[agente] primeira execução: instalando o agente em segundo plano (~1 min). O painel já pode ser usado.",
   );
-  const passos = [
-    [sistema, ["-m", "venv", venv]],
-    [py, ["-m", "pip", "install", "-q", "-r", path.join(agente, "requirements.txt")]],
-  ];
-  for (const [cmd, args] of passos) {
-    if (existsSync(py) && cmd === sistema) continue;
-    const r = spawnSync(cmd, args, { stdio: "inherit", cwd: agente });
-    if (r.status !== 0) {
-      console.warn("[agente] falha na instalação: /revisar fica indisponível (o resto funciona).");
-      return false;
-    }
-  }
+  if (!existsSync(py) && !(await rodar(sistema, ["-m", "venv", venv]))) return false;
+  const reqs = existsSync(path.join(agente, "requirements-api.txt"))
+    ? "requirements-api.txt"
+    : "requirements.txt";
+  if (!(await rodar(py, ["-m", "pip", "install", "-q", "--disable-pip-version-check", "-r", reqs])))
+    return false;
   writeFileSync(marcador, new Date().toISOString());
   return true;
 }
@@ -128,28 +125,37 @@ function encerrar(codigo = 0) {
 process.on("SIGINT", () => encerrar(0));
 process.on("SIGTERM", () => encerrar(0));
 
-const temAgente = prepararAgente();
-if (temAgente) {
-  const filho = spawn(py, ["-m", "uvicorn", "api:app", "--port", porta], {
-    cwd: agente,
-    env: {
-      ...env,
-      LLM_MODEL: env.LLM_MODEL || env.ANTHROPIC_MODEL || "claude-sonnet-5-5",
-      PYTHONUNBUFFERED: "1",
-    },
-  });
-  prefixar(filho.stdout, "[agente]");
-  prefixar(filho.stderr, "[agente]");
-  filho.on(
-    "exit",
-    (c) => c && console.warn(`[agente] saiu com código ${c}; /revisar fica indisponível.`),
+const sistema = existsSync(agente) ? pythonDoSistema() : null;
+if (existsSync(agente) && !sistema && !existsSync(py))
+  console.warn(
+    `[agente] Python 3.11+ não encontrado (${achados.join(", ") || "nenhum Python no PATH"}): /revisar fica indisponível. Instale com: winget install -e --id Python.Python.3.12 e abra um terminal novo.`,
   );
-  filhos.push(filho);
-  if (!env.ANTHROPIC_API_KEY && !env.LLM_API_KEY)
-    console.warn(
-      "[agente] sem ANTHROPIC_API_KEY em etto/.env.local: o agente responde 'não configurado'.",
+const temAgente = existsSync(agente) && (Boolean(sistema) || existsSync(py));
+
+if (temAgente)
+  prepararAgente().then((pronto) => {
+    if (!pronto) {
+      console.warn("[agente] falha na instalação: /revisar fica indisponível (o resto funciona).");
+      return;
+    }
+    const filho = spawn(py, ["-m", "uvicorn", "api:app", "--port", porta], {
+      cwd: agente,
+      env: {
+        ...env,
+        LLM_MODEL: env.LLM_MODEL || env.ANTHROPIC_MODEL || "claude-sonnet-5-5",
+        PYTHONUNBUFFERED: "1",
+      },
+    });
+    prefixar(filho.stdout, "[agente]");
+    prefixar(filho.stderr, "[agente]");
+    filho.on(
+      "exit",
+      (c) => c && console.warn(`[agente] saiu com código ${c}; /revisar fica indisponível.`),
     );
-}
+    filhos.push(filho);
+    if (!env.ANTHROPIC_API_KEY)
+      console.warn("[agente] sem ANTHROPIC_API_KEY: o agente responde 'não configurado'.");
+  });
 
 const nextBin = createRequire(import.meta.url).resolve("next/dist/bin/next");
 const next = spawn(process.execPath, [nextBin, "dev", ...process.argv.slice(2)], {

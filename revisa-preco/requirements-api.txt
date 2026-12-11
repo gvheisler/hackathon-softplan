@@ -1,0 +1,7 @@
+anthropic
+python-dotenv
+fastapi
+uvicorn
+numpy
+pandas
+scikit-learn
