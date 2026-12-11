@@ -7,7 +7,7 @@ Agente de IA que revisa o preço de referência de notebooks **antes da publica�
 
 O agente não calcula nada por conta própria: os números e as fontes vêm das ferramentas. `verificar_numeros` marca todo valor em R$ do texto que não aparece nas saídas delas.
 
-No painel Etto, o agente atende a tela **`/revisar`**. O painel chama `POST /responder` desta API pela rota `etto/src/app/api/revisar/route.ts`.
+No painel Eto, o agente atende a tela **`/revisar`**. O painel chama `POST /responder` desta API pela rota `etto/src/app/api/revisar/route.ts`.
 
 ## Configuração
 

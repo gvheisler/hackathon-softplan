@@ -2,9 +2,11 @@ import type Anthropic from "@anthropic-ai/sdk";
 import type { DatabaseSync } from "node:sqlite";
 
 import { analyzePrices } from "../../core/analysis.ts";
+import { avaliarPrecoReferencia } from "../../core/referencia.ts";
 import type { PriceAnalysis } from "../../core/types.ts";
 import { ConsultaInvalidaError, pesquisarPrecos, type ResultadoPesquisa } from "../pesquisa.ts";
 import type { PncpSource } from "../types.ts";
+import { chamarFerramentaPython } from "./agente-python.ts";
 
 /**
  * Tools do chat. As de dados rodam no servidor sobre o core determinístico;
@@ -121,6 +123,44 @@ export const TOOLS: Anthropic.Beta.BetaTool[] = [
       additionalProperties: false,
     },
     strict: true,
+  },
+  {
+    name: "avaliar_preco_referencia",
+    description:
+      "Compara um preço de referência informado pelo servidor (valor unitário em reais) com os preços válidos " +
+      "da pesquisa aberta na tela, já com as exclusões. Devolve status (acima, abaixo, coerente ou dados " +
+      "insuficientes), nível (alerta_forte, revisar, ok), mediana, faixa Q1–Q3, limites do IQR e a diferença " +
+      "para a mediana em %. Use sempre que o usuário informar um preço para conferir.",
+    input_schema: {
+      type: "object",
+      properties: {
+        preco: { type: "number", description: "Preço unitário de referência em reais, ex.: 4500." },
+      },
+      required: ["preco"],
+      additionalProperties: false,
+    },
+    strict: true,
+  },
+  {
+    name: "buscar_normas",
+    description:
+      "Busca trechos da Lei 14.133/2021, da IN SEGES/ME 65/2021, das IN 58/2022 e 81/2022, do Decreto " +
+      "Municipal 24.954/2023 e do Edital PE 459/2026 de Florianópolis, divididos por artigo. Devolve fonte, " +
+      'referência (ex.: "art. 23"), url e texto. Use sempre que a resposta citar base legal.',
+    input_schema: {
+      type: "object",
+      properties: {
+        pergunta: {
+          type: "string",
+          description:
+            "Tema ou artigo procurado, ex.: 'pesquisa de preços contratações similares' ou 'art. 23'.",
+        },
+      },
+      required: ["pergunta"],
+      additionalProperties: false,
+    },
+    strict: true,
+    eager_input_streaming: true,
   },
 ];
 
@@ -302,6 +342,34 @@ export async function executarTool(
       if (aba !== "etp" && aba !== "mapa")
         return { conteudo: { erro: "aba inválida" }, erro: true };
       return { conteudo: { ok: true }, acao: { type: "tab", tab: aba } };
+    }
+
+    case "avaliar_preco_referencia": {
+      const preco = typeof entrada.preco === "number" ? entrada.preco : Number.NaN;
+      if (!Number.isFinite(preco) || preco <= 0)
+        return { conteudo: { erro: "preço de referência inválido" }, erro: true };
+      const pesquisa = await pesquisaDaTela(deps);
+      if (!pesquisa) return semTela;
+      const analise = analyzePrices(pesquisa.fontes, {
+        unidade: pesquisa.unidade,
+        exclusoesServidor: deps.contexto.exclusoes ?? {},
+      });
+      return {
+        conteudo: {
+          item: pesquisa.titulo,
+          ...avaliarPrecoReferencia(preco, analise),
+          fontes: analise.validos
+            .slice(0, 5)
+            .map((f) => f.url)
+            .filter(Boolean),
+        },
+      };
+    }
+
+    case "buscar_normas": {
+      const pergunta = typeof entrada.pergunta === "string" ? entrada.pergunta.trim() : "";
+      if (!pergunta) return { conteudo: { erro: "pergunta vazia" }, erro: true };
+      return chamarFerramentaPython("buscar_normas", { pergunta, k: 5 });
     }
 
     default:

@@ -279,7 +279,7 @@ export function PriceReport({
       </section>
 
       <footer className="mt-8 border-t border-[#e5e7eb] pt-2 text-[9.5px] text-[#64748b]">
-        Gerado pelo Etto em {formatDate(hoje)} às {hora(geradoEm)} a partir de dados públicos do
+        Gerado pelo Eto em {formatDate(hoje)} às {hora(geradoEm)} a partir de dados públicos do
         PNCP. Os valores são calculados por regra fixa a partir das fontes listadas; nenhum número é
         produzido por inteligência artificial. Confira as fontes antes de juntar ao processo.
       </footer>

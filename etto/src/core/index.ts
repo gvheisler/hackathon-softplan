@@ -6,3 +6,4 @@ export * from "./spec.ts";
 export * from "./matching.ts";
 export * from "./janela.ts";
 export * from "./classificacao.ts";
+export * from "./referencia.ts";
