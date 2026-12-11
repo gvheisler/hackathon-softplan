@@ -8,6 +8,7 @@ import {
   respond,
   summarize,
   type AssistantAction,
+  type AssistantReply,
   type DocumentTab,
 } from "@/lib/research/assistant";
 import { findDataset, type ResearchDataset } from "@/lib/research/datasets";
@@ -15,7 +16,7 @@ import { statusById } from "@/lib/research/status";
 import { downloadText } from "@/lib/download";
 
 import { AppHeader } from "./app-header";
-import { ChatPanel, type ChatMessage } from "./chat-panel";
+import { ChatPanel, type ChatAction, type ChatMessage } from "./chat-panel";
 import { DocumentPanel } from "./dashboard/document-panel";
 import { KpiGrid } from "./dashboard/kpi-grid";
 import { PriceDistribution } from "./dashboard/price-distribution";
@@ -37,6 +38,22 @@ const phasesFor = (dataset: ResearchDataset | null) => [
   "Verificando a equivalência dos itens",
   "Obtendo os preços homologados",
 ];
+
+const TAB_LABEL: Record<DocumentTab, string> = {
+  etp: "Estimativa do ETP",
+  mapa: "Mapa de preços",
+};
+
+const clock = () => new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+
+/** Primeira ação relevante da resposta vira o chip exibido no chat. */
+function chipFor(actions: AssistantAction[]): ChatAction | undefined {
+  const a = actions[0];
+  if (!a) return undefined;
+  if (a.type === "exclude") return { kind: "filter", label: `Filtro: região ${a.region}` };
+  if (a.type === "reset") return { kind: "reset", label: "Exclusões desfeitas" };
+  return { kind: "tab", label: `Aba: ${TAB_LABEL[a.tab]}`, tab: a.tab };
+}
 
 const slug = (s: string) =>
   s
@@ -70,10 +87,18 @@ export function ResearchApp() {
     timers.current.forEach(clearTimeout);
     timers.current = [];
   };
-  const message = (role: ChatMessage["role"], text: string): ChatMessage => ({
+  const message = (
+    role: ChatMessage["role"],
+    text: string,
+    reply?: Omit<AssistantReply, "text">,
+  ): ChatMessage => ({
     id: nextId.current++,
     role,
     text,
+    time: clock(),
+    items: reply?.items,
+    note: reply?.note,
+    action: reply ? chipFor(reply.actions) : undefined,
   });
 
   const analysis = useMemo(
@@ -174,7 +199,7 @@ export function ResearchApp() {
     });
     later(() => {
       setTyping(false);
-      setMessages((m) => [...m, message("assistant", reply.text)]);
+      setMessages((m) => [...m, message("assistant", reply.text, reply)]);
       apply(reply.actions);
     }, REPLY_MS);
   }
@@ -202,7 +227,16 @@ export function ResearchApp() {
     downloadText(`mapa-de-precos-${slug(dataset.titulo)}.csv`, priceMapToCsv(rows), "text/csv");
   }
 
+  function undoFilter() {
+    if (typing) return;
+    send("Desfazer as exclusões");
+  }
+
   const hasExclusions = Object.keys(exclusions).length > 0;
+  // Só o filtro mais recente, e enquanto houver região ativa, oferece "Desfazer".
+  const undoableId = region
+    ? ([...messages].reverse().find((m) => m.action?.kind === "filter")?.id ?? null)
+    : null;
   const hints = [
     hasExclusions ? "Desfazer as exclusões" : "Somente região Sul",
     "Por que houve exclusões?",
@@ -254,7 +288,15 @@ export function ResearchApp() {
               </a>
             </div>
           </main>
-          <ChatPanel messages={messages} typing={typing} hints={hints} onSend={send} />
+          <ChatPanel
+            messages={messages}
+            typing={typing}
+            hints={hints}
+            undoableId={undoableId}
+            onSend={send}
+            onUndo={undoFilter}
+            onOpenTab={focusDocument}
+          />
         </div>
       ) : null}
     </div>
