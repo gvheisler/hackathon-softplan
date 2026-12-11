@@ -18,9 +18,12 @@ interface Corpo {
 /**
  * POST /api/chat  { messages: [{ role, text }], contexto: { consulta, exclusoes } }
  * Resposta: NDJSON (application/x-ndjson), um EventoChat por linha.
- * 503 quando não há chave da Anthropic: o front cai no assistente simulado.
+ * 503 quando não há chave da Anthropic: o front mostra como configurar.
  */
 export async function POST(request: NextRequest) {
+  // LLM_API_KEY é o nome usado pelo agente Python (revisa-preco/.env); vale para os dois.
+  if (!process.env.ANTHROPIC_API_KEY && process.env.LLM_API_KEY)
+    process.env.ANTHROPIC_API_KEY = process.env.LLM_API_KEY;
   if (!process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN)
     return NextResponse.json({ erro: "Chat sem credencial da Anthropic." }, { status: 503 });
 
