@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Check, Search } from "lucide-react";
+import { median } from "@/core";
 
 import { Badge } from "@/components/ui/badge";
 import { usePrefersReducedMotion } from "@/hooks/use-prefers-reduced-motion";
@@ -21,12 +22,6 @@ const DONE_AT = 74;
 const STATIC_FRAME = 100;
 
 const SKELETON_WIDTHS = ["62%", "54%", "66%", "58%", "50%", "60%"];
-
-function median(sorted: number[]) {
-  const n = sorted.length;
-  if (!n) return 0;
-  return n % 2 ? sorted[(n - 1) / 2] : (sorted[n / 2 - 1] + sorted[n / 2]) / 2;
-}
 
 function useDemoClock() {
   const ref = useRef<HTMLDivElement>(null);
