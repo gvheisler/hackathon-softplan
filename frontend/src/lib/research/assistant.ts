@@ -1,4 +1,9 @@
-import { describeExclusion, formatCurrency, type PriceAnalysis } from "@/core";
+import {
+  describeExclusion,
+  formatCurrency,
+  type ExclusionReason,
+  type PriceAnalysis,
+} from "@/core";
 
 import { REGIONS, type ResearchDataset } from "./datasets";
 
@@ -8,15 +13,27 @@ import { REGIONS, type ResearchDataset } from "./datasets";
  * mantendo o mesmo contrato de ações.
  */
 export type AssistantAction =
-  | { type: "exclude"; ids: string[]; justificativa: string; region: string }
+  /** `region` só quando a exclusão é um filtro por região (vira chip com "Desfazer"). */
+  | { type: "exclude"; ids: string[]; justificativa: string; region?: string }
   | { type: "reset" }
   | { type: "tab"; tab: DocumentTab };
 
 export type DocumentTab = "etp" | "mapa";
 
+/** Linha estruturada de uma resposta (ex.: um preço desconsiderado e o motivo). */
+export interface ReplyItem {
+  title: string;
+  value: string;
+  detail: string;
+  tone: ExclusionReason["tipo"];
+}
+
 export interface AssistantReply {
   text: string;
   actions: AssistantAction[];
+  items?: ReplyItem[];
+  /** Observação curta exibida abaixo dos itens. */
+  note?: string;
 }
 
 interface Context {
@@ -100,14 +117,20 @@ export function respond(input: string, ctx: Context): AssistantReply {
     if (!analysis.desconsiderados.length) {
       return { text: "Nenhum preço foi desconsiderado nesta pesquisa.", actions: [] };
     }
-    const linhas = analysis.desconsiderados.map(
-      ({ fonte, motivo }) =>
-        `• ${fonte.orgao}, ${formatCurrency(fonte.valorUnitario)}: ${describeExclusion(motivo)}.`,
-    );
-    const limites = analysis.limites
-      ? `\n\nO intervalo de Tukey desta pesquisa vai de ${formatCurrency(Math.max(analysis.limites.inferior, 0))} a ${formatCurrency(analysis.limites.superior)}.`
-      : "";
-    return { text: `Foram desconsiderados:\n${linhas.join("\n")}${limites}`, actions: [] };
+    const total = analysis.desconsiderados.length;
+    return {
+      text: `${total === 1 ? "Foi desconsiderado 1 preço" : `Foram desconsiderados ${total} preços`}:`,
+      items: analysis.desconsiderados.map(({ fonte, motivo }) => ({
+        title: fonte.orgao,
+        value: formatCurrency(fonte.valorUnitario),
+        detail: describeExclusion(motivo),
+        tone: motivo.tipo,
+      })),
+      note: analysis.limites
+        ? `Intervalo de Tukey: ${formatCurrency(Math.max(analysis.limites.inferior, 0))} a ${formatCurrency(analysis.limites.superior)}.`
+        : undefined,
+      actions: [],
+    };
   }
 
   if (has(text, /\betp\b/, /redig/, /estimativa/, /\btexto\b/)) {

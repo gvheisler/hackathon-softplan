@@ -23,14 +23,20 @@ content/             textos e dados ilustrativos
 config/site.ts       nome, rota do protótipo e campos a preencher (time, caso)
 core/                regra de negócio em TypeScript puro, sem dependência do Next:
                      mediana, quartis (método do Excel), cerca de Tukey, análise da pesquisa,
-                     texto do ETP e mapa de preços (CSV), sempre por template
+                     texto do ETP e mapa de preços (CSV), sempre por template;
+                     parser de spec de computador, equivalência, janela de 12 meses
+server/              backend (Node, sem Next): base SQLite, cliente do PNCP, coleta,
+                     pesquisa (cache-aside) e o loop do chat com Claude
+app/api/             rotas /api/pesquisa, /api/chat e /api/coleta
 ```
+
+Fora de `src`: `prompts/system.md` (system prompt do chat), `data/seed/` (base inicial versionada), `scripts/coletar.ts` (refresh manual).
 
 `src/core` não importa nada do Next: pode ser movido para `backend/` sem alterações quando houver um serviço próprio.
 
 ## Rodando local
 
-Requer Node.js 20.9+ (os testes usam Node 22.18+).
+Requer Node.js 22.18+ (`node:sqlite` e TypeScript nativo nos testes e scripts).
 
 ```bash
 cd frontend
@@ -40,14 +46,46 @@ npm run dev
 
 Abra http://localhost:3000.
 
-| Script (em `frontend/`) | O que faz                        |
-| ----------------------- | -------------------------------- |
-| `npm run dev`           | servidor de desenvolvimento      |
-| `npm run build`         | build de produção                |
-| `npm test`              | testes de `src/core` (node:test) |
-| `npm run typecheck`     | TypeScript                       |
-| `npm run lint`          | ESLint                           |
-| `npm run format`        | Prettier                         |
+| Script (em `frontend/`) | O que faz                                       |
+| ----------------------- | ----------------------------------------------- |
+| `npm run dev`           | servidor de desenvolvimento                     |
+| `npm run build`         | build de produção                               |
+| `npm test`              | testes de `src/core` e `src/server` (node:test) |
+| `npm run coleta`        | refresh da base a partir do PNCP                |
+| `npm run typecheck`     | TypeScript                                      |
+| `npm run lint`          | ESLint                                          |
+| `npm run format`        | Prettier                                        |
+
+## Backend de preços
+
+Nicho do MVP: **computadores** (notebook, desktop, all-in-one e chromebook, cada um numa categoria separada). O usuário digita **um** produto com a especificação, sem quantidade: `computador i3 16gb`, `notebook i5 16gb ssd 512`.
+
+```
+consulta ──► parseSpec (categoria, CPU, geração, RAM, armazenamento, tela)
+         ──► base local (SQLite): preços válidos da categoria, resultado nos últimos 12 meses
+         ──► compararSpec: exata (tudo confirmado) | parcial (descrição omite algo) | incompatível
+         ──► poucos preços exatos?  sim → coleta no PNCP agora (prazo 20 s), grava, relê
+                                    base velha (> 24 h)? → responde já e atualiza depois (after())
+         ──► analyzePrices (Tukey, mín. 3) ──► resposta no formato do dashboard
+```
+
+- **Janela**: só resultados com data entre hoje − 12 meses e hoje (IN SEGES 65/2021, art. 5º, II). Data futura (erro de cadastro no PNCP) não entra.
+- **Equivalência**: campos que o usuário pediu precisam bater; os que ele não pediu não restringem. Com menos de 3 exatos, entram os parciais e a resposta avisa.
+- **Ruído**: acessório, serviço, móvel, peça e "compatível com notebook" no meio da descrição são descartados e ficam gravados com o motivo.
+- **Duplicatas** (republicação, ata repetida): mesmo fornecedor + órgão + descrição + valor; fica a mais recente.
+- **Coleta incremental**: busca editais por termo (mais recentes primeiro), pula compras varridas há menos de 7 dias, uma coleta por categoria por vez.
+
+| Rota                                  | O que faz                                                                                        |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `GET /api/pesquisa?q=...`             | pesquisa; `offline=1` usa só a base local; 422 se a consulta não for de computador               |
+| `POST /api/chat`                      | chat com Claude (tool use + streaming NDJSON); 503 sem chave, e a tela usa o assistente simulado |
+| `GET /api/coleta[?categoria=desktop]` | refresh periódico; exige `Authorization: Bearer $CRON_SECRET`                                    |
+
+A base sobe sozinha na primeira consulta a partir de `data/seed/precos-pncp.json.gz` (preços reais do PNCP). Para atualizar à mão: `npm run coleta -- --categoria desktop --paginas 40 --prazo-min 10`. SQLite é do protótipo: o repositório (`src/server/repositorio.ts`) é a fronteira para trocar por Postgres.
+
+### Chat
+
+`/api/chat` usa o Claude (`ANTHROPIC_MODEL`, padrão `claude-sonnet-5-5`) com as tools de `src/server/chat/tools.ts`: `pesquisar_precos`, `analisar_pesquisa_atual` e as ações na tela `desconsiderar_precos`, `restaurar_precos`, `abrir_documento`. O modelo nunca calcula: os números vêm das tools. O system prompt fica em `frontend/prompts/system.md` (placeholder; os comentários HTML não vão para o modelo). Variáveis em `frontend/.env.example`.
 
 ## Deploy na Vercel
 
@@ -68,4 +106,5 @@ Para adicionar componentes do shadcn: `cd frontend && npx shadcn@latest add <com
 ## Pendências de conteúdo
 
 - `frontend/src/config/site.ts`: nomes do time e resumo do caso real.
-- `/pesquisa`: protótipo visual com dados ilustrativos (notebook, papel A4, pneu). Próximo passo: cliente do PNCP em `core/`, rota `/api/chat` (LLM com tools) e endpoint MCP, mantendo o contrato de ações de `lib/research/assistant.ts`.
+- `/pesquisa`: busca e chat ligados nas rotas reais; se a API falhar, a busca cai nos dados ilustrativos e o chat no assistente simulado.
+- Próximos passos: system prompt final, tool `consultar_norma`, servidor MCP (stdio) reaproveitando `src/server`, cron diário de `/api/coleta`.
