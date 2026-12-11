@@ -1,0 +1,3387 @@
+EDITAL DE PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS Nº 459/2026
+
+                           RESUMO DO EDITAL
+
+Objeto: Registro de preços para aquisição de computadores, notebooks e
+periféricos.
+Valor: R$ 21.346.759,85 (vinte e um milhões trezentos e quarenta e seis mil
+setecentos e cinquenta e nove reais e oitenta e cinco centavos)
+Início do recebimento das propostas: 19/11/2026 às 18h. (horário de
+Brasília/DF)
+Data da sessão pública: 03/12/2026 às 11h. (horário de Brasília/DF)
+Endereço Eletrônico: https://wbc.pmf.sc.gov.br/
+
+   Julgamento      Registro de Preços       Amostra            Prova de
+                                                               Conceito
+
+   Menor preço            Sim                 Não                 Não
+     unitário
+
+            DOCUMENTOS DE HABILITAÇÃO (Conforme ITEM 9)
+
+CND Federal                             Contrato Social
+CND Estadual                            Certidão Simplificada
+CND Municipal                           Certidão de Falência
+CND FGTS                                Balanço Patrimonial 2 últimos anos
+CND Trabalhista
+
+    Licitação        Cota reservada       Pedido de           Impugnação
+    Exclusiva           ME/EPP          esclarecimento
+     ME/EPP
+
+      Sim                 Sim            Até 30/11/2026      Até 30/11/2026
+
+                         OBSERVAÇÕES GERAIS
+
+   ●​ A disputa dar-se-á pelo modo ABERTO E FECHADO
+   ●​ Não anexe nenhum documento no sistema, sob pena de
+      desclassificação.
+   ●​ Os documentos de proposta e habilitação devem ser inseridos em até 02
+      (duas) horas após a solicitação do Pregoeiro, dentro do Portal wbc.
+
+
+
+
+                                  floripa.sc.gov.br                          1 de 69
+                         PREFEITURA MUNICIPAL DE FLORIANÓPOLIS
+
+
+              EDITAL DE PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS
+                                    Nº 459/SMLCP/SULIC/2026
+
+
+Torna-se público que a Secretaria Municipal de Licitações, Contratos e Parcerias,
+sediada na Rua Conselheiro Mafra, 656, sala 501, Centro, Florianópolis/SC, CEP
+88010-914, realizará licitação para registro de preços, na modalidade PREGÃO, na
+forma ELETRÔNICA, nos termos da Lei nº 14.133, de 2021, do decreto Municipal
+24.954 de 2023, e demais legislação aplicáveis e, ainda, de acordo com as
+condições estabelecidas neste Edital.
+
+1.​     DAS DISPOSIÇÕES PRELIMINARES
+
+1.1.​   O Pregão será realizado em sessão pública, por meio da utilização de recursos de
+tecnologia da informação - INTERNET, utilizando-se, para tanto, métodos de autenticação
+de acesso e recursos de criptografia, garantindo segurança em todas as fases do
+certame.
+
+1.2.​   Os trabalhos serão conduzidos por servidor público, denominado PREGOEIRO,
+mediante a inserção e monitoramento de dados gerados ou transferidos para o aplicativo
+Bolsa Eletrônica de Compras, constante da página eletrônica do Município de
+Florianópolis, qual seja: https://wbc.pmf.sc.gov.br/
+
+2.​     DO OBJETO
+
+2.1.​   O presente pregão eletrônico tem como objeto o Registro de Preços para
+aquisição de estação de trabalho completa, acessórios de proteção elétrica e peças
+de reposição (hardware), periféricos e computadores tipo notebook de padrão
+corporativo, visando suprir as demandas da Prefeitura Municipal de Florianópolis,
+conforme especificações, quantitativos e condições estabelecidas nos Anexos e nas
+condições previstas neste Edital.
+
+2.2.​   A   licitação   será   dividida   em   itens,   conforme   tabela   DESCRIÇÃO   DA
+ESPECIFICAÇÃO DOS ITENS, constante do Termo de Referência.
+
+
+
+
+                                               floripa.sc.gov.br                   2 de 69
+3.​     DO RECEBIMENTO E ABERTURA DAS PROPOSTAS E DA REFERÊNCIA DE
+TEMPO
+
+3.1.​   Recebimento das propostas: De 19 de novembro de 2026 às 18h até dia 03 de
+dezembro de 2026, às 11h.
+
+3.2.​   Abertura das propostas: Dia 03 de dezembro de 2026, às 11h.
+
+3.3.​    Início da sessão da disputa de preços: Dia 03 de dezembro de 2026, às
+11h01min.
+
+3.4.​    O fornecedor deverá observar, rigorosamente, as datas e os horários limites
+previstos para o recebimento e a abertura da proposta, atentando, também, para o início
+da disputa.
+
+3.5.​   Todas as referências de tempo no Edital, no Aviso e durante a Sessão Pública,
+observarão, obrigatoriamente, o horário de Brasília – DF e, dessa forma, serão
+registradas no sistema eletrônico e na documentação relativa ao certame.
+
+3.6.​   Formalização de consultas: observado o prazo de até 03 (três) dias úteis antes da
+data fixada para recebimento das propostas, qualquer pessoa poderá formular consultas
+pelo e-mail: pregao.florianopolis@floripa.sc.gov.br.
+
+3.6.1.​ As    respostas     aos    questionamentos      serão     disponibilizadas    no
+https://wbc.pmf.sc.gov.br/ no link “Edital na íntegra anexos”, devendo os interessados
+consultar periodicamente.
+
+4.​     DAS CONDIÇÕES DE PARTICIPAÇÃO
+
+4.1.​   Poderão participar deste certame os interessados cujo ramo de atividade seja
+compatível com o objeto da licitação e que estiverem previamente credenciados no
+Sistema de WBC (https://wbc.pmf.sc.gov.br/). Para acesso ao sistema eletrônico, os
+interessados em participar do pregão eletrônico para Contratação, deverão dispor de
+chave de identificação e senha pessoal e intransferível, obtida no momento de seu
+credenciamento.
+
+4.2.​   O licitante deverá comunicar imediatamente ao provedor do sistema qualquer
+acontecimento que possa comprometer o sigilo ou a segurança, para imediato bloqueio
+de acesso.
+
+
+
+                                         floripa.sc.gov.br                       3 de 69
+4.3.​    A participação no pregão eletrônico para Contratação se dará por meio de
+digitação de senha pessoal e intransferível do representante credenciado e subsequente
+encaminhamento da proposta de preços, exclusivamente por meio do sistema eletrônico,
+observado data e horário limites estabelecidos.
+
+4.4.​   O encaminhamento de propostas pressupõe o pleno conhecimento e atendimento
+às exigências de habilitação previstas no Edital.
+
+4.5.​   Caberá ao fornecedor acompanhar as operações no sistema eletrônico durante a
+sessão pública do pregão, ficando responsável pelo ônus decorrente da perda de
+negócios diante da inobservância de quaisquer mensagens emitidas pelo sistema ou de
+sua desconexão.
+
+4.6.​   Será concedido tratamento favorecido para as microempresas e empresas de
+pequeno porte, para as sociedades cooperativas mencionadas no artigo 16 da Lei nº
+14.133, de 2021 , para o agricultor familiar, o produtor rural pessoa física e para o
+microempreendedor individual - MEI, nos limites previstos da Lei Complementar nº
+123/2006.
+
+4.7.​   Não poderão disputar esta licitação:
+
+4.7.1.​ Aquele que não atenda às condições deste Edital e seu(s) anexo(s);
+
+4.7.2.​ Sociedade que desempenhe atividade incompatível com o objeto da licitação;
+
+4.7.3.​ Autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou
+jurídica, quando a licitação versar sobre serviços ou fornecimento de bens a ele
+relacionados;
+
+4.7.4.​ Empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto
+básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente,
+gerente, controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com
+direito a voto, responsável técnico ou subcontratado, quando a licitação versar sobre
+serviços ou fornecimento de bens a ela necessários;
+
+4.7.5.​ Pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de
+participar da licitação em decorrência de sanção que lhe foi imposta;
+
+4.7.6.​ Aquele que mantenha vínculo de natureza técnica, comercial, econômica,
+financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com
+
+
+                                           floripa.sc.gov.br                        4 de 69
+agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão
+do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral
+ou por afinidade, até o terceiro grau;
+
+4.7.7.​ Empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de
+15 de dezembro de 1976, concorrendo entre si;
+
+4.7.8.​ Pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital,
+tenha sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho
+infantil, por submissão de trabalhadores a condições análogas às de escravo ou por
+contratação de adolescentes nos casos vedados pela legislação trabalhista;
+
+4.8.​   O impedimento de que trata o item 4.7.5 será também aplicado ao licitante que
+atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a
+efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou coligada,
+desde que devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade
+jurídica do licitante.
+
+4.9.​   A critério da Administração e exclusivamente a seu serviço, o autor dos projetos e
+a empresa a que se referem os itens 4.7.3 e 4.7.4 poderão participar no apoio das
+atividades de planejamento da contratação, de execução da licitação ou de gestão do
+contrato, desde que sob supervisão exclusiva de agentes públicos do órgão ou entidade.
+
+4.10.​ Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo
+econômico.
+
+4.11.​ O disposto nos itens 4.7.3 e 4.7.4 não impede a licitação ou a contratação de
+serviço que inclua como encargo do contratado a elaboração do projeto básico e do
+projeto executivo, nas contratações integradas, e do projeto executivo, nos demais
+regimes de execução.
+
+4.12.​ Em licitações e contratações realizadas no âmbito de projetos e programas
+parcialmente financiados por agência oficial de cooperação estrangeira ou por organismo
+financeiro internacional com recursos do financiamento ou da contrapartida nacional, não
+poderá participar pessoa física ou jurídica que integre o rol de pessoas sancionadas por
+essas entidades ou que seja declarada inidônea nos termos da Lei nº 14.133/2021.
+
+
+
+
+                                          floripa.sc.gov.br                         5 de 69
+4.13.​ A vedação de que trata o item 4.7.6 estende-se a terceiro que auxilia a condução
+da contratação na qualidade de integrante de Comissão de Licitação, profissional
+especializado ou funcionário ou representante de empresa que preste assessoria técnica.
+
+5.​     DA APRESENTAÇÃO DA PROPOSTA
+
+5.1.​   Na presente licitação, a fase de habilitação sucederá as fases de apresentação de
+propostas e lances e de julgamento.
+
+5.2.​    Os licitantes encaminharão, exclusivamente por meio do sistema, proposta com
+preço e a marca se o sistema assim o requerer, até a data e o horário estabelecidos em
+edital, quando, então, encerrar-se-á automaticamente a etapa de registro de proposta.
+
+5.3.​   No cadastramento da proposta inicial, o licitante declarará, em campo próprio do
+sistema, que:
+
+5.3.1.​ Está ciente e concorda com as condições contidas no edital e seus anexos, bem
+como de que a proposta apresentada compreende a integralidade dos custos para
+atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis
+trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos
+de ajustamento de conduta vigentes na data de sua entrega em definitivo e que cumpre
+plenamente os requisitos de habilitação definidos no instrumento convocatório;
+
+5.3.2.​ Não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não
+emprega menor de 16 anos, salvo menor, a partir de 14 anos, na condição de aprendiz,
+nos termos do artigo 7°, XXXIII, da Constituição;
+
+5.3.3.​ Não possui empregados executando trabalho degradante ou forçado, observando o
+disposto nos incisos III e IV do art. 1º e no inciso III do art. 5º da Constituição Federal
+
+5.3.4.​ Cumpre as exigências de reserva de cargos para pessoa com deficiência e para
+reabilitado da Previdência Social, previstas em lei e em outras normas específicas.
+
+5.4.​   O licitante organizado em cooperativa deverá declarar, ainda, em campo próprio do
+sistema, que cumpre os requisitos estabelecidos no artigo 16 da Lei nº 14.133, de 2021.
+
+5.5.​   Caso o certame tenha cotas reservada e exclusivas, o fornecedor quando
+enquadrado como microempresa, empresa de pequeno porte ou sociedade cooperativa
+deverá declarar, ainda, em campo próprio do sistema, que cumpre os requisitos
+estabelecidos no artigo 3° da Lei Complementar nº 123, de 2006, estando apto a usufruir
+
+                                            floripa.sc.gov.br                           6 de 69
+do tratamento favorecido estabelecido em seus arts. 42 a 49, observado o disposto nos
+§§ 1º ao 3º do art. 4º, da Lei n.º 14.133, de 2021.
+
+5.6.​   A falsidade da declaração de que trata os itens 5.3 a 5.5 sujeitará o licitante às
+sanções previstas na Lei nº 14.133, de 2021, e neste Edital.
+
+5.7.​   Até a abertura da sessão pública, os licitantes poderão retirar ou substituir a
+proposta anteriormente inserida no sistema.
+
+5.8.​   Não será estabelecida, nesta etapa do certame, ordem de classificação entre as
+propostas apresentadas, o que somente ocorrerá após a realização dos procedimentos de
+negociação e julgamento da proposta.
+
+5.9.​   Os documentos que compõem a habilitação do licitante melhor classificado
+somente serão disponibilizados para avaliação do pregoeiro e para acesso público após o
+encerramento do envio de lances.
+
+5.10.​ Na descrição dos materiais que, em ocorrendo diferenças entre as especificações
+constantes do presente edital e a descrição dos materiais no sistema eletrônico,
+prevalecerão sempre as constantes deste edital.
+
+5.11.​ A condição de microempresa e empresa de pequeno porte, para efeito do
+tratamento diferenciado previsto na Lei Complementar n.º 123/2006, se for o caso do
+certame, deverá ser informada no acesso ao Pregão, marcando-se a opção “sim” quando
+solicitado pelo sistema.
+
+5.12.​ Desde que disponibilizada a funcionalidade no sistema, o licitante poderá
+parametrizar o seu valor final mínimo quando do cadastramento da proposta e obedecerá
+às seguintes regras:
+
+5.12.1.​      A aplicação do intervalo mínimo de diferença de valores entre os lances, que
+incidirá tanto em relação aos lances intermediários quanto em relação ao lance que cobrir
+a melhor oferta; e
+
+5.12.2.​      Os lances serão de envio automático pelo sistema, respeitado o valor final
+mínimo, caso estabelecido, e o intervalo de que trata o subitem acima.
+
+5.13.​ O valor final mínimo parametrizado no sistema poderá ser alterado pelo fornecedor
+durante a fase de disputa, sendo vedado valor superior a lance já registrado pelo
+fornecedor no sistema, quando adotado o critério de julgamento por menor preço; e
+
+
+                                           floripa.sc.gov.br                      7 de 69
+5.14.​ O valor final mínimo parametrizado na forma do item 5.13, possuirá caráter sigiloso
+para os demais fornecedores e para o órgão ou entidade promotora da licitação, podendo
+ser disponibilizado estritamente e permanentemente aos órgãos de controle externo e
+interno.
+
+5.15.​ O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da
+data de sua apresentação.
+
+5.16.​ Todas as especificações do objeto contidas na proposta vinculam o licitante.
+
+5.17.​ Nos valores propostos estarão inclusos todos os custos operacionais, encargos
+previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam direta
+ou indiretamente na execução do objeto.
+
+5.18.​ Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de
+exclusiva responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer
+alteração, sob alegação de erro, omissão ou qualquer outro pretexto.
+
+6.​     DOS PROCEDIMENTOS
+
+6.1.​   O sistema disponibilizará campo próprio para troca de mensagens entre o
+Pregoeiro e os licitantes.
+
+6.2.​   Iniciada   a   etapa   competitiva,   os   licitantes   deverão   encaminhar   lances
+exclusivamente por meio de sistema eletrônico, sendo imediatamente informados do seu
+recebimento e do valor consignado no registro.
+
+6.3.​   O registro da proposta e o lance deverão ser ofertados pelo valor unitário do
+item.
+
+6.4.​   Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para
+abertura da sessão e as regras estabelecidas no Edital.
+
+6.5.​   O licitante somente poderá oferecer lance de menor preço ao último por ele
+ofertado e registrado pelo sistema.
+
+6.6.​   O intervalo mínimo de diferença de valores ou percentuais entre os lances, que
+incidirá tanto em relação aos lances intermediários quanto em relação à proposta que
+cobrir a melhor oferta deverá ser de R$0,01 (um centavo) de valor inferior.
+
+
+
+
+                                              floripa.sc.gov.br                        8 de 69
+6.7.​   A sessão de lances se dará nos termos do art. 22 da Instrução Normativa n.
+73/2022, no modo aberto e fechado com o rito a seguir.
+
+6.8.​   A etapa de lances da sessão pública terá duração inicial de quinze minutos. Após
+esse prazo, o sistema encaminhará aviso de fechamento iminente dos lances, após o que
+transcorrerá o período de até dez minutos, aleatoriamente determinado, findo o qual será
+automaticamente encerrada a recepção de lances.
+
+6.8.1.​ Encerrado o prazo previsto no subitem anterior, o sistema abrirá oportunidade para
+que o autor da oferta de valor mais baixo e os das ofertas com preços até 10% (dez por
+cento) superiores àquela possam ofertar um lance final e fechado em até cinco minutos, o
+qual será sigiloso até o encerramento deste prazo.
+
+6.8.2.​ No procedimento de que trata o subitem supra, o licitante poderá optar por manter
+o seu último lance da etapa aberta, ou por ofertar melhor lance.
+
+6.8.3.​ Não havendo pelo menos três ofertas nas condições definidas neste item, poderão
+os autores dos melhores lances subsequentes, na ordem de classificação, até o máximo
+de três, oferecer um lance final e fechado em até cinco minutos, o qual será sigiloso até o
+encerramento deste prazo.
+
+6.8.4.​ Após o término dos prazos estabelecidos nos itens anteriores, o sistema ordenará
+e divulgará os lances segundo a ordem crescente de valores.
+
+6.8.5.​ Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que
+for recebido e registrado em primeiro lugar.
+
+6.9.​   Durante o transcurso da sessão pública, os licitantes serão informados, em tempo
+real, do valor do menor lance registrado, vedada a identificação do licitante.
+
+6.10.​ Em caso de falha no sistema, os lances em desacordo com os subitens anteriores
+deverão ser desconsiderados pelo pregoeiro, devendo a ocorrência ser comunicada
+imediatamente à Superintendência de Licitações e Contratos.
+
+6.11.​ Na hipótese do subitem anterior, a ocorrência será registrada em campo próprio do
+sistema.
+
+6.12.​ No caso de haver desconexão do Pregoeiro com o sistema eletrônico, no decorrer
+da etapa competitiva do Pregão, o sistema poderá permanecer acessível aos licitantes
+
+
+
+                                          floripa.sc.gov.br                        9 de 69
+para o recebimento dos lances, retomando o Pregoeiro, quando possível, à sua atuação
+no certame, sem prejuízo dos atos realizados.
+
+6.13.​ Persistindo a desconexão por tempo superior a 10 (dez) minutos, a sessão do
+pregão     será    suspensa,   reiniciando   somente    após   comunicação expressa aos
+participantes.
+
+6.14.​ Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+
+6.15.​ Em relação a itens não exclusivos para participação de microempresas e
+empresas de pequeno porte, uma vez encerrada a etapa de lances, será efetivada a
+verificação automática, junto à Receita Federal, do porte da entidade empresarial, caso a
+contratação não se enquadre nas vedações dos §§1º e 2º do art. 4º da Lei nº 14.133, de
+2021. O sistema identifica em coluna própria às microempresas e empresas de pequeno
+porte participantes, procedendo à comparação com os valores da primeira colocada, se
+esta for empresa de maior porte, assim como das demais classificadas, para o fim de
+aplicar-se o disposto nos arts. 44 e 45 da Lei Complementar nº 123, de 2006,
+regulamentada pelo Decreto nº 8.538, de 2015.
+
+6.16.​ Só poderá haver empate entre propostas iguais (não seguidas de lances), ou entre
+lances finais da fase fechada do modo de disputa aberto e fechado.
+
+6.17.​ Havendo eventual empate entre propostas ou lances, o critério de desempate será
+aquele previsto no art. 60 da Lei nº 14.133, de 2021.
+
+6.18.​ Encerrada a etapa de envio de lances da sessão pública, na hipótese da proposta
+do primeiro colocado permanecer acima do preço máximo ou inferior ao desconto definido
+para a contratação, o pregoeiro poderá negociar condições mais vantajosas, após
+definido o resultado do julgamento.
+
+6.18.1.​         A negociação poderá ser feita com os demais licitantes, segundo a ordem
+de classificação inicialmente estabelecida, quando o primeiro colocado, mesmo após a
+negociação, for desclassificado em razão de sua proposta permanecer acima do preço
+máximo ou desconto mínimo definido pela Administração.
+
+6.18.2.​         A negociação será realizada por meio do sistema, podendo ser
+acompanhada pelos demais licitantes.
+
+
+
+
+                                             floripa.sc.gov.br                  10 de 69
+6.18.3.​       O resultado da negociação será divulgado a todos os licitantes e anexado
+aos autos do processo licitatório.
+
+6.18.4.​       O pregoeiro solicitará ao licitante mais bem classificado que, no prazo de 2
+(duas) horas, envie a proposta adequada ao último lance ofertado após a negociação
+realizada.
+
+6.18.5.​       É facultado ao pregoeiro prorrogar o prazo estabelecido, a partir de
+solicitação fundamentada feita no chat pelo licitante, antes de findo o prazo.
+
+6.19.​ Após a negociação do preço, o Pregoeiro iniciará a fase de aceitação e julgamento
+da proposta.
+
+7.​     DA FASE DE JULGAMENTO
+
+7.1.​   Encerrada a etapa de negociação, o pregoeiro verificará se o licitante
+provisoriamente classificado em primeiro lugar atende às condições de participação no
+certame, conforme previsto no art. 14 da Lei nº 14.133/2021, legislação disposta no edital,
+especialmente quanto à existência de sanção que impeça a participação no certame ou a
+futura contratação, mediante a consulta aos seguintes cadastros:
+
+ a) Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS, mantido pela
+ Controladoria-Geral da União (https://www.portaltransparencia.gov.br/sancoes/ceis); e
+
+ b) Cadastro Nacional de Empresas Punidas – CNEP, mantido pela Controladoria-Geral
+ da União (https://www.portaltransparencia.gov.br/sancoes/cnep).
+
+7.2.​   A consulta aos cadastros será realizada em nome da empresa licitante e também
+de seu sócio majoritário, por força da vedação de que trata o artigo 12 da Lei n° 8.429, de
+1992.
+
+7.3.​   Caso conste na Consulta de Situação do licitante a existência de Ocorrências
+Impeditivas Indiretas, o Pregoeiro diligenciará para verificar se houve fraude por parte das
+empresas apontadas no Relatório de Ocorrências Impeditivas Indiretas. (IN nº 3/2018, art.
+29, caput).
+
+7.3.1.​ A tentativa de burla será verificada por meio dos vínculos societários, linhas de
+fornecimento similares, dentre outros. (IN nº 3/2018, art. 29, §1º).
+
+
+
+
+                                          floripa.sc.gov.br                        11 de 69
+7.3.2.​ O licitante será convocado para manifestação previamente a uma eventual
+desclassificação. (IN nº 3/2018, art. 29, §2º).
+
+7.3.3.​ Constatada a existência de sanção, o licitante será reputado inabilitado, por falta de
+condição de participação.
+
+7.4.​   Caso atendidas as condições de participação, será iniciado o procedimento de
+habilitação.
+
+7.5.​   Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado
+de algum tratamento favorecido às ME/EPPs, o pregoeiro verificará se faz jus ao
+benefício, em conformidade com disposto neste edital.
+
+7.6.​   Verificadas as condições de participação e de utilização do tratamento favorecido,
+o pregoeiro examinará a proposta classificada em primeiro lugar quanto à adequação ao
+objeto e à compatibilidade do preço em relação ao máximo estipulado para contratação
+neste Edital e em seus anexos, observado o disposto no artigo 29 a 35 da IN SEGES nº
+73, de 30 de setembro de 2022.
+
+7.7.​   Será desclassificada a proposta vencedora que:
+
+7.7.1.​ Contiver vícios insanáveis;
+
+7.7.2.​ Não obedecer às especificações técnicas contidas no Termo de Referência;
+
+7.7.3.​ Apresentar preços inexequíveis ou permanecerem acima do preço máximo definido
+para a contratação;
+
+7.7.4.​ Não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+
+7.7.5.​ Apresentar desconformidade com quaisquer outras exigências deste Edital ou seus
+anexos, desde que insanável.
+
+7.8.​   No caso de bens e serviços em geral, é indício de inexequibilidade das propostas
+valores inferiores a 50% (cinquenta por cento) do valor orçado pela Administração.
+
+7.8.1.​ A inexequibilidade, na hipótese de que trata o caput, só será considerada após
+diligência do pregoeiro, que comprove:
+
+7.8.1.1.​      Que o custo do licitante ultrapassa o valor da proposta; e
+
+7.8.1.2.​      Inexistem custos de oportunidade capazes de justificar o vulto da oferta.
+
+
+
+                                           floripa.sc.gov.br                        12 de 69
+7.9.​   Se houver indícios de inexequibilidade da proposta de preço, ou em caso da
+necessidade de esclarecimentos complementares, poderão ser efetuadas diligências,
+para que a empresa comprove a exequibilidade da proposta.
+
+8.​     DOS CRITÉRIOS DE JULGAMENTO
+
+8.1.​   Para julgamento das Propostas o Pregoeiro levará em consideração o menor
+preço, devendo a proposta ser registrada no sistema pelo menor preço do item.
+
+8.2.​   Não será considerada qualquer oferta ou vantagem não prevista neste Edital.
+
+8.3.​   Se a proposta ou o lance de menor valor, após a fase de lances, não for aceitável,
+o Pregoeiro examinará a proposta ou o lance subsequente, verificando a sua
+compatibilidade, na ordem de classificação, e assim sucessivamente, até a apuração de
+uma proposta ou lance que atenda ao Edital. O Pregoeiro poderá negociar com o
+participante para que seja obtido preço melhor.
+
+8.4.​   A cotação deverá ser em moeda corrente nacional com até 02 (duas) casas
+decimais após a vírgula.
+
+8.5.​   Constatando o atendimento das exigências fixadas no Edital, o objeto será
+adjudicado ao autor da proposta ou lance de menor valor.
+
+8.6.​   Após declarada(s) a(s) empresa(s) vencedora(s), será(ão) incluída(s) na ata,
+observada a ordem de classificação.
+
+8.7.​   Caso haja divisão de cotas, e se a mesma empresa vencer a cota reservada e
+a cota por ampla concorrência, a contratação das cotas deverá ocorrer pelo menor
+preço ou maior desconto.
+
+8.8.​   Nos itens/lotes definidos como reservados/exclusivos para ME/EPP, caso não haja
+um mínimo de 3 (três) fornecedores competitivos enquadrados como microempresas ou
+empresas de pequeno porte capazes de cumprir as exigências estabelecidas no
+instrumento convocatório, não será aplicada a exclusividade, ou seja, a participação na
+licitação será estendida a todas as empresas interessadas, independente do
+enquadramento.
+
+
+
+
+                                         floripa.sc.gov.br                       13 de 69
+9.​     DA FASE DE HABILITAÇÃO
+
+9.1.​   Os documentos previstos no Termo de Referência, necessários e suficientes para
+demonstrar a capacidade do licitante de realizar o objeto da licitação, serão exigidos para
+fins de habilitação, nos termos dos arts. 62 a 70 da Lei nº 14.133, de 2021.
+
+9.1.1.​ A documentação exigida para fins de habilitação jurídica, fiscal, social, trabalhista e
+econômica financeira, conforme relação abaixo, poderá ser substituída pelo registro
+cadastral no SICAF;
+
+9.1.2.​ Prova de regularidade para com a Fazenda Federal (Certidão Negativa de Débitos
+ou Positiva com Efeitos de Negativa relativos aos Tributos Federais e à Dívida Ativa da
+União), a qual a abrange, inclusive, as contribuições sociais previstas na Lei nº
+8.212/1991;
+
+9.1.3.​ Prova de regularidade fiscal para com a Fazenda Estadual do domicílio ou sede da
+licitante, expedida pelo órgão competente;
+
+9.1.4.​ Prova de regularidade fiscal para com a Fazenda Municipal do domicílio ou sede
+da licitante, expedida pelo órgão competente;
+
+9.1.5.​ No caso de Municípios que mantêm Cadastro Mobiliário e Imobiliário separados,
+deverão ser apresentados os comprovantes referentes a cada um dos cadastros;
+
+9.1.6.​ Prova de regularidade relativa ao Fundo de Garantia por Tempo de Serviço –
+FGTS;
+
+9.1.7.​ Certidão Negativa de Falência, expedida pelo distribuidor do Foro da sede da
+matriz da Pessoa Jurídica ou de execução patrimonial, expedida no domicílio da pessoa
+jurídica;
+
+9.1.8.​ A licitante deverá apresentar a Certidão Negativa de Débitos Trabalhista, expedida
+pelo Tribunal Superior do Trabalho ou Tribunal Regional do Trabalho;
+
+9.1.9.​ Ato constitutivo, estatuto ou contrato social em vigor, devidamente registrado, em
+se tratando de sociedades comerciais, e, no caso de sociedades por ações,
+acompanhado de documentos de eleição de seus administradores, bem como das
+respectivas alterações, caso existam;
+
+9.1.10.​      Certidão simplificada emitida pela Junta Comercial da sede da licitante.
+(Documento exigido para fins de contratação, sem causa de inabilitação).
+
+                                          floripa.sc.gov.br                          14 de 69
+9.1.11.​Os documentos cujo prazo de validade não esteja fixado terão o prazo de 60
+(sessenta) dias a partir de sua emissão. (Exceto aquele previsto no subitem que solicita o
+“Atestado de capacidade técnica”).
+
+9.2.​      Para fins de Habilitação Econômica, relativamente aos itens nº 01, 02, 04, 09
+e 10 da tabela da ampla concorrência e itens nº 11 e 12 da tabela de cota reservada
+disposto na tabela “DESCRIÇÃO DA ESPECIFICAÇÃO DOS ITENS” do                    Termo de
+referência, deverão comprovar, se for o caso, além do disposto no item 9.1 os seguintes
+documentos:
+
+9.2.1.​ Balanço patrimonial e demonstrações contábeis dos últimos 2 (dois) últimos
+exercícios sociais, já exigíveis e apresentados na forma da lei, que comprovem a boa
+situação financeira da empresa, vedada a sua substituição por balancetes ou balanços
+provisórios, podendo ser atualizados por índices oficiais quando encerrado há mais de 3
+(três) meses da data de apresentação da proposta;
+
+9.2.2.​ No caso de empresa constituída no exercício social vigente, admite-se a
+apresentação de balanço patrimonial e demonstrações contábeis referentes ao período de
+existência da sociedade;
+
+9.2.3.​ Em se tratando de licitação para locação de materiais, não se exigirá da
+microempresa ou empresa de pequeno porte a apresentação de balanço patrimonial do
+último exercício social;
+
+9.2.4.​ Somente será considerada habilitada a licitante cuja Liquidez Geral resultar num
+valor igual ou superior a 1,00 (um);
+
+
+                                       LG =
+
+9.2.5.​ Somente será considerada habilitada a licitante cuja Solvência Geral resultar num
+valor igual ou superior a 1,00 (um);
+
+
+                                       SG =
+
+9.2.6.​ Somente será considerada habilitada a licitante cuja Liquidez Corrente resultar num
+valor igual ou superior a 1,00 (um);
+
+
+
+
+                                         floripa.sc.gov.br                        15 de 69
+ Onde: ​
+ LG = Liquidez Geral​
+ AC = Ativo Circulante
+ RLP = Realizável a Longo Prazo
+ PC = Passivo Circulante
+ ELP = Exigível a Longo Prazo
+ SG = Solvência Geral
+ AT = Ativo Total
+ PC = Passivo Circulante
+
+9.2.7.​ Comprovação da situação financeira da empresa será constatada mediante
+obtenção de índices de Liquidez Geral (LG), Solvência Geral (SG) e Liquidez Corrente
+(LC), resultantes da aplicação das fórmulas;
+
+9.2.8.​ As empresas, cadastradas ou não no SICAF, que apresentarem resultado inferior
+a 1 (um) em qualquer dos índices de Liquidez Geral (LG), Solvência Geral (SG) e Liquidez
+Corrente (LC), deverão comprovar patrimônio líquido não inferior a 10% do valor
+estimado da contratação ou do item pertinente.
+
+9.3.​   Quando, e se permitida a participação de empresas estrangeiras que não
+funcionem no País, as exigências de habilitação serão atendidas mediante documentos
+equivalentes, inicialmente apresentados em tradução livre.
+
+9.3.1.​ Na hipótese de o licitante vencedor ser empresa estrangeira que não funcionem no
+País, para ﬁns de assinatura do contrato ou da ata de registro de preços, os documentos
+exigidos para a habilitação serão traduzidos por tradutor juramentado no País e
+apostilados nos termos do disposto no Decreto nº 8.660, de 29 de janeiro de 2016, ou de
+outro que venha a substituí-lo, ou consularizados pelos respectivos consulados ou
+embaixadas.
+
+9.4.​   Quando, e se permitida a participação de consórcio de empresas, a habilitação
+técnica, quando exigida, será feita por meio do somatório dos quantitativos de cada
+
+
+
+
+                                        floripa.sc.gov.br                      16 de 69
+consorciado e, para efeito de habilitação econômico-financeira, quando exigida, será
+observado o somatório dos valores de cada consorciado.
+
+9.4.1.​ Se o consórcio não for formado integralmente por microempresas ou empresas de
+pequeno     porte    e    o   termo      de   referência   exigir   requisitos   de   habilitação
+econômico-financeira, haverá um acréscimo de 10% a 30%, com justificativa, para o
+consórcio em relação ao valor exigido para os licitantes individuais.
+
+9.5.​   Os documentos exigidos para fins de habilitação poderão ser apresentados em
+original, por cópia com conferência de autenticidade, passível de diligência pelo agente de
+contratação.
+
+9.6.​   Somente haverá a necessidade de comprovação do preenchimento de requisitos
+mediante apresentação dos documentos originais não-digitais quando houver dúvida em
+relação à integridade do documento digital ou quando a lei expressamente o exigir. (IN nº
+3/2018, art. 4º, §1º, e art. 6º, §4º).
+
+9.7.​   É de responsabilidade do licitante conferir a exatidão dos seus dados cadastrais no
+SICAF e mantê-los atualizados junto aos órgãos responsáveis pela informação, devendo
+proceder, imediatamente, à correção ou à alteração dos registros tão logo identifique
+incorreção ou aqueles que se tornem desatualizados. (IN nº 3/2018, art. 7º, caput).
+
+9.7.1.​ A não observância do disposto no item anterior poderá ensejar desclassificação no
+momento da habilitação. (IN nº 3/2018, art. 7º, parágrafo único).
+
+9.8.​   A verificação pelo agente de contratação, em sítios eletrônicos oficiais de órgãos e
+entidades emissores de certidões constitui meio legal de prova, para fins de habilitação.
+
+9.8.1.​ Na hipótese de a fase de habilitação anteceder a fase de apresentação de
+propostas e lances, os licitantes encaminharão, por meio do sistema, simultaneamente os
+documentos de habilitação e a proposta com o preço ou o percentual de desconto,
+observado o disposto no § 1º do art. 36 e no § 1º do art. 39 da Instrução Normativa
+SEGES nº 73, de 30 de setembro de 2022.
+
+9.9.​   A verificação no SICAF ou a exigência dos documentos nele não contidos somente
+será feita em relação ao licitante vencedor.
+
+
+
+
+                                              floripa.sc.gov.br                         17 de 69
+9.9.1.​ Os documentos relativos à regularidade fiscal que constem do Termo de
+Referência somente serão exigidos, em qualquer caso, em momento posterior ao
+julgamento das propostas, e apenas do licitante mais bem classificado.
+
+9.9.2.​ Respeitada a exceção do subitem anterior, relativa à regularidade fiscal, quando a
+fase de habilitação anteceder as fases de apresentação de propostas e lances e de
+julgamento, a verificação ou exigência do presente subitem ocorrerá em relação a todos
+os licitantes.
+
+9.10.​ Após a entrega dos documentos para habilitação, não será permitida a substituição
+ou a apresentação de novos documentos, salvo em sede de diligência, para (Lei
+14.133/21, art. 64, e IN 73/2022, art. 39, §4º):
+
+9.10.1.​         Complementação de informações acerca dos documentos já apresentados
+pelos licitantes e desde que necessária para apurar fatos existentes à época da abertura
+do certame; e
+
+9.10.2.​         Atualização de documentos cuja validade tenha expirado após a data de
+recebimento das propostas.
+
+9.11.​ Na análise dos documentos de habilitação, o agente de contratação poderá sanar
+erros ou falhas, que não alterem a substância dos documentos e sua validade jurídica,
+mediante decisão fundamentada, registrada em ata e acessível a todos, atribuindo-lhes
+eﬁcácia para fins de habilitação e classificação.
+
+9.12.​ Na hipótese de o licitante não atender às exigências para habilitação, o pregoeiro
+examinará a proposta subsequente e assim sucessivamente, na ordem de classificação,
+até a apuração de uma proposta que atenda ao presente edital, observado o prazo
+mínimo de 2 (duas) horas prorrogável por igual período, contado da solicitação do
+pregoeiro.
+
+9.13.​ A Microempresa ou Empresa de Pequeno Porte de acordo com o artigo 43 da Lei
+Complementar n.º 123/2006 deverão apresentar toda a documentação exigida para efeito
+de comprovação de regularidade fiscal, mesmo que esta apresente alguma restrição;
+
+9.14.​ Havendo alguma restrição na comprovação da regularidade fiscal e trabalhista,
+será assegurada à microempresa ou empresa de pequeno porte o prazo de 05 (cinco)
+dias úteis podendo ser prorrogado por mais 5 (cinco) dias úteis, cujo termo inicial
+corresponderá ao momento em que o proponente for declarado vencedor do certame,
+
+                                           floripa.sc.gov.br                     18 de 69
+prorrogável por igual período a critério da Administração Pública para a regularização da
+documentação, pagamento ou parcelamento do débito e emissão de eventuais Certidões
+Negativas ou Positivas com efeitos de Certidão Negativa.
+
+9.15.​ A comprovação de regularidade fiscal e trabalhista das microempresas e das
+empresas de pequeno porte somente será exigida para efeito de contratação, e não como
+condição para participação na licitação (art. 4º do Decreto nº 8.538/2015).
+
+9.16.​ Quando a fase de habilitação anteceder a de julgamento e já tiver sido encerrada,
+não caberá exclusão de licitante por motivo relacionado à habilitação, salvo em razão de
+fatos supervenientes ou só conhecidos após o julgamento.
+
+10.​   DA IMPUGNAÇÃO AO EDITAL DO PEDIDO DE ESCLARECIMENTO E DOS
+RECURSOS
+
+10.1.​ Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade na
+aplicação da Lei nº 14.133, de 2021, devendo protocolar o pedido até 3 (três) dias úteis
+antes da data da abertura do certame.
+
+10.2.​ A interposição de recurso referente ao julgamento das propostas, à habilitação ou
+inabilitação de licitantes, à anulação ou revogação da licitação, observará o disposto no
+art. 165 da Lei nº 14.133, de 2021.
+
+10.3.​ O prazo recursal é de 3 (três) dias úteis, contados da data de intimação ou de
+lavratura da ata.
+
+10.4.​ Não serão conhecidas as impugnações e os recursos apresentados fora do prazo
+legal e/ou subscritos por representante não habilitado legalmente ou não identificado no
+processo para responder pelo proponente.
+
+10.5.​ A impugnação e o pedido de esclarecimento poderão ser realizados por forma
+eletrônica, pelos seguintes meios: pregao.florianopolis@floripa.sc.gov.br.
+
+10.6.​ As impugnações e pedidos de esclarecimentos não suspendem os prazos
+previstos no certame.
+
+10.7.​ A concessão de efeito suspensivo à impugnação é medida excepcional e deverá
+ser motivada pelo agente de contratação, nos autos do processo de licitação.
+
+
+
+
+                                         floripa.sc.gov.br                      19 de 69
+10.8.​ Será desclassificada a proposta que identifique o licitante, por meio de marca ou
+qualquer outro descritivo.
+
+10.9.​ A decisão de impugnação será divulgada a todos os interessados por meio do
+sistema de Pregão Eletrônico.
+
+10.10.​Ao final da sessão, o proponente que desejar recorrer contra decisões do
+Pregoeiro poderá fazê-lo, manifestando sua intenção com registro da síntese das suas
+razões, sendo-lhe facultado juntar memoriais no prazo de 03 (três) dias úteis. Os
+interessados ficam, desde logo, intimados a apresentar contrarrazões em igual número de
+dias, que começarão a correr do término do prazo do recorrente.
+
+10.11.​A falta de manifestação imediata e motivada importará a preclusão do direito de
+recurso.
+
+10.12.​Não será concedido prazo para recurso sobre assuntos meramente protelatórios ou
+quando não justificada a intenção de interpor o recurso pelo proponente.
+
+10.13.​Os recursos contra decisões do Pregoeiro terão efeito suspensivo.
+
+10.14.​O acolhimento do recurso importará a invalidação apenas dos atos insuscetíveis de
+aproveitamento.
+
+10.15.​Decididos os recursos e constatada a regularidade dos atos praticados, a
+autoridade competente homologará o procedimento e determinará a convocação dos
+beneficiários para a assinatura da Ata.
+
+10.16.​O Contrato ou instrumento equivalente será formalizado, e será subscrita pela
+autoridade que assinou/rubricou o edital.
+
+10.17.​A licitante que convocada para assinar a ata deixar de fazê-lo no prazo fixado, dela
+será excluída.
+
+10.18.​Colhidas as assinaturas, o Órgão requisitante providenciará a imediata publicação
+da ata e, se for o caso, do ato que promover a exclusão de que trata o subitem anterior.
+
+11.​     DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES
+
+11.1.​ Comete infração administrativa, nos termos da lei, o licitante que, com dolo ou
+culpa:
+
+
+
+
+                                            floripa.sc.gov.br                     20 de 69
+11.1.1.​Deixar de entregar a documentação exigida para o certame ou não entregar
+qualquer documento que tenha sido solicitado pelo/a pregoeiro/a durante o certame;
+
+11.1.2.​Salvo em decorrência de fato superveniente devidamente justificado, não mantiver
+a proposta em especial quando:
+
+11.1.2.1.​    Não enviar a proposta adequada ao último lance ofertado ou após a
+negociação;
+
+11.1.2.2.​    Recusar-se a enviar o detalhamento da proposta quando exigível;
+
+11.1.2.3.​    Pedir para ser desclassificado quando encerrada a etapa competitiva; ou
+
+11.1.2.4.​    Deixar de apresentar amostra;
+
+11.1.2.5.​    Apresentar proposta ou amostra em desacordo com as especificações do
+edital;
+
+11.1.3.​Não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua proposta;
+
+11.1.3.1.​    Recusar-se, sem justificativa, a assinar o contrato ou a ata de registro de
+preço, ou a aceitar ou retirar o instrumento equivalente no prazo estabelecido pela
+Administração;
+
+11.1.4.​Apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação;
+
+11.1.5.​Fraudar a licitação;
+
+11.1.6.​Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza, em
+especial quando:
+
+11.1.6.1.​    Agir em conluio ou em desconformidade com a lei;
+
+11.1.6.2.​    Induzir deliberadamente a erro no julgamento;
+
+11.1.6.3.​    Apresentar amostra falsificada ou deteriorada;
+
+11.1.7.​Praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+
+11.1.8.​Praticar ato lesivo previsto no art. 5º da Lei n.º 12.846, de 2013.
+
+
+
+
+                                            floripa.sc.gov.br                     21 de 69
+11.2.​ Com fulcro na Lei nº 14.133, de 2021, a Administração poderá, garantida a prévia
+defesa, aplicar aos licitantes e/ou adjudicatários as seguintes sanções, sem prejuízo das
+responsabilidades civil e criminal:
+
+11.2.1.​Advertência;
+
+11.2.2.​Multa;
+
+11.2.3.​Impedimento de licitar e contratar; e
+
+11.2.4.​Declaração de inidoneidade para licitar ou contratar, enquanto perdurarem os
+motivos determinantes da punição ou até que seja promovida sua reabilitação perante a
+própria autoridade que aplicou a penalidade.
+
+11.3.​ Na aplicação das sanções serão considerados:
+
+11.3.1.​A natureza e a gravidade da infração cometida;
+
+11.3.2.​As peculiaridades do caso concreto;
+
+11.3.3.​As circunstâncias agravantes ou atenuantes;
+
+11.3.4.​Os danos que dela provierem para a Administração Pública;
+
+11.3.5.​A implantação ou o aperfeiçoamento de programa de integridade, conforme
+normas e orientações dos órgãos de controle.
+
+11.4.​ Multa: I. Moratória de 1% (um por cento) por dia de atraso injustificado sobre o
+valor da parcela inadimplida, até o limite de 20 (vinte) dias; II. O atraso superior a 20
+(vinte) dias autoriza a Administração a promover a extinção do contrato por
+descumprimento ou cumprimento irregular de suas cláusulas, conforme dispõe o
+inciso I do art. 137 da Lei n.º 14.133/2021. III. Compensatória de 20% (vinte por cento)
+sobre o valor total do contrato, no caso de inexecução total do objeto.
+
+11.5.​ As sanções de advertência, impedimento de licitar e contratar e declaração de
+inidoneidade para licitar ou contratar poderão ser aplicadas, cumulativamente ou não, à
+penalidade de multa.
+
+11.6.​ Na aplicação da sanção de multa será facultada a defesa do interessado no prazo
+de 15 (quinze) dias úteis, contado da data de sua intimação.
+
+11.7.​ A sanção de impedimento de licitar e contratar será aplicada ao responsável em
+decorrência das infrações administrativas relacionadas nos itens 11.1.1, 11.1.2 e 11.1.3,
+
+                                          floripa.sc.gov.br                     22 de 69
+quando não se justificar a imposição de penalidade mais grave, e impedirá o responsável
+de licitar e contratar no âmbito da Administração Pública direta e indireta do ente
+federativo a qual pertencer o órgão ou entidade, pelo prazo máximo de 3 (três) anos.
+
+11.8.​ Poderá ser aplicada ao responsável a sanção de declaração de inidoneidade para
+licitar ou contratar, em decorrência da prática das infrações dispostas nos itens 11.1.4,
+11.1.5, 11.1.6, 11.1.7 e 11.1.8, bem como pelas infrações administrativas previstas nos
+itens 11.1.1, 11.1.2 e 11.1.3 que justifiquem a imposição de penalidade mais grave que a
+sanção de impedimento de licitar e contratar, cuja duração observará o prazo previsto no
+art. 156, §5º, da Lei n.º 14.133/2021.
+
+11.9.​ A recusa injustificada do adjudicatário em assinar o contrato ou a ata de registro de
+preço, ou em aceitar ou retirar o instrumento equivalente no prazo estabelecido pela
+Administração, descrita no item 11.1.3.1, caracteriza o descumprimento total da obrigação
+assumida e o sujeitará às penalidades e à imediata perda da garantia de proposta em
+favor do órgão ou entidade promotora da licitação, nos termos do art. 45, §4º da IN
+SEGES/ME n.º 73, de 2022.
+
+11.10.​A apuração de responsabilidade relacionadas às sanções de impedimento de licitar
+e contratar e de declaração de inidoneidade para licitar ou contratar demandará a
+instauração de processo de responsabilização a ser conduzido por comissão composta
+por 2 (dois) ou mais servidores estáveis, que avaliará fatos e circunstâncias conhecidos e
+intimará o licitante ou o adjudicatário para, no prazo de 15 (quinze) dias úteis, contado da
+data de sua intimação, apresentar defesa escrita e especificar as provas que pretenda
+produzir.
+
+11.11.​Caberá recurso no prazo de 15 (quinze) dias úteis da aplicação das sanções de
+advertência, multa e impedimento de licitar e contratar, contado da data da intimação, o
+qual será dirigido à autoridade que tiver proferido a decisão recorrida, que, se não a
+reconsiderar no prazo de 5 (cinco) dias úteis, encaminhará o recurso com sua motivação
+à autoridade superior, que deverá proferir sua decisão no prazo máximo de 20 (vinte) dias
+úteis, contado do recebimento dos autos.
+
+11.12.​Caberá a apresentação de pedido de reconsideração da aplicação da sanção de
+declaração de inidoneidade para licitar ou contratar no prazo de 15 (quinze) dias úteis,
+
+
+
+
+                                         floripa.sc.gov.br                         23 de 69
+contado da data da intimação, e decidido no prazo máximo de 20 (vinte) dias úteis,
+contado do seu recebimento.
+
+11.13.​O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da
+decisão recorrida até que sobrevenha decisão final da autoridade competente.
+
+11.14.​A aplicação das sanções previstas neste edital não exclui, em hipótese alguma, a
+obrigação de reparação integral dos danos causados.
+
+11.15.​Para a garantia da ampla defesa e contraditório dos licitantes, as notificações serão
+enviadas eletronicamente para os endereços de e-mail informados na proposta comercial,
+bem como os cadastrados pela empresa no https://wbc.pmf.sc.gov.br/ .
+
+12.​   DO REGISTRO DE PREÇO
+
+12.1.​ As atas de registro de preços oriundas deste processo licitatório poderão ser
+aderidas por órgãos e entidades da Administração Pública estadual, distrital e municipal,
+observados os requisitos e limites do Decreto Municipal nº 25.488, de 23 de agosto de
+2023, e da Lei nº 14.133, de 2021.
+
+12.2.​ Os preços inicialmente contratados somente poderão ser reajustados após o prazo
+de um ano, contado da data base do orçamento estimado, qual seja, outubro de 2026.
+
+12.3.​ Após o interregno de um ano, e independentemente de pedido do contratado, os
+preços iniciais serão reajustados, mediante a aplicação do índice IPCA (Índice Nacional
+de Preços ao Consumidor Amplo) divulgado pelo IBGE (Instituto Brasileiro de Geografia e
+Estatística), exclusivamente para as obrigações iniciadas e concluídas após a ocorrência
+da anualidade.
+
+12.4.​ Nos reajustes subsequentes ao primeiro o intervalo mínimo de um ano será
+contado a partir dos efeitos financeiros do último reajuste.
+
+12.5.​ Para fins de contagem dos prazos previstos será considerado como data de
+assinatura do contrato a data da última assinatura (dia/mês/ano) dos signatários
+referenciados no preâmbulo do referido instrumento.
+
+13.​   DAS DISPOSIÇÕES GERAIS
+
+13.1.​ Será divulgada ata da sessão pública no sistema eletrônico.
+
+
+
+
+                                          floripa.sc.gov.br                        24 de 69
+13.2.​ Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a
+realização do certame na data marcada, a sessão será transferida nos moldes de
+comunicação do Pregoeiro.
+
+13.3.​ Todas as referências de tempo no Edital, no aviso e durante a sessão pública
+observarão o horário de Brasília - DF.
+
+13.4.​ A homologação do resultado desta licitação não implicará direito à contratação.
+
+13.5.​ As normas disciplinadoras da licitação serão sempre interpretadas em favor da
+ampliação da disputa entre os interessados, desde que não comprometam o interesse da
+Administração, o princípio da isonomia, a finalidade e a segurança da contratação.
+
+13.6.​ Os licitantes assumem todos os custos de preparação e apresentação de suas
+propostas e a Administração não será, em nenhum caso, responsável por esses custos,
+independentemente da condução ou do resultado do processo licitatório.
+
+13.7.​ Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o
+dia do início e incluir-se-á o do vencimento. Só se iniciam e vencem os prazos em dias de
+expediente na Administração.
+
+13.8.​ O desatendimento de exigências formais não essenciais não importará o
+afastamento do licitante, desde que seja possível o aproveitamento do ato, observado os
+princípios da isonomia e do interesse público.
+
+13.9.​ Em caso de divergência entre disposições deste Edital e de seus anexos ou
+demais peças que compõem o processo, prevalecerá as deste Edital.
+
+13.10.​Em    caso    de   divergência    entre   a   descrição     dos   itens    no   sistema
+https://wbc.pmf.sc.gov.br/ e no edital, prevalecerá a do edital.
+
+13.11.​O Edital e seus anexos estão disponíveis, na íntegra, no Portal Nacional de
+Contratações Públicas (PNCP).
+
+13.12.​Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+
+13.12.1.​     ANEXO I - Termo de Referência
+
+13.12.2.​     ANEXO II – Minuta da Ata de Registro de Preços
+
+13.12.3.​     ANEXO III – Modelo de Proposta de Preços
+
+13.12.4.​
+
+                                          floripa.sc.gov.br                            25 de 69
+                                  Florianópolis, 18 de novembro de 2026.
+
+
+
+
+                  Katherine Schreiner
+Secretaria Municipal de Licitações, Contratos e Parcerias
+
+
+
+
+                        floripa.sc.gov.br                      26 de 69
+                            ANEXO I – TERMO DE REFERÊNCIA
+
+                          DESCRIÇÃO DA ESPECIFICAÇÃO DOS ITENS
+
+                                  AMPLA CONCORRÊNCIA
+
+
+Item   Quant.    Unid.           Especificação                Valor Unitário     Valor Total
+
+                             ESTAÇÃO DE TRABALHO
+01     2.130    unidade   (MICROCOMPUTADOR) TIPO 01            R$4.629,99      R$9.861.878,70
+                                – INTERMEDIÁRIO
+                             ESTAÇÃO DE TRABALHO
+                          (MICROCOMPUTADOR) TIPO 02
+02      282     unidade                                       R$12.604,05      R$3.554.342,10
+                           – ALTO DESEMPENHO (DATA
+                            ANALYSIS / INTELIGÊNCIA)
+                             ESTAÇÃO DE TRABALHO
+03      23      unidade   (MICROCOMPUTADOR) TIPO 03           R$13.312,18      R$306.180,14
+                                – COMUNICAÇÃO
+                             COMPUTADOR PORTÁTIL
+04      119     unidade                                        R$6.767,71      R$805.357,49
+                                   (NOTEBOOK)
+                          UNIDADE DE ESTADO SÓLIDO -
+05      362     unidade   SSD (SOLID STATE DRIVE) SATA          R$371,65       R$134.537,30
+                                        III
+                          UNIDADE DE ESTADO SÓLIDO -
+06      338     unidade     SSD (SOLID STATE DRIVE) -           R$504,92       R$170.662,96
+                                      NVME
+                           MÓDULO DE MEMÓRIA RAM -
+07      220     unidade                                         R$447,05        R$98.351,00
+                              DDR4 SDRAM - U-DIMM
+                           MÓDULO DE MEMÓRIA RAM -
+08      371     unidade                                         R$445,52       R$165.287,92
+                             DDR4 SDRAM - SO-DIMM
+                             FONTE DE ALIMENTAÇÃO
+09     1.158    unidade           INTERNA PARA                  R$289,31       R$335.020,98
+                              COMPUTADORES ATX
+                             FONTE DE ALIMENTAÇÃO
+10     1.065    unidade           INTERNA PARA                  R$359,00       R$382.335,00
+                              COMPUTADORES TFX
+                               Valor Total: R$15.813.953,59
+
+
+
+
+                                            floripa.sc.gov.br                             27 de 69
+                                         COTA RESERVADA
+
+
+
+Item   Quant.     Unid.              Especificação                Valor Unitário     Valor Total
+
+                              ESTAÇÃO DE TRABALHO
+11      709      unidade   (MICROCOMPUTADOR) TIPO 01               R$4.629,99      R$3.282.662,91
+                                 – INTERMEDIÁRIO
+                              ESTAÇÃO DE TRABALHO
+                           (MICROCOMPUTADOR) TIPO 02
+12       94      unidade                                          R$12.604,05      R$1.184.780,70
+                            – ALTO DESEMPENHO (DATA
+                             ANALYSIS / INTELIGÊNCIA)
+                              ESTAÇÃO DE TRABALHO
+13        7      unidade   (MICROCOMPUTADOR) TIPO 03              R$13.312,18       R$93.185,26
+                                 – COMUNICAÇÃO
+                              COMPUTADOR PORTÁTIL
+14       39      unidade                                           R$6.767,71      R$263.940,69
+                                    (NOTEBOOK)
+                           UNIDADE DE ESTADO SÓLIDO -
+15      120      unidade   SSD (SOLID STATE DRIVE) SATA             R$371,65        R$44.598,00
+                                         III
+                           UNIDADE DE ESTADO SÓLIDO -
+16      112      unidade     SSD (SOLID STATE DRIVE) -              R$504,92        R$56.551,04
+                                       NVME
+                            MÓDULO DE MEMÓRIA RAM -
+17       73      unidade                                            R$447,05        R$32.634,65
+                               DDR4 SDRAM - U-DIMM
+                            MÓDULO DE MEMÓRIA RAM -
+18      123      unidade                                            R$445,52        R$54.798,96
+                              DDR4 SDRAM - SO-DIMM
+                              FONTE DE ALIMENTAÇÃO
+19      385      unidade           INTERNA PARA                     R$289,31       R$111.384,35
+                               COMPUTADORES ATX
+                              FONTE DE ALIMENTAÇÃO
+20      354      unidade           INTERNA PARA                     R$359,00       R$127.086,00
+                               COMPUTADORES TFX
+                                   Valor Total: R$ 5.251.622,56
+
+
+                                          COTA EXCLUSIVA
+
+
+Item   Quant.     Unid.              Especificação                Valor Unitário     Valor Total
+
+                             MÓDULO DE MEMÓRIA RAM -
+21      312      unidade                                            R$195,32        R$60.939,84
+                               DDR3 SDRAM - U-DIMM
+                            ADAPTADOR DE REDE SEM FIO
+22      448      unidade                                            R$110,02        R$49.288,96
+                                   (WI-FI) USB
+23      802      unidade           FILTRO DE LINHA                  R$80,00         R$64.160,00
+
+24      906      unidade      TECLADO COM FIO ABNT2                 R$56,67         R$51.343,02
+
+25     1.089     unidade            MOUSE ÓPTICO                    R$50,92         R$55.451,88
+
+                                    Valor Total: R$281.183,70
+
+ * A descrição completa dos itens está disposta no Termo de Referência
+
+
+                                                floripa.sc.gov.br                             28 de 69
+ 1.​ OBJETO
+       1.1.​     Definição do objeto:
+               1.1.1.​ Aquisição através de Pregão Eletrônico, para Registro de Preços, de estação
+       de trabalho completa, acessórios de proteção elétrica e peças de reposição (hardware),
+       periféricos e computadores tipo notebook de padrão corporativo, visando suprir as
+       demandas da Prefeitura Municipal de Florianópolis, nos termos da tabela abaixo, conforme
+       condições e exigências estabelecidas neste instrumento.
+       1.2.​     Estimativa das quantidades:
+
+                                                                          VALOR
+                                                                                     VALOR TOTAL
+ITEM   ESPECIFICAÇÃO                                   UNID     QUANT.   UNITÁRIO
+                                                                                         (R$
+                                                                           (R$)
+       ESTAÇÃO      DE   TRABALHO
+       (MICROCOMPUTADOR) TIPO 01 –
+       INTERMEDIÁRIO​
+       Estação de trabalho intermediária, nova, de
+       primeiro uso, de fabricação corrente,
+       destinada à execução de aplicações
+       administrativas, sistemas corporativos,
+       ferramentas de produtividade, navegação,
+       processamento de documentos e demais
+       aplicações compatíveis com a configuração
+       especificada, fornecida como solução
+       completa, integrada, montada, configurada
+       e pronta para uso.
+       1. Unidade central / gabinete:
+       Unidade     central    de    processamento
+       acondicionada em gabinete tipo torre ou
+       formato     equivalente,   com     estrutura
+       adequada à instalação e operação dos
+       componentes internos, contemplando todos
+       os componentes necessários ao pleno
+       funcionamento do equipamento.
+       2. Processador:
+ 1     Processador de arquitetura x86-64, de          Unidade    2839     4.629,99   13.144.541,61
+       geração recente, com mínimo de 6 (seis)
+       núcleos físicos e 12 (doze) threads, ou
+       configuração tecnicamente equivalente ou
+       superior em desempenho, compatível com
+       a categoria intermediária de estação de
+       trabalho.
+       3. Memória RAM:
+       Memória RAM instalada de 16 GB, no
+       mínimo, padrão DDR4 ou superior,
+       compatível com a plataforma ofertada e
+       com possibilidade de expansão.
+       4. Armazenamento:
+       Unidade de armazenamento interno do tipo
+       SSD NVMe, com capacidade mínima de
+       512 GB, compatível com a plataforma
+       ofertada.
+       5. Processamento gráfico:
+       Solução gráfica integrada ao processador
+       ou dedicada, desde que apresente
+       capacidade suficiente para a execução das
+       aplicações previstas e suporte resolução
+       mínima Full HD, não sendo exigida placa
+       gráfica dedicada quando a solução
+
+
+
+                                                      floripa.sc.gov.br                            29 de 69
+integrada      atender      aos      requisitos
+estabelecidos.
+6. Placa-mãe e expansão:
+Placa-mãe compatível com o processador,
+memória, armazenamento e demais
+componentes ofertados, dispondo dos
+recursos       necessários       ao      pleno
+funcionamento        do     equipamento       e
+possibilitando     expansão      futura    dos
+componentes         compatíveis      com      a
+plataforma.
+7. Conectividade e interfaces:
+Interfaces de comunicação e expansão
+compatíveis     com os requisitos do
+equipamento,      incluindo,    no     mínimo,
+conexão de rede Ethernet e interfaces USB
+em quantidade suficiente para a utilização
+dos periféricos fornecidos, além de saída
+de vídeo compatível com o monitor
+ofertado.
+8. Sistema operacional:
+Windows 11 Pro, 64 bits, devidamente
+licenciado e instalado, ou versão superior
+compatível, incluindo os drivers necessários
+ao pleno funcionamento do equipamento.
+9. Monitor:
+Monitor de no mínimo 23,8 polegadas, com
+resolução Full HD (1920 × 1080),
+tecnologia de painel IPS ou equivalente em
+qualidade de imagem, com conexão
+compatível com a unidade central.
+10. Teclado:
+Teclado de padrão ABNT2, com conexão
+USB ou sem fio, compatível com o
+equipamento       e    adequado      ao uso
+corporativo.
+11. Mouse:
+Mouse óptico ou tecnologia equivalente,
+com conexão USB ou sem fio, compatível
+com o equipamento e adequado ao uso
+corporativo.
+12. Cabos, acessórios e componentes
+complementares:
+Deverão acompanhar o equipamento todos
+os cabos, fontes, adaptadores, conectores
+e demais acessórios necessários ao pleno
+funcionamento e à interligação dos
+componentes,          ainda      que       não
+expressamente        relacionados,     quando
+indispensáveis à utilização da solução.
+13. Condições do equipamento:
+Todos os componentes deverão ser novos,
+de primeiro uso, compatíveis entre si e
+fornecidos     como      solução    integrada,
+montada, configurada e pronta para
+utilização,     não       sendo      admitidos
+equipamentos ou componentes usados,
+recondicionados ou remanufaturados.
+O equipamento deverá ser acompanhado
+de documentação técnica e manuais
+necessários à sua operação, configuração
+e manutenção, bem como das informações
+pertinentes à garantia.
+O equipamento deverá possuir garantia
+mínima de 36 (trinta e seis) meses,
+
+
+
+                                                  floripa.sc.gov.br   30 de 69
+    abrangendo a unidade central, monitor e
+    demais componentes integrantes da
+    solução, contra defeitos de fabricação e
+    falhas decorrentes do uso regular, conforme
+    condições estabelecidas no Termo de
+    Referência.
+    Serão aceitas soluções de diferentes
+    fabricantes, marcas, modelos e tecnologias,
+    desde que atendam integralmente aos
+    requisitos    mínimos    estabelecidos     e
+    apresentem desempenho e características
+    técnicas equivalentes ou superiores. As
+    características     técnicas       indicadas
+    destinam-se exclusivamente à definição
+    dos requisitos mínimos de desempenho,
+    compatibilidade e funcionalidade, não
+    constituindo indicação ou preferência por
+    fabricante, marca ou modelo específico.
+    ESTAÇÃO        DE     TRABALHO
+    (MICROCOMPUTADOR) TIPO 02 –
+    ALTO     DESEMPENHO       (DATA
+    ANALYSIS / INTELIGÊNCIA)​
+    Estação de trabalho de alto desempenho,
+    nova e de primeiro uso, destinada a
+    aplicações profissionais de análise e
+    processamento de dados, estatística,
+    econometria,     modelagem,       inteligência
+    computacional e visualização de dados.
+    Deverá ser fornecida completa, montada,
+    configurada e pronta para uso, incluindo
+    unidade central, monitor, teclado, mouse,
+    sistema      operacional     e     acessórios
+    necessários.
+    Especificações mínimas:
+    Processador x86-64, geração atual ou
+    recente, com mínimo de 12 núcleos físicos
+    e 20 threads, ou desempenho equivalente
+    ou superior;
+    Memória RAM de, no mínimo, 32 GB DDR5
+    ou superior, expansível a 64 GB;
+2   SSD NVMe de, no mínimo, 1 TB, com                Unidade   376   12.604,05   4.739.122,80
+    possibilidade de expansão;
+    Placa gráfica dedicada com, no mínimo, 8
+    GB de memória GDDR6 ou superior,
+    adequada à computação acelerada por
+    GPU;
+    Placa-mãe compatível e com capacidade
+    de expansão;
+    Sistema      de    refrigeração     e    fonte
+    dimensionados para a configuração e
+    operação contínua;
+    Rede Ethernet de, no mínimo, 1 Gb/s e
+    Wi-Fi compatível;
+    Portas USB e saídas de vídeo digitais
+    suficientes para os periféricos fornecidos;
+    TPM 2.0 ou superior e Secure Boot;
+    Windows 11 Pro 64 bits, licenciado,
+    instalado e ativado;
+    Monitor de, no mínimo, 27", resolução QHD
+    (2560 × 1440), painel IPS ou equivalente ou
+    superior;
+    Teclado ABNT2 e mouse óptico ou
+    equivalente;
+
+
+
+
+                                                     floripa.sc.gov.br                      31 de 69
+    Cabos, conectores, adaptadores, suportes
+    e demais acessórios necessários ao pleno
+    funcionamento.
+    Todos os componentes deverão ser novos,
+    de primeiro uso, compatíveis entre si e não
+    recondicionados ou usados. O equipamento
+    deverá ser entregue montado, configurado,
+    testado e pronto para utilização.
+    ESTAÇÃO     DE    TRABALHO
+    (MICROCOMPUTADOR) TIPO 03 –
+    COMUNICAÇÃO​
+    Estação de trabalho, nova, de primeiro uso,
+    de fabricação corrente, destinada à
+    execução de aplicações administrativas,
+    sistemas corporativos, ferramentas de
+    produtividade, navegação, processamento
+    de documentos e demais aplicações
+    compatíveis       com     a      configuração
+    especificada, fornecida como solução
+    completa, integrada, montada, configurada
+    e pronta para uso.​
+    1. Processador: Arquitetura de 64 bits;
+    mínimo de 8 núcleos físicos e 16 threads;
+    memória cache L3 mínima de 32 MB.
+    2. Memória RAM: Tecnologia DDR5, com
+    frequência efetiva mínima de 5.600 MT/s;
+    capacidade mínima de 32 GB, instalada em
+    configuração que opere em modo Dual
+    Channel.
+    3 - Armazenamento: Unidade de estado
+    sólido (SSD), formato M.2, interface NVMe,
+    com capacidade mínima de 512 GB.
+    4 - Placa de vídeo dedicada: placa gráfica
+    dedicada (offboard), com memória própria e
+    exclusiva de no mínimo 8 GB; memória
+3   gráfica de alta velocidade GDDR6X,              Unidade   30   13.312,18   399.365,40
+    GDDR7 ou tecnologia equivalente/superior;
+    interface de memória de no mínimo 128
+    bits; largura de banda de memória igual ou
+    superior a 448 GB/s; interface PCI Express
+    5.0       x8    ou     superior,     admitida
+    retrocompatibilidade; unidades de hardware
+    dedicadas à aceleração de traçado de raios
+    (Ray Tracing) e unidades dedicadas à
+    aceleração de operações de Inteligência
+    Artificial e aprendizado de máquina;
+    compatibilidade com DirectX 12 Ultimate,
+    OpenGL 4.6 e Vulkan 1.3; suporte a API de
+    computação paralela de propósito geral,
+    como       OpenCL     3.0    ou    tecnologia
+    proprietária     equivalente      amplamente
+    suportada; codificação e decodificação de
+    vídeo por hardware para AV1, H.264/AVC e
+    H.265/HEVC, incluindo suporte a 10 bits;
+    possuir, no mínimo, 1 saída HDMI 2.1 e 3
+    saídas DisplayPort 2.1, permitindo a
+    utilização simultânea de até 4 monitores.
+    5 - Placa-mãe: plenamente compatível com
+    o processador, memória e placa gráfica
+    ofertados, devendo possuir slot físico PCI
+    Express x16 para instalação da placa
+    gráfica, padrão PCI Express 5.0 ou
+    superior, sem utilização de adaptadores
+    para conexão da placa de vídeo.
+
+
+
+
+                                                    floripa.sc.gov.br                   32 de 69
+    6 - Fonte de alimentação: potência real e
+    contínua mínima de 750 W, certificação de
+    eficiência 80 PLUS Gold ou superior, PFC
+    ativo, bivolt automático, cabeamento semi
+    modular      ou    totalmente modular e
+    conectores compatíveis com todos os
+    componentes ofertados. Quando exigido
+    pela placa gráfica, deverá possuir conector
+    PCIe 5.0 do padrão 12V-2x6/12VHPWR, ou
+    solução oficialmente homologada pelo
+    fabricante. Deverá possuir proteções contra
+    sobretensão, subtensão, sobrecorrente,
+    sobrecarga,         superaquecimento        e
+    curto-circuito.
+    7 - Gabinete: formato Mid Tower ou Full
+    Tower, compatível com a placa-mãe
+    ofertada; estrutura interna que permita a
+    instalação      de    placa    gráfica   com
+    comprimento de pelo menos 350 mm, sem
+    necessidade de remoção ou alteração
+    estrutural    de     componentes;      espaço
+    compatível com placas gráficas de múltiplos
+    slots; painel frontal em malha metálica
+    (mesh) ou solução equivalente que
+    proporcione fluxo direto de ar; mínimo de 3
+    ventoinhas de 120 mm ou 140 mm
+    instaladas; filtros anti poeira removíveis e
+    sistema de gerenciamento de cabos.
+    8 Monitor de, no mínimo, 27", resolução
+    QHD (2560 × 1440), painel IPS ou
+    equivalente ou superior;
+    9 Periféricos: teclado padrão ABNT2,
+    conexão USB, com ajuste de inclinação,
+    bloco numérico dedicado e gravação
+    permanente dos caracteres, resistente ao
+    desgaste por uso contínuo; mouse óptico
+    USB, com no mínimo três botões incluindo
+    scroll, resolução mínima de 1.000 DPI ou
+    superior, acompanhado de mouse pad.
+    10 Cabos, conectores, adaptadores,
+    suportes e demais acessórios necessários
+    ao pleno funcionamento. Todos os
+    componentes deverão ser novos, de
+    primeiro uso, compatíveis entre si e não
+    recondicionados ou usados. O equipamento
+    deverá ser entregue montado, configurado,
+    testado e pronto para utilização.
+    COMPUTADOR                      PORTÁTIL
+    (NOTEBOOK)​
+    Notebook novo, de primeiro uso, com todos
+    os componentes e itens descritos
+    fornecidos novos e originais do fabricante
+    do equipamento, destinado ao uso
+    corporativo/institucional, fornecido com
+4   sistema operacional Windows 11 Pro 64           Unidade   158   6.767,71   1.069.298,18
+    bits, original, licenciado e pré-instalado de
+    fábrica, não sendo aceitas licenças na
+    modalidade Retail.
+    1. Unidade principal / gabinete
+    Notebook em formato portátil, com todos os
+    componentes integrados ao gabinete e
+    compatíveis entre si.
+    2. Processador
+
+
+
+
+                                                    floripa.sc.gov.br                     33 de 69
+Equivalente ao Processador Intel Core i5,
+de 13ª geração, com memória cache de, no
+mínimo, 12 MB.
+3. Memória RAM
+Memória RAM de, no mínimo, 16 GB,
+padrão DDR5.
+4. Armazenamento
+Unidade de armazenamento interno SSD,
+com capacidade mínima de 512 GB, padrão
+PCIe NVMe M.2.
+5. Processamento gráfico
+Placa de vídeo integrada ao equipamento,
+compatível com as demais características
+do sistema.
+6. Tela / Display
+Tela de, no mínimo, 15,6 polegadas, com
+resolução Full HD (FHD) e tratamento
+antirreflexo.
+7. Webcam, microfone e áudio
+Webcam integrada ao gabinete, microfone
+integrado e sistema de alto-falantes estéreo
+integrados.
+8. Teclado
+Teclado integrado ao gabinete, no padrão
+ABNT2 (PT-BR).
+9. Dispositivo apontador
+Touchpad integrado ao gabinete, com 02
+(dois) botões.
+10. Conectividade e interfaces
+Equipamento dotado, no mínimo, de
+conectividade e interfaces para:
+Wi-Fi;
+Bluetooth;
+HDMI;
+USB;
+Conexão para headset.
+11. Bateria
+Bateria integrada de 03 (três) células.
+12. Fonte de alimentação
+Fonte adaptadora de 65 W, compatível com
+o equipamento e fornecida juntamente com
+o notebook.
+13. Sistema operacional
+Sistema operacional Microsoft Windows 11
+Pro, 64 bits, original, licenciado e
+pré-instalado de fábrica.
+Não serão aceitas licenças na modalidade
+Retail.
+14. Recuperação do sistema
+O equipamento deverá possuir mecanismo
+de restauração do sistema à sua
+configuração original de fábrica, do tipo
+Quick Restore ou equivalente.
+15. BIOS / Firmware
+BIOS desenvolvida pelo mesmo fabricante
+do equipamento ou cujo fabricante possua
+os respectivos direitos de copyright sobre a
+BIOS.
+16. Condições do equipamento
+Todos os itens e componentes deverão ser:
+novos;
+de primeiro uso;
+originais do fabricante do equipamento;
+compatíveis entre si;
+
+
+
+
+                                               floripa.sc.gov.br   34 de 69
+    fornecidos como solução integrada e pronta
+    para utilização.
+    O equipamento deverá ser fornecido
+    acompanhado das respectivas licenças,
+    fonte adaptadora e demais acessórios
+    necessários ao seu pleno funcionamento.
+    Garantia mínima de 12 (doze) meses,
+    conforme condições estabelecidas no
+    Termo de Referência.
+    As      especificações     deverão     ser
+    interpretadas de forma a assegurar a
+    isonomia entre os licitantes, admitindo-se
+    equipamentos de diferentes fabricantes e
+    modelos que atendam integralmente aos
+    requisitos mínimos estabelecidos, desde
+    que comprovada a equivalência técnica e
+    funcional.
+    UNIDADE DE ESTADO SÓLIDO - SSD
+    (SOLID STATE DRIVE) SATA III​
+    Destinada ao armazenamento interno de
+    dados em equipamentos de informática, no
+    formato 2,5 polegadas, com interface SATA
+    III (6 Gbps).
+    1. Tipo de dispositivo
+    Unidade de armazenamento interno em
+    estado sólido (SSD – Solid State Drive),
+    destinada ao armazenamento de dados em
+    equipamentos de informática.
+    2. Formato físico
+    Formato 2,5 polegadas, compatível com
+    equipamentos        que    disponham     de
+    compartimento destinado a unidades de
+    armazenamento nesse padrão.
+    3. Interface e velocidade de comunicação
+    Interface SATA III, com velocidade de
+    comunicação de até 6 Gbps.
+    4. Capacidade de armazenamento
+    Capacidade mínima de 240 GB, sendo
+    aceitos modelos com capacidade nominal
+    de 250 GB ou 256 GB.
+5   5. Tecnologia da memória flash                 Unidade   482   371,65   179.135,30
+    Memória flash do tipo TLC (Triple-Level
+    Cell), ou tecnologia equivalente ou superior
+    em termos de desempenho e durabilidade.
+    6. Cache e desempenho consistente
+    Deverá possuir cache DRAM dedicado ou
+    tecnologia equivalente que assegure
+    desempenho consistente da unidade
+    durante sua utilização.
+    7. Desempenho de leitura
+    Velocidade mínima de 500 MB/s para
+    leitura sequencial.
+    8. Desempenho de gravação
+    Velocidade mínima de 450 MB/s para
+    gravação sequencial.
+    9. Resistência / durabilidade
+    Resistência mínima à gravação de 100
+    TBW (Terabytes Written).
+    10. Protocolos e monitoramento
+    Suporte nativo aos protocolos:
+    TRIM, para gerenciamento e otimização da
+    unidade de armazenamento;
+    S.M.A.R.T.,     para    monitoramento    da
+    integridade     e    das    condições    de
+    funcionamento da unidade.
+
+
+
+                                                   floripa.sc.gov.br                 35 de 69
+    11. Compatibilidade
+    O SSD deverá ser compatível com o
+    equipamento destinado à sua instalação,
+    especialmente quanto ao formato físico de
+    2,5 polegadas e à interface SATA III.
+    O produto deverá ser novo, de primeiro
+    uso, original do fabricante e fornecido em
+    perfeitas condições de funcionamento.
+    Serão aceitos produtos de diferentes
+    fabricantes e modelos, desde que atendam
+    integralmente aos requisitos mínimos
+    estabelecidos      nesta     especificação,
+    especialmente quanto ao formato 2,5
+    polegadas, interface SATA III, capacidade
+    de armazenamento, tecnologia da memória
+    flash, desempenho de leitura e gravação,
+    durabilidade mínima de 100 TBW, suporte a
+    TRIM e S.M.A.R.T. e prazo de garantia.
+    UNIDADE DE ESTADO SÓLIDO - SSD
+    (SOLID STATE DRIVE) - NVME​
+    Destinada ao armazenamento interno de
+    dados em equipamentos de informática, no
+    formato M.2 2280, com interface NVMe e
+    suporte mínimo ao padrão PCIe 3.0 x4 ou
+    superior.
+    1. Tipo de dispositivo
+    Unidade de armazenamento interno em
+    estado sólido (SSD – Solid State Drive),
+    destinada ao armazenamento de dados em
+    equipamentos de informática.
+    2. Formato físico
+    Formato M.2 2280, compatível com
+    equipamentos        que    disponham     de
+    compartimento e interface correspondentes
+    a esse padrão.
+    3. Interface e barramento
+    Interface NVMe, com suporte mínimo ao
+    padrão PCIe 3.0 x4, ou superior.
+    4. Capacidade de armazenamento
+    Capacidade mínima de 240 GB, sendo
+6   aceitos modelos com capacidade nominal         Unidade   450   504,92   227.214,00
+    de 250 GB ou 256 GB.
+    5. Tecnologia da memória flash
+    Memória flash do tipo TLC (Triple-Level
+    Cell), ou tecnologia equivalente ou superior
+    em termos de desempenho e durabilidade.
+    6. Cache e desempenho consistente
+    Deverá possuir cache DRAM dedicado ou
+    tecnologia equivalente que assegure
+    desempenho consistente da unidade
+    durante sua utilização.
+    7. Desempenho de leitura
+    Velocidade mínima de 2.000 MB/s para
+    leitura sequencial.
+    8. Desempenho de gravação
+    Velocidade mínima de 1.200 MB/s para
+    gravação sequencial.
+    9. Resistência / durabilidade
+    Resistência mínima à gravação de 150
+    TBW (Terabytes Written).
+    10. Protocolos e monitoramento
+    Suporte nativo aos protocolos:
+    TRIM, para gerenciamento e otimização da
+    unidade de armazenamento;
+
+
+
+
+                                                   floripa.sc.gov.br                 36 de 69
+    S.M.A.R.T.,    para    monitoramento    da
+    integridade    e    das    condições    de
+    funcionamento da unidade.
+    11. Compatibilidade
+    O SSD deverá ser compatível com o
+    equipamento destinado à sua instalação,
+    especialmente quanto ao formato M.2 2280,
+    interface NVMe e suporte ao barramento
+    PCIe requerido.
+    O produto deverá ser novo, de primeiro
+    uso, original do fabricante e fornecido em
+    perfeitas condições de funcionamento.
+    Serão aceitos produtos de diferentes
+    fabricantes e modelos, desde que atendam
+    integralmente aos requisitos mínimos
+    estabelecidos      nesta     especificação,
+    especialmente quanto ao formato M.2 2280,
+    interface NVMe, suporte mínimo a PCIe 3.0
+    x4, capacidade, tecnologia da memória
+    flash, desempenho de leitura e gravação,
+    durabilidade mínima de 150 TBW, suporte a
+    TRIM e S.M.A.R.T. e prazo de garantia.
+    MÓDULO DE MEMÓRIA RAM - DDR3
+    SDRAM - U-DIMM​
+    Módulo de memória RAM destinado à
+    expansão ou substituição da memória
+    principal de computadores do tipo desktop,
+    com capacidade de 8 GB por módulo e
+    tecnologia DDR3 SDRAM (Double Data
+    Rate 3).
+    1. Tipo de componente
+    Módulo de memória RAM com tecnologia
+    DDR3 SDRAM, destinado à utilização em
+    computadores do tipo desktop.
+    2. Capacidade
+    Capacidade de 8 GB (Gigabytes) por
+    módulo.
+    3. Formato físico
+    Formato U-DIMM de 240 pinos (Unbuffered
+    Dual In-Line Memory Module), padrão para
+    computadores de mesa (desktops).
+    4. Frequência de operação
+    Frequência de operação nativa mínima de
+7   1600       MHz       (PC3-12800),    com      Unidade   312   195,32   60.939,84
+    retrocompatibilidade automática, por meio
+    de perfil JEDEC, para operação em
+    frequências inferiores, como 1333 MHz,
+    conforme as limitações da placa-mãe.
+    5. Arquitetura da memória
+    Arquitetura Non-ECC, sem correção de
+    erros, e Unbuffered, sem buffer.
+    6. Tensão de operação
+    Tensão de operação padrão JEDEC de
+    1.5V (sendo aceitos módulos Dual Voltage
+    1.35V/1.5V - DDR3L, desde que totalmente
+    compatíveis com slots de 1.5V).
+    7. Latência
+    Latência compatível com a frequência de
+    operação especificada.
+    8. Compatibilidade
+    O módulo deverá ser compatível com
+    computadores do tipo desktop, observadas
+    as características da placa-mãe, do
+    controlador de memória e do padrão
+    U-DIMM DDR3 de 240 pinos.
+
+
+
+                                                  floripa.sc.gov.br                37 de 69
+    O componente deverá ser novo, de primeiro
+    uso e fornecido em sua embalagem original
+    do    fabricante,   devidamente lacrada,
+    contendo identificação legível do lote e
+    número de série (part number).
+    Serão aceitos módulos de diferentes
+    fabricantes e modelos, desde que atendam
+    integralmente aos requisitos mínimos
+    estabelecidos      nesta      especificação,
+    especialmente quanto à tecnologia DDR3
+    SDRAM, capacidade de 8 GB, formato
+    U-DIMM de 240 pinos, frequência nativa
+    mínima de 1600 MHz, arquitetura Non-ECC
+    e Unbuffered, tensão de 1.5V, latência
+    compatível,       compatibilidade       com
+    computadores desktop e garantia mínima
+    estabelecida.
+    MÓDULO DE MEMÓRIA RAM - DDR4
+    SDRAM - U-DIMM​
+    Destinado à expansão ou substituição da
+    memória principal de computadores do tipo
+    desktop, com capacidade de 8 GB por
+    módulo e tecnologia DDR4 SDRAM
+    (Double Data Rate 4).
+    1. Tipo de componente
+    Módulo de memória RAM com tecnologia
+    DDR4 SDRAM, destinado à utilização em
+    computadores do tipo desktop.
+    2. Capacidade
+    Capacidade de 8 GB (Gigabytes) por
+    módulo.
+    3. Formato físico
+    Formato U-DIMM de 288 pinos (Unbuffered
+    Dual In-Line Memory Module), padrão para
+    computadores de mesa (desktops).
+    4. Frequência de operação
+    Frequência de operação nativa mínima de
+    3200       MHz       (PC4-25600),    com
+    retrocompatibilidade automática, por meio
+    de perfil JEDEC, para operação em
+8   frequências inferiores, como 2666 MHz ou       Unidade   293   447,05   130.985,65
+    2400 MHz, conforme as limitações da
+    placa-mãe.
+    5. Arquitetura da memória
+    Arquitetura Non-ECC, sem correção de
+    erros, e Unbuffered, sem buffer.
+    6. Tensão de operação
+    Tensão de operação padrão JEDEC de 1,2
+    V.
+    7. Latência
+    Latência compatível com a frequência de
+    operação especificada.
+    8. Compatibilidade
+    O módulo deverá ser compatível com
+    computadores do tipo desktop, observadas
+    as características da placa-mãe, do
+    controlador de memória e do padrão
+    U-DIMM DDR4 de 288 pinos.
+    O componente deverá ser novo, de primeiro
+    uso e fornecido em sua embalagem original
+    do    fabricante,   devidamente lacrada,
+    contendo identificação legível do lote e
+    número de série (part number).
+    Serão aceitos módulos de diferentes
+    fabricantes e modelos, desde que atendam
+
+
+
+                                                   floripa.sc.gov.br                 38 de 69
+    integralmente aos requisitos mínimos
+    estabelecidos    nesta      especificação,
+    especialmente quanto à tecnologia DDR4
+    SDRAM, capacidade de 8 GB, formato
+    U-DIMM de 288 pinos, frequência nativa
+    mínima de 3200 MHz, arquitetura Non-ECC
+    e Unbuffered, tensão de 1,2 V, latência
+    compatível,     compatibilidade       com
+    computadores desktop e garantia mínima
+    estabelecida.
+    MÓDULO DE MEMÓRIA RAM - DDR4
+    SDRAM - SO-DIMM​
+    Destinado à expansão ou substituição da
+    memória principal de equipamentos do tipo
+    notebook, Mini PC e computadores
+    All-in-One, com capacidade de 8 GB e
+    tecnologia DDR4 SDRAM (Double Data
+    Rate 4).
+    1. Tipo de componente
+    Módulo de memória RAM DDR4 SDRAM,
+    destinado à expansão ou substituição da
+    memória       principal    de equipamentos
+    compatíveis.
+    2. Capacidade
+    Capacidade de 8 GB (Gigabytes) por
+    módulo.
+    3. Formato físico
+    Formato SO-DIMM de 260 pinos (Small
+    Outline Dual In-Line Memory Module),
+    padrão para notebooks, Mini PCs e
+    computadores All-in-One.
+    4. Frequência de operação
+    Frequência de operação nativa mínima de
+    3200        MHz         (PC4-25600),      com
+    retrocompatibilidade automática, por meio
+    de perfil JEDEC, para operação em
+    frequências inferiores, como 2666 MHz ou
+9   2400 MHz, conforme as limitações da              Unidade   494   445,52   220.086,88
+    placa-mãe.
+    5. Arquitetura da memória
+    Arquitetura Non-ECC, sem correção de
+    erros, e Unbuffered, sem buffer.
+    6. Tensão de operação
+    Tensão de operação padrão JEDEC de 1,2
+    V.
+    7. Latência
+    Latência compatível com a frequência de
+    operação especificada.
+    8. Compatibilidade
+    O módulo deverá ser compatível com
+    equipamentos do tipo notebook, Mini PC e
+    All-in-One, observadas as características
+    da placa-mãe, do controlador de memória e
+    do padrão SO-DIMM DDR4 de 260 pinos.
+    O componente deverá ser novo, de primeiro
+    uso e fornecido em sua embalagem original
+    do     fabricante,    devidamente lacrada,
+    contendo identificação legível do lote e
+    número de série (part number).
+    Serão aceitos módulos de diferentes
+    fabricantes e modelos, desde que atendam
+    integralmente aos requisitos mínimos
+    estabelecidos        nesta      especificação,
+    especialmente quanto à tecnologia DDR4
+    SDRAM, capacidade de 8 GB, formato
+
+
+
+                                                     floripa.sc.gov.br                 39 de 69
+     SO-DIMM de 260 pinos, frequência nativa
+     mínima de 3200 MHz, arquitetura Non-ECC
+     e Unbuffered, tensão de 1,2 V e
+     compatibilidade com os equipamentos
+     destinados à instalação.
+     FONTE DE ALIMENTAÇÃO INTERNA
+     PARA COMPUTADORES ATX​
+     Fonte de alimentação interna para
+     computadores, compatível com o padrão
+     ATX 12V versão 2.3 ou superior, destinada
+     ao fornecimento de energia elétrica aos
+     componentes       do    equipamento, com
+     potência real e características elétricas
+     adequadas para operação contínua.
+     1. Tipo de componente
+     Fonte de alimentação interna para
+     computador, compatível com o padrão ATX
+     12V versão 2.3 ou superior.
+     2. Padrão / formato
+     Padrão ATX, compatível com gabinetes e
+     equipamentos que utilizem esse padrão de
+     fonte de alimentação.
+     3. Potência
+     Potência real mínima de 500 W (Watts),
+     adequada para operação contínua. A
+     potência informada deverá corresponder à
+     potência contínua efetivamente fornecida
+     pela fonte, não sendo aceitos valores
+     referentes exclusivamente à potência de
+     pico.
+     4. Eficiência energética
+     Eficiência energética mínima certificada
+     pelo selo 80 PLUS Bronze, ou superior.
+     5. Correção do fator de potência e
+10   alimentação elétrica                          Unidade   1543   289,31   446.405,33
+     Sistema de PFC Ativo (Power Factor
+     Correction),     com      operação   bivolt
+     automática, compatível com tensão de
+     entrada de 100 V a 240 V.
+     6. Sistema de refrigeração
+     Ventoinha de refrigeração com dimensão
+     mínima de 120 mm, dotada de controle
+     automático de rotação.
+     7. Conectores de alimentação
+     A fonte deverá possuir, no mínimo, os
+     seguintes conectores:
+     01 (um) conector ATX de 24 pinos;
+     01 (um) conector EPS/ATX 12V de 4+4
+     pinos;
+     03 (três) conectores SATA.
+     8. Proteções elétricas
+     A fonte deverá possuir proteções elétricas
+     nativas, no mínimo, contra:
+     sobretensão (OVP – Over Voltage
+     Protection);
+     subtensão      (UVP    – Under Voltage
+     Protection);
+     sobrecorrente (OCP – Over Current
+     Protection);
+     sobrecarga de potência (OPP – Over Power
+     Protection);
+     curto-circuito (SCP – Short Circuit
+     Protection).
+     9. Cabo de alimentação
+
+
+
+
+                                                   floripa.sc.gov.br                  40 de 69
+     Deverá acompanhar cabo de força
+     compatível com o padrão NBR 14136.
+     10. Compatibilidade
+     A fonte deverá ser compatível com o
+     gabinete e com os componentes do
+     equipamento no qual será instalada,
+     especialmente quanto ao padrão ATX,
+     potência     requerida,    conectores     de
+     alimentação e características elétricas.
+     O produto deverá ser novo, de primeiro
+     uso, original do fabricante e fornecido em
+     perfeitas condições de funcionamento.
+     Serão aceitas fontes de diferentes
+     fabricantes e modelos, desde que atendam
+     integralmente aos requisitos mínimos
+     estabelecidos      nesta      especificação,
+     especialmente quanto ao padrão ATX 12V
+     versão 2.3 ou superior, potência real
+     contínua mínima de 500 W, certificação 80
+     PLUS Bronze ou superior, PFC Ativo,
+     operação bivolt automática, sistema de
+     refrigeração, conectores e proteções
+     elétricas.
+     FONTE DE ALIMENTAÇÃO INTERNA
+     PARA COMPUTADORES TFX​
+     Fonte de alimentação interna para
+     computador, no padrão TFX (Thin Form
+     Factor), destinada à utilização em
+     gabinetes compactos do tipo SFF (Small
+     Form      Factor),     com    potência     e
+     características elétricas compatíveis com
+     operação contínua do equipamento.
+     1. Tipo de componente
+     Fonte de alimentação interna para
+     computador, no padrão TFX (Thin Form
+     Factor).
+     2. Aplicação e formato
+     Destinada à instalação em gabinetes
+     compactos SFF (Small Form Factor),
+     devendo       apresentar    dimensões      e
+     características físicas compatíveis com o
+     padrão TFX.
+     3. Potência
+11   Potência real mínima de 400 W (Watts),          Unidade   1419   359,00   509.421,00
+     adequada para operação contínua. A
+     potência especificada deverá corresponder
+     à potência contínua efetivamente fornecida
+     pela fonte, não sendo aceitos valores
+     correspondentes exclusivamente à potência
+     de pico.
+     4. Eficiência energética
+     Eficiência energética mínima certificada
+     pelo selo 80 PLUS Bronze, ou superior.
+     5. Correção do fator de potência e
+     alimentação elétrica
+     Sistema de PFC Ativo (Power Factor
+     Correction),     com      operação     bivolt
+     automática, compatível com tensão de
+     entrada de 100 V a 240 V.
+     6. Sistema de refrigeração
+     Ventoinha de refrigeração com dimensões
+     adequadas ao padrão TFX, dotada de
+     controle automático de rotação, de modo a
+     proporcionar a adequada dissipação
+     térmica durante a operação.
+
+
+
+                                                     floripa.sc.gov.br                  41 de 69
+     7. Conectores de alimentação
+     A fonte deverá possuir, no mínimo, os
+     seguintes conectores:
+     01 (um) conector ATX de 24 pinos;
+     01 (um) conector ATX 12V de 4+4 pinos;
+     03 (três) conectores SATA.
+     8. Proteções elétricas
+     A fonte deverá possuir proteções elétricas
+     nativas, no mínimo, contra:
+     sobretensão (OVP – Over Voltage
+     Protection);
+     subtensão      (UVP     – Under Voltage
+     Protection);
+     sobrecorrente (OCP – Over Current
+     Protection);
+     sobrecarga de potência (OPP – Over Power
+     Protection);
+     curto-circuito (SCP – Short Circuit
+     Protection).
+     9. Cabo de alimentação
+     Deverá acompanhar cabo de força
+     compatível com o padrão NBR 14136.
+     10. Compatibilidade
+     A fonte deverá ser compatível com o
+     gabinete e com os componentes do
+     equipamento no qual será instalada,
+     especialmente quanto ao padrão TFX,
+     potência      requerida,   conectores     de
+     alimentação e características elétricas.
+     O produto deverá ser novo, de primeiro
+     uso, original do fabricante e fornecido em
+     perfeitas condições de funcionamento.
+     Serão aceitas fontes de diferentes
+     fabricantes e modelos, desde que atendam
+     integralmente aos requisitos mínimos
+     estabelecidos       nesta     especificação,
+     especialmente quanto ao padrão TFX,
+     potência real contínua mínima de 400 W,
+     certificação 80 PLUS Bronze ou superior,
+     PFC Ativo, operação bivolt automática,
+     conectores, proteções elétricas e prazo de
+     garantia.
+     ADAPTADOR DE REDE SEM FIO
+     (WI-FI) USB​
+     Adaptador de rede sem fio (Wi-Fi) de alto
+     ganho, com interface USB 3.0 ou superior,
+     destinado à conexão de equipamentos de
+     informática a redes sem fio, com suporte a
+     operação em 2,4 GHz e 5 GHz, padrão
+     mínimo IEEE 802.11ac (Wi-Fi 5) ou
+     superior.
+     1. Tipo de dispositivo
+     Adaptador de rede sem fio (Wi-Fi) externo,
+12   destinado à conexão de equipamentos de         Unidade   448   110,02   49.288,96
+     informática a redes sem fio.
+     2. Interface de conexão
+     Interface USB 3.0 ou superior, com
+     capacidade de transmissão compatível com
+     as velocidades nominais especificadas, de
+     forma a evitar gargalos de comunicação.
+     3. Padrão de comunicação sem fio
+     Suporte mínimo ao padrão IEEE 802.11ac
+     (Wi-Fi      5)     ou     superior,   com
+     retrocompatibilidade nativa com os padrões
+     IEEE 802.11a/b/g/n.
+
+
+
+                                                    floripa.sc.gov.br                42 de 69
+     4. Frequências de operação
+     Suporte à operação em ambas as bandas
+     de frequência:
+     2,4 GHz;
+     5 GHz.
+     Caracterizando operação Dual Band.
+     5. Velocidade de transmissão
+     Velocidade      nominal    de    transmissão
+     combinada mínima da classe AC1200 ou
+     superior, sendo, no mínimo:
+     867 Mbps na banda de 5 GHz;
+     300 Mbps na banda de 2,4 GHz.
+     6. Antena
+     Antena externa, articulável e de alto ganho,
+     com ganho mínimo de 5 dBi, destinada a
+     proporcionar maior alcance e melhor
+     recepção do sinal em ambientes sujeitos à
+     presença de barreiras físicas.
+     7. Protocolos de segurança
+     Suporte aos seguintes protocolos e
+     mecanismos de segurança de redes sem
+     fio:
+     WEP;
+     WPA/WPA2-PSK;
+     WPA3.
+     8.     Compatibilidade      com     sistemas
+     operacionais
+     Suporte e drivers oficiais fornecidos pelo
+     fabricante para os sistemas operacionais:
+     Microsoft Windows 10;
+     Microsoft Windows 11.
+     9. Documentação e drivers
+     O produto deverá ser acompanhado de
+     manual de instruções ou guia de instalação
+     rápida e, quando necessário, mídia física
+     ou link oficial do fabricante para download
+     dos drivers.
+     O produto deverá ser novo, de primeiro
+     uso, original do fabricante e fornecido em
+     perfeitas condições de funcionamento.
+     Serão aceitos produtos de diferentes
+     fabricantes e modelos, desde que atendam
+     integralmente aos requisitos mínimos
+     estabelecidos       nesta      especificação,
+     especialmente quanto à interface USB 3.0
+     ou superior, padrão IEEE 802.11ac ou
+     superior, operação Dual Band, velocidade
+     mínima AC1200, antena externa articulável
+     de no mínimo 5 dBi, protocolos de
+     segurança, compatibilidade com Windows
+     10 e Windows 11 e prazo de garantia.
+     FILTRO DE LINHA​
+     Proteção contra surtos elétricos (DPS),
+     destinado à proteção de equipamentos
+     eletroeletrônicos contra surtos e picos de
+     tensão, dotado de filtragem de ruídos
+     EMI/RFI e de múltiplos pontos de conexão
+13   no padrão brasileiro NBR 14136.                 Unidade   802   80,00   64.160,00
+     1. Tipo de dispositivo
+     Dispositivo de proteção contra surtos
+     elétricos (DPS), com função de proteção
+     dos equipamentos conectados e filtragem
+     de ruídos elétricos.
+     2. Filtragem de interferências
+
+
+
+
+                                                     floripa.sc.gov.br               43 de 69
+     Deverá possuir sistema de filtragem contra
+     interferências eletromagnéticas e de
+     radiofrequência (EMI/RFI).
+     3. Gabinete / construção
+     Gabinete fabricado em material de alta
+     resistência, preferencialmente metálico ou
+     em       polímero     com     características
+     anti-chama/auto extinguível.
+     4. Tomadas de saída
+     Deverá possuir, no mínimo, 06 (seis)
+     tomadas de saída, no padrão brasileiro
+     NBR 14136 (2P+T), dispostas de forma a
+     permitir a conexão dos plugues sem
+     obstrução das tomadas adjacentes.
+     5. Cabo e plugue de alimentação
+     Cabo de alimentação com comprimento
+     mínimo de 1,5 metro, equipado com plugue
+     no padrão NBR 14136.
+     6. Tensão de operação
+     Operação em bivolt automático, compatível
+     com tensões de 110 V e 220 V.
+     7. Corrente nominal
+     Corrente nominal mínima de 10 A.
+     8. Proteção contra surtos
+     Deverá possuir varistor de óxido metálico
+     (MOV) para proteção contra surtos e picos
+     de tensão nos seguintes modos:
+     Fase-Neutro;
+     Fase-Terra;
+     Neutro-Terra.
+     9. Chave e indicação de funcionamento
+     Deverá possuir chave liga/desliga com
+     indicador luminoso de funcionamento.
+     10. Proteção contra sobrecorrente
+     Deverá possuir dispositivo de proteção
+     contra sobrecorrente, constituído por fusível
+     ou, preferencialmente, disjuntor rearmável.
+     11. Conformidade normativa
+     O produto deverá atender integralmente
+     aos requisitos estabelecidos pela ABNT
+     NBR 16188, aplicável aos protetores contra
+     surtos de baixa tensão.
+     O produto deverá ser novo, de primeiro
+     uso, original do fabricante e fornecido em
+     perfeitas condições de funcionamento.
+     Serão aceitos produtos de diferentes
+     fabricantes e modelos, desde que atendam
+     integralmente aos requisitos mínimos
+     estabelecidos       nesta     especificação,
+     especialmente quanto à proteção contra
+     surtos, filtragem EMI/RFI, quantidade e
+     padrão das tomadas, tensão de operação,
+     corrente nominal, proteção por MOV,
+     proteção         contra       sobrecorrente,
+     conformidade normativa e prazo de
+     garantia.
+     TECLADO COM FIO ABNT2​
+     Teclado com fio, de tamanho padrão
+     (full-size), com layout ABNT2, teclado
+     numérico integrado e conexão USB Tipo A,
+14   destinado à utilização em computadores e        Unidade   906   56,67   51.343,02
+     equipamentos de informática.
+     1. Tipo de dispositivo
+     Teclado com fio, de tamanho padrão
+     (full-size), destinado à utilização em
+
+
+
+                                                     floripa.sc.gov.br               44 de 69
+     computadores         e      equipamentos      de
+     informática.
+     2. Layout e disposição das teclas
+     Padrão de layout ABNT2, incluindo a tecla
+     “Ç”, com teclado numérico integrado.
+     3. Interface de conexão
+     Interface de conexão USB Tipo A, com
+     cabo de comprimento mínimo de 1,5 metro.
+     4. Mecanismo das teclas
+     Teclas com mecanismo de membrana tátil
+     de alta durabilidade, com funcionamento
+     silencioso, adequado à utilização em
+     ambientes de atendimento ao público.
+     5. Identificação e durabilidade dos
+     caracteres
+     Os caracteres das teclas deverão possuir
+     gravação a laser ou tecnologia equivalente
+     de alta resistência mecânica e química,
+     capaz de suportar o atrito contínuo e a
+     higienização       rotineira    com soluções
+     alcoólicas, inclusive álcool 70%, sem
+     apagamento prematuro.
+     6. Estrutura e resistência a derramamento
+     Estrutura        com        proteção       contra
+     derramamento de líquidos (spill-resistant),
+     dotada de canais de drenagem na base,
+     destinados       à     mitigação    de danos
+     decorrentes de derramamentos acidentais.
+     7. Ergonomia
+     A base inferior deverá possuir hastes ou
+     pés retráteis para possibilitar o ajuste da
+     inclinação do teclado.
+     8. Cor
+     Cor      predominantemente           preta    ou
+     cinza-escuro.
+     9. Compatibilidade
+     Compatibilidade nativa do tipo Plug and
+     Play com os sistemas operacionais
+     Microsoft Windows 10 e Windows 11, sem
+     necessidade de instalação de drivers
+     adicionais.
+     O produto deverá ser novo, de primeiro
+     uso, original do fabricante e fornecido em
+     perfeitas condições de funcionamento.
+     Serão aceitos teclados de diferentes
+     fabricantes e modelos, desde que atendam
+     integralmente aos requisitos mínimos
+     estabelecidos          nesta      especificação,
+     especialmente quanto ao layout ABNT2,
+     formato      full-size,     teclado     numérico
+     integrado,     conexão        USB      Tipo    A,
+     comprimento do cabo, mecanismo de
+     membrana, resistência dos caracteres,
+     proteção          contra         derramamento,
+     características                    ergonômicas,
+     compatibilidade com Windows 10 e
+     Windows 11 e prazo de garantia.
+     MOUSE ÓPTICO​
+     Mouse óptico com fio, de tamanho padrão,
+     destinado à utilização em computadores e
+15   equipamentos de informática, com conexão            Unidade   1089   50,92   55.451,88
+     USB Tipo A e sensor óptico de resolução
+     mínima de 1000 DPI.
+     1. Tipo de dispositivo
+
+
+
+
+                                                         floripa.sc.gov.br                45 de 69
+ Mouse com sensor óptico, com fio e de
+ tamanho padrão, não sendo aceitos
+ modelos classificados como “mini” ou
+ “micro”.
+ 2. Interface de conexão
+ Interface de conexão USB Tipo A, com
+ cabo de comprimento mínimo de 1,5 metro.
+ 3. Sensor e resolução
+ Sensor óptico com resolução mínima de
+ 1000 DPI, ou superior.
+ 4. Botões e controles
+ Deverá possuir, no mínimo, 03 (três)
+ botões, sendo:
+ botão principal esquerdo;
+ botão principal direito;
+ roda de rolagem (scroll) com função de
+ clique, atuando como botão central.
+ 5. Ergonomia
+ Design simétrico (ambidestro), permitindo
+ utilização confortável tanto por usuários
+ destros quanto por usuários canhotos.
+ 6. Durabilidade mecânica
+ Os micro interruptores (switches) dos
+ botões principais deverão possuir vida útil
+ mínima estimada de 3 milhões de cliques.
+ 7. Cor
+ Cor predominantemente preta ou escura.
+ 8. Compatibilidade
+ Compatibilidade nativa do tipo Plug and
+ Play com os sistemas operacionais
+ Microsoft Windows 10 e Windows 11, sem
+ necessidade de instalação de drivers
+ adicionais.
+ O produto deverá ser novo, de primeiro
+ uso, original do fabricante e fornecido em
+ perfeitas condições de funcionamento.
+ Serão aceitos mouses de diferentes
+ fabricantes e modelos, desde que atendam
+ integralmente aos requisitos mínimos
+ estabelecidos       nesta       especificação,
+ especialmente quanto ao sensor óptico,
+ conexão USB Tipo A, comprimento do
+ cabo, resolução mínima de 1000 DPI,
+ quantidade e função dos botões, design
+ ambidestro,           durabilidade        dos
+ microinterruptores, compatibilidade com
+ Windows 10 e Windows 11 e prazo de
+ garantia.
+
+                                                             TOTAL (R$)   21.346.759,85
+
+1.3.​     Natureza do Objeto:
+        1.3.1.​ Os equipamentos objeto da presente contratação são classificados como bens
+comuns, nos termos do inciso XIII do art. 6º da Lei nº 14.133/2021, por possuírem padrões
+de desempenho e qualidade objetivamente definidos neste Termo de Referência, mediante
+especificações usuais de mercado, permitindo o julgamento das propostas com base em
+critérios objetivos.
+        1.3.2.​ O fornecimento será realizado de forma parcelada, mediante emissão de
+Autorização de Fornecimento ou instrumento equivalente, de acordo com a necessidade da
+
+                                                  floripa.sc.gov.br                   46 de 69
+Administração, durante toda a vigência da Ata de Registro de Preços, sem que haja
+obrigação de contratação da totalidade dos quantitativos estimados.
+        1.3.3.​ Todos os equipamentos fornecidos deverão ser novos, de primeiro uso, sem
+qualquer indício de utilização anterior, recondicionamento, remanufatura, reaproveitamento
+ou qualquer processo que comprometa sua integridade, desempenho ou vida útil.
+1.4.​     Atendimento às especificações técnicas
+        1.4.1.​ Os equipamentos deverão atender integralmente às especificações técnicas
+constantes deste Termo de Referência, observando as características de desempenho,
+dimensões,       composição,     capacidade,      compatibilidade,       qualidade,   apresentação,
+acondicionamento e demais requisitos estabelecidos para cada item.
+        1.4.2.​ Não serão aceitos equipamentos cujas especificações sejam inferiores às
+exigidas, ainda que apresentem nomenclatura comercial semelhante.
+        1.4.3.​ Sempre que houver referência a marcas, modelos ou fabricantes, esta terá
+caráter exclusivamente exemplificativo, admitindo-se produtos equivalentes, similares ou de
+melhor qualidade, desde que comprovadamente atendam a todos os requisitos técnicos
+estabelecidos.
+        1.4.4.​ Eventuais dúvidas ou questionamentos relativos às especificações técnicas dos
+equipamentos,      necessários    à   adequada        elaboração   das    propostas, deverão ser
+encaminhados        formalmente       pela    parte     interessada      ao   endereço    eletrônico
+pregao.florianopolis@floripa.sc.gov.br, observados os prazos e procedimentos estabelecidos
+no edital e no art. 164 da Lei Federal nº 14.133/2021. Os esclarecimentos serão prestados
+pela Administração e divulgados na forma prevista na legislação e no instrumento
+convocatório, assegurando-se a isonomia e a transparência do certame.
+1.5.​     Prazo de Contratação e índice de reajustamento:
+        1.5.1.​ O prazo de vigência da contratação será de 12 (doze) meses contados da data
+de assinatura da Ata de Registro de Preços na forma do artigo 84 da Lei n.° 14.133 de 2021,
+podendo ser prorrogado, por igual período, desde que comprovado o preço vantajoso.
+        1.5.2.​ Os valores estimados nesta contratação poderão ser reajustados, para mais ou
+menos, de acordo com índice IPCA, divulgado pelo IBGE, ou pelo índice que venha a
+substituí-lo, nos termos fixados em Lei.
+        1.5.3.​ Será formalizada uma Ata de Registro de Preços que oferecerá maior
+detalhamento das regras que serão aplicadas em relação à vigência da contratação.
+
+
+
+
+                                             floripa.sc.gov.br                            47 de 69
+  2.​ JUSTIFICATIVA E DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+
+       A contratação justifica-se pela necessidade de renovação, ampliação, manutenção e
+padronização do parque tecnológico dos órgãos da Administração Direta e Indireta do Município
+de Florianópolis, em razão da obsolescência e do desempenho insuficiente de parte dos
+equipamentos atualmente utilizados, bem como da necessidade de atendimento às demandas
+decorrentes da ampliação das equipes e da crescente utilização de sistemas informatizados e
+processos digitais. A atualização da infraestrutura tecnológica visa assegurar condições
+adequadas de desempenho, continuidade e eficiência na execução das atividades administrativas
+e na prestação dos serviços públicos, reduzindo falhas, indisponibilidades e custos decorrentes da
+manutenção de equipamentos obsoletos. Os fundamentos, diagnóstico da situação atual,
+objetivos e consequências da não contratação encontram-se detalhados no Estudo Técnico
+Preliminar, que integra o planejamento desta contratação.
+
+
+  3.​ DESCRIÇÃO DA SOLUÇÃO, CONSIDERANDO TODO O CICLO DE VIDA DO OBJETO
+
+       A solução consiste na aquisição de estações de trabalho, notebooks, unidades de
+armazenamento, módulos de memória, fontes de alimentação e periféricos, dimensionados
+conforme os diferentes perfis de utilização e necessidades dos órgãos municipais. A contratação
+compreenderá a substituição de equipamentos obsoletos ou com desempenho insuficiente, a
+ampliação da capacidade computacional e a atualização de equipamentos existentes que
+apresentem condições técnicas e econômicas de aproveitamento.
+
+       Considerando o ciclo de vida dos bens, deverão ser observados requisitos de
+desempenho, compatibilidade, segurança, durabilidade, manutenção, possibilidade de expansão,
+garantia e assistência técnica, bem como condições adequadas de fornecimento, recebimento,
+utilização, manutenção e eventual substituição ou descarte, de forma a assegurar a continuidade
+operacional e a adequada integração dos equipamentos à infraestrutura tecnológica e aos
+sistemas utilizados pelo Município.
+
+       A solução deverá ainda promover a padronização do parque tecnológico, facilitar sua
+gestão e manutenção e considerar o aproveitamento dos equipamentos passíveis de atualização,
+de modo a racionalizar os custos ao longo de sua vida útil. A contratação será realizada mediante
+procedimento próprio, considerando que a utilização de Atas de Registro de Preços externas não
+se mostrou a alternativa mais vantajosa para o atendimento integral da demanda.
+
+       Os estudos, levantamentos, alternativas avaliadas, análise de mercado, justificativas
+técnicas e econômicas e demais elementos que fundamentam a solução encontram-se detalhados
+no Estudo Técnico Preliminar, parte integrante do planejamento da contratação.
+
+
+                                            floripa.sc.gov.br                           48 de 69
+4.​ REQUISITOS DA CONTRATAÇÃO
+   4.1.​     Não haverá exigências de Amostra
+   4.2.​     Não será admitida a subcontratação do objeto contratual.
+   4.3.​     Não haverá exigência da garantia da contratação
+
+
+5.​ MODELO DE EXECUÇÃO DO OBJETO
+   5.1.​     Condições, prazos e local de Entrega
+           5.1.1.​ O prazo de entrega dos bens é de 20 (vinte) dias subsequentes, contados do
+  recebimento da ordem de serviço para autorização de fornecimento.
+           5.1.2.​ Os bens deverão ser entregues nos endereços constantes na autorização de
+  fornecimento.
+   5.2.​     A Secretaria Municipal de Licitação, Contratos e Parcerias atuará como órgão gestor
+       da Ata de Registro de Preços no âmbito da Administração Pública direta, sendo
+       responsável pela administração geral da Ata, pelo controle de sua vigência e pela
+       coordenação das demandas dos órgãos participantes.
+   5.3.​     Compete aos órgãos da Administração Pública direta que venham a utilizar a ARP
+       realizar o controle de seus respectivos saldos de quantitativos registrados, observando
+       os limites estabelecidos na Ata, bem como adotar as providências necessárias à
+       formalização da contratação, incluindo a emissão da respectiva nota de empenho e
+       demais atos administrativos necessários à execução da despesa.
+   5.4.​     No âmbito da Administração Pública indireta, caberá a cada entidade participante,
+       realizar o controle de seus respectivos saldos de quantitativos registrados, bem como
+       adotar as providências necessárias à formalização das contratações decorrentes da
+       ARP, incluindo a emissão da respectiva nota de empenho e demais atos administrativos
+       necessários à execução da despesa.
+   5.5.​     Garantia, Manutenção e Assistência Técnica.
+           5.5.1.​ O prazo de garantia é aquele estabelecido na Lei n.º 8.078, de 11 de setembro
+  de 1990 (Código de Defesa do Consumidor).
+
+
+6.​ MODELO DE GESTÃO DO CONTRATO
+   6.1.​     O contrato ou instrumento equivalente deverá ser executado fielmente pelas partes,
+       de acordo com as cláusulas avençadas e as normas da Lei n.º 14.133 de 2021, e cada
+       parte responderá pelas consequências de sua inexecução total ou parcial.
+
+
+
+
+                                           floripa.sc.gov.br                          49 de 69
+6.2.​     Em caso de impedimento, ordem de paralisação ou suspensão do contrato ou
+    instrumento equivalente, o cronograma de execução será prorrogado automaticamente
+    pelo tempo correspondente, anotadas tais circunstâncias mediante simples apostila.
+6.3.​     As comunicações entre o órgão ou entidade e a contratada devem ser realizadas
+    por escrito sempre que o ato exigir tal formalidade, admitindo-se o uso de mensagem
+    eletrônica para esse fim.
+6.4.​     O órgão ou entidade poderá convocar representante da empresa para adoção de
+    providências que devam ser cumpridas de imediato.
+6.5.​     Após a assinatura do contrato ou instrumento equivalente, o órgão ou entidade
+    poderá convocar o representante da empresa contratada para reunião inicial para
+    apresentação do plano de fiscalização, que conterá informações acerca das obrigações
+    contratuais, dos mecanismos de fiscalização, das estratégias para execução do objeto,
+    do plano complementar de execução da contratada, quando houver, do método de
+    aferição dos resultados e das sanções aplicáveis, dentre outros
+6.6.​     Fiscalização
+  a)​       A execução do contrato deverá ser acompanhada e fiscalizada pelo(s) fiscal(is) do
+  contrato, ou pelos respectivos substitutos, conforme disposto no Manual de Fiscalização
+  de Contratos.
+        6.6.1.​ Fiscalização Técnica
+  a)​       O fiscal técnico do contrato acompanhará a execução do contrato para que sejam
+  cumpridas todas as condições estabelecidas no contrato, de modo a assegurar os
+  melhores resultados para a Administração, conforme disposto no Manual de Fiscalização
+  de Contratos.
+  b)​       O fiscal técnico do contrato anotará no histórico de gerenciamento do contrato
+  todas as ocorrências relacionadas à execução do contrato, com a descrição do que for
+  necessário para a regularização das faltas ou dos defeitos observados, conforme
+  disposto no Manual de Fiscalização de Contratos.
+  c)​       Identificada qualquer inexatidão ou irregularidade, o fiscal técnico do contrato
+  emitirá notificações para a correção da execução do contrato, determinando prazo para a
+  correção, conforme disposto no Manual de Fiscalização de Contratos.
+  d)​       O fiscal técnico do contrato informará ao gestor do contrato, em tempo hábil, a
+  situação que demandar decisão ou adoção de medidas que ultrapassem sua
+  competência, para que adote as medidas necessárias e saneadoras, se for o caso,
+  conforme disposto no Manual de Fiscalização de Contratos.
+
+
+
+
+                                       floripa.sc.gov.br                           50 de 69
+e)​       No caso de ocorrências que possam inviabilizar a execução do contrato nas datas
+aprazadas, o fiscal técnico do contrato comunicará o fato imediatamente ao gestor do
+contrato, conforme disposto no Manual de Fiscalização de Contratos.
+f)​       O fiscal técnico do contrato comunicará ao gestor do contrato, em tempo hábil, o
+término do contrato sob sua responsabilidade, com vistas à renovação tempestiva ou à
+prorrogação contratual, conforme disposto no Manual de Fiscalização de Contratos.
+      6.6.2.​ Fiscalização Administrativa
+a)​       O fiscal administrativo do contrato verificará a manutenção das condições de
+habilitação da contratada, acompanhará o empenho, o pagamento, as garantias, as
+glosas e a formalização de apostilamento e termos aditivos, solicitando quaisquer
+documentos comprobatórios pertinentes, caso necessário , conforme disposto no Manual
+de Fiscalização de Contratos.
+b)​       Caso ocorra descumprimento das obrigações contratuais, o fiscal administrativo
+do contrato atuará tempestivamente na solução do problema, reportando ao gestor do
+contrato para que tome as providências cabíveis, quando ultrapassar a sua competência,
+conforme disposto no Manual de Fiscalização de Contratos.
+      6.6.3.​ Gestor do Contrato
+a)​       O gestor do contrato coordenará a atualização do processo de acompanhamento
+e fiscalização do contrato contendo todos os registros formais da execução no histórico
+de gerenciamento do contrato, a exemplo da ordem de serviço, do registro de
+ocorrências, das alterações e das prorrogações contratuais, elaborando relatório com
+vistas à verificação da necessidade de adequações do contrato para fins de atendimento
+da finalidade da administração , conforme disposto no Manual de Fiscalização de
+Contratos.
+b)​       O gestor do contrato acompanhará os registros realizados pelos fiscais do
+contrato, de todas as ocorrências relacionadas à execução do contrato e as medidas
+adotadas, informando, se for o caso, à autoridade superior àquelas que ultrapassarem a
+sua competência, conforme disposto no Manual de Fiscalização de Contratos.
+c)​       O gestor do contrato acompanhará a manutenção das condições de habilitação da
+contratada, para fins de empenho de despesa e pagamento, e anotará os problemas que
+obstam o fluxo normal da liquidação e do pagamento da despesa no relatório de riscos
+eventuais, conforme disposto no Manual de Fiscalização de Contratos.
+d)​       O gestor do contrato emitirá documento comprobatório da avaliação realizada
+pelos fiscais técnico, administrativo e setorial quanto ao cumprimento de obrigações
+assumidas pelo contratado, com menção ao seu desempenho na execução contratual,
+baseado nos indicadores objetivamente definidos e aferidos, e a eventuais penalidades
+
+
+                                       floripa.sc.gov.br                        51 de 69
+     aplicadas, devendo constar do cadastro de atesto de cumprimento de obrigações,
+     conforme disposto no Manual de Fiscalização de Contratos.
+     e)​       O gestor do contrato tomará providências para a formalização de processo
+     administrativo de responsabilização para fins de aplicação de sanções, a ser conduzido
+     pela comissão de que trata o art. 158 da Lei n.º 14.133 de 2021, ou pelo agente ou pelo
+     setor com competência para tal, conforme o caso, conforme disposto no Manual de
+     Fiscalização de Contratos.
+     f)​       O gestor do contrato deverá elaborar relatório final com informações sobre a
+     consecução dos objetivos que tenham justificado a contratação e eventuais condutas a
+     serem adotadas para o aprimoramento das atividades da Administração, conforme
+     disposto no Manual de Fiscalização de Contratos.
+     g)​       O gestor do contrato deverá enviar a documentação pertinente ao setor de
+     contratos para a formalização dos procedimentos de liquidação e pagamento, no valor
+     dimensionado pela fiscalização e gestão nos termos do contrato.
+
+
+7.​ CRITÉRIOS DE RECEBIMENTO E DE PAGAMENTO
+   7.1.​     Recebimento Provisório e Definitivo.
+           7.1.1.​ Os bens serão recebidos provisoriamente, de forma sumária, no ato da
+  entrega, juntamente com a nota fiscal ou instrumento de cobrança equivalente, pelo(a)
+  responsável pelo acompanhamento e fiscalização do contrato, para efeito de posterior
+  verificação de sua conformidade com as especificações constantes no Termo de Referência
+  e na proposta.
+           7.1.2.​ Os bens poderão ser rejeitados, no todo ou em parte, inclusive antes do
+  recebimento provisório, quando em desacordo com as especificações constantes no Termo
+  de Referência e na proposta, devendo ser substituídos no prazo de 05 dias, a contar da
+  notificação da contratada, às suas custas, sem prejuízo da aplicação das penalidades.
+           7.1.3.​ O recebimento definitivo ocorrerá no prazo de 10 (dez) dias úteis, a contar do
+  recebimento da nota fiscal ou instrumento de cobrança equivalente pela Administração,
+  após a verificação da qualidade e quantidade do material e consequente aceitação mediante
+  termo detalhado.
+           7.1.4.​ O prazo para recebimento definitivo poderá ser excepcionalmente prorrogado,
+  de forma justificada, por igual período, quando houver necessidade de diligências para a
+  aferição do atendimento das exigências contratuais.
+           7.1.5.​ No caso de controvérsia sobre a execução do objeto, quanto à dimensão,
+  qualidade e quantidade, deverá ser observado o teor do art. 143 da Lei n.º 14.133 de 2021,
+
+
+
+                                           floripa.sc.gov.br                           52 de 69
+  comunicando-se à empresa para emissão de Nota Fiscal no que for pertinente à parcela
+  incontroversa da execução do objeto, para efeito de liquidação e pagamento.
+           7.1.6.​ O prazo para a solução, pelo contratado, de inconsistências na execução do
+  objeto ou de saneamento da nota fiscal ou de instrumento de cobrança equivalente,
+  verificadas pela Administração durante a análise prévia à liquidação de despesa, não será
+  computado para os fins do recebimento definitivo.
+           7.1.7.​ O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela
+  solidez e pela segurança dos bens nem a responsabilidade ético-profissional pela perfeita
+  execução do contrato.
+   7.2.​     Prazo de pagamento
+           7.2.1.​ Os pagamentos deverão ser realizados a partir do dia 21 do mês subsequente
+  ao da entrega dos relatórios com as respectivas notas fiscais, de acordo com a Instrução
+  Normativa n.º 005/SMF/GAB/2025.
+           7.2.2.​ No caso das datas descritas recair em feriado, final de semana ou que não seja
+  possível o expediente público, será efetivada a ação descrita no próximo dia útil.
+           7.2.3.​ Os pagamentos serão efetuados mediante a apresentação de documentos
+  financeiros que deverão ser entregues na Diretoria Financeira da SMF, dentro das condições
+  exigidas pela legislação vigente, até o dia 25 de cada mês, e serão pagas a partir do dia 21
+  do mês subsequente.
+   7.3.​     Quando do pagamento será efetuada a retenção tributária prevista na legislação
+       aplicável.
+           7.3.1.​ Independentemente do percentual de tributo inserido na planilha, quando
+  houver, serão retidos na fonte, quando da realização do pagamento, os percentuais
+  estabelecidos na legislação vigente.
+   7.4.​     O contratado regularmente optante pelo Simples Nacional, nos termos da Lei
+       Complementar nº 123, de 2006, não sofrerá a retenção tributária quanto aos impostos e
+       contribuições abrangidos por aquele regime. No entanto, o pagamento ficará
+       condicionado à apresentação de comprovação, por meio de documento oficial, de que
+       faz jus ao tratamento tributário favorecido previsto na referida Lei Complementar.
+
+
+8.​ FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR E FORMA DE FORNECIMENTO
+   8.1.​     Forma de seleção e critério de julgamento da proposta
+           8.1.1.​ O fornecedor será selecionado por meio da realização de procedimento de ATA
+  DE REGISTRO DE PREÇOS, na modalidade PREGÃO sob a forma ELETRÔNICA, com
+  adoção do critério de julgamento pelo MENOR PREÇO POR ITEM.
+   8.2.​     Forma de fornecimento
+
+                                            floripa.sc.gov.br                             53 de 69
+             8.2.1.​ O fornecimento do objeto será parcelado.
+     8.3.​     Exigências de habilitação
+             8.3.1.​ Para fins de habilitação, deverá o licitante comprovar os seguintes requisitos:
+
+I.​Habilitação jurídica
+
+      a)​       Cédula de identidade;
+      b)​       Registro comercial, no caso de empresa individual, ato constitutivo, estatuto ou
+      contrato social em vigor, devidamente registrado, em se tratando de sociedades
+      comerciais, e, no caso de sociedades por ações, acompanhado de documentos de eleição
+      de seus administradores, inscrição do ato constitutivo, no caso de sociedades civis,
+      acompanhada de prova de diretoria em exercício, decreto de autorização, em se tratando
+      de empresa ou sociedade estrangeira em funcionamento no País, e ato de registro ou
+      autorização para funcionamento expedido pelo órgão competente, quando a atividade
+      assim o exigir.
+
+      c)​       Os documentos apresentados deverão estar acompanhados de todas as alterações
+      ou da consolidação respectiva.
+
+II.​Habilitação fiscal, social e trabalhista
+
+      a)​       Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas ou no Cadastro de
+      Pessoas Físicas, conforme o caso;
+
+      b)​       Prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentação
+      de certidão expedida conjuntamente pela Secretaria da Receita Federal do Brasil (RFB) e
+      pela Procuradoria-Geral da Fazenda Nacional (PGFN), referente a todos os créditos
+      tributários federais e à Dívida Ativa da União (DAU) por elas administrados, inclusive
+      aqueles relativos à Seguridade Social, nos termos da Portaria Conjunta n.º 1.751, de 02 de
+      outubro de 2014, do Secretário da Receita Federal do Brasil e da Procuradora-Geral da
+      Fazenda Nacional.
+
+      c)​       Prova de regularidade com o Fundo de Garantia do Tempo de Serviço (FGTS);
+
+      d)​       Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho,
+      mediante a apresentação de certidão negativa ou positiva com efeito de negativa, nos
+      termos do Título VII-A da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei
+      n.º 5.452, de 1º de maio de 1943;
+
+      e)​       Prova de inscrição no cadastro de contribuintes Municipal e Estadual relativo ao
+      domicílio ou sede do fornecedor, pertinente ao seu ramo de atividade e compatível com o
+      objeto contratual;
+
+
+                                               floripa.sc.gov.br                            54 de 69
+   f)​        Prova de regularidade com a Fazenda Municipal e Estadual do domicílio ou sede do
+   fornecedor, relativa à atividade em cujo exercício contrata ou concorre;
+
+   g)​        Caso o fornecedor seja considerado isento dos tributos Municipal e Estadual
+   relacionados ao objeto contratual, deverá comprovar tal condição mediante a apresentação
+   de declaração da Fazenda respectiva do seu domicílio ou sede, ou outra equivalente, na
+   forma da lei.
+
+   h)​        O fornecedor enquadrado como microempreendedor individual que pretenda auferir
+   os benefícios do tratamento diferenciado previstos na Lei Complementar n.º 123, de 2006,
+   estará dispensado da prova de inscrição nos cadastros de contribuintes estadual e
+   municipal.
+
+
+9.​ ESTIMATIVAS DO VALOR DA CONTRATAÇÃO
+   9.1.​     O custo estimado total da contratação é de R$21.346.759,85 (vinte e um milhões
+         trezentos e quarenta e seis mil setecentos e cinquenta e nove reais e oitenta e cinco
+         centavos), conforme custos unitários dispostos na tabela do item 1.2 deste Termo de
+         Referência.
+   9.2.​     Em caso de licitação para Registro de Preços, os preços registrados poderão ser
+         alterados ou atualizados em decorrência de eventual redução dos preços praticados no
+         mercado ou de fato que eleve o custo dos bens, das obras ou dos serviços registrados,
+         nas seguintes situações (art. 25 do Decreto n.º 11.462/2023):
+           9.2.1.​ Em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de
+  fatos imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizam a
+  execução da ata tal como pactuada, nos termos do disposto na alínea “d” do inciso II do
+  caput do art. 124 da Lei n.º 14.133 de 2021;
+           9.2.2.​ Em caso de criação, alteração ou extinção de quaisquer tributos ou encargos
+  legais ou superveniência de disposições legais, com comprovada repercussão sobre os
+  preços registrados;
+           9.2.3.​ Serão reajustados os preços registrados, respeitada a contagem da anualidade
+  e o índice previsto para a contratação; ou
+           9.2.4.​ Poderão ser repactuados, a pedido do interessado, conforme critérios definidos
+  para a contratação.
+
+
+10.​ADEQUAÇÃO ORÇAMENTÁRIA
+   10.1.​ As despesas decorrentes da presente contratação correrão à conta de recursos
+         específicos consignados no Orçamento dos órgãos participantes.
+
+
+                                           floripa.sc.gov.br                           55 de 69
+    10.2.​ A contratação será atendida pelas seguintes dotações:
+
+
+                        Elemento
+          Projeto /                    Fonte de        Código          Valor total
+Órgão                      de
+          Atividade                    Recursos       Reduzido            (R$)
+                        Despesa
+
+                                                     315 316 319
+                                       6002 6007
+          1890 2627                                  326 327 366
+                                       6011 6012
+SMS /​    4176 4177     3.3.90.00                     1068 1249
+                                       6423 7710                      3.977.287,40
+FMS       4731 6194     4.4.90.00                     1374 1412
+                                       7011 7632
+            6446                                      1414 1524
+                                         7706
+                                                        1443
+
+SMLCP        4991       4.4.90.00        5500             24         17.369.472,45
+
+    10.3.​ A dotação relativa aos exercícios financeiros subsequentes será indicada após
+         aprovação da Lei Orçamentária respectiva e liberação dos créditos correspondentes,
+         mediante apostilamento.
+
+
+11.​RESPONSABILIDADES DO CONTRATADO
+    11.1.​ O CONTRATADO deve cumprir todas as obrigações constantes deste Termo de
+         referência, assumindo como exclusivamente seus os riscos e as despesas decorrentes
+         da boa e perfeita execução do objeto, observando, ainda, as obrigações a seguir
+         dispostas:
+    11.2.​ Entregar o objeto acompanhado do manual do usuário, com uma versão em
+         português, e da relação da rede de assistência técnica autorizada;
+    11.3.​ Responsabilizar-se pelos vícios e danos decorrentes do objeto, de acordo com o
+         Código de Defesa do Consumidor (Lei n.º 8.078, de 1990);
+    11.4.​ Comunicar ao CONTRATANTE, no prazo máximo de 24 (vinte e quatro) horas que
+         antecede a data da entrega, os motivos que impossibilitem o cumprimento do prazo
+         previsto, com a devida comprovação;
+    11.5.​ Atender às determinações regulares emitidas pelo fiscal ou gestor do contrato ou
+         autoridade superior (Art. 137, II, da Lei n.º 14.133/2021) e prestar todo esclarecimento
+         ou informação por eles solicitados;
+    11.6.​ Reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no total ou em
+         parte, no prazo fixado pelo fiscal do contrato, os bens nos quais se verificarem vícios,
+         defeitos ou incorreções resultantes da execução ou dos materiais empregados;
+    11.7.​ Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, bem
+         como por todo e qualquer dano causado à Administração ou terceiros, não reduzindo
+         essa responsabilidade a fiscalização ou o acompanhamento da execução contratual
+
+
+                                           floripa.sc.gov.br                            56 de 69
+    pelo CONTRATANTE, que ficará autorizado a descontar dos pagamentos devidos ou da
+    garantia, caso exigida, o valor correspondente aos danos sofridos;
+11.8.​ Quando não for possível a verificação da regularidade no Sistema de Cadastro de
+    Fornecedores – SICAF, o CONTRATADO deverá entregar ao setor responsável pela
+    fiscalização do contrato, junto com a Nota Fiscal para fins de pagamento, os seguintes
+    documentos:
+
+1) Prova de regularidade relativa à Seguridade Social;
+
+2) Certidão conjunta relativa aos tributos federais e à Dívida Ativa da União;
+
+3) Certidões que comprovem a regularidade perante a Fazenda Estadual ou Distrital do
+domicílio ou sede do CONTRATADO;
+
+4) Certidão de Regularidade do FGTS – CRF; e
+
+5) Certidão Negativa de Débitos Trabalhistas – CNDT.
+
+11.9.​ Responsabilizar-se pelo cumprimento de todas as obrigações trabalhistas,
+    previdenciárias, fiscais, comerciais e as demais previstas em legislação específica, cuja
+    inadimplência não transfere a responsabilidade ao CONTRATANTE e não poderá
+    onerar o objeto do contrato;
+11.10.​ Comunicar ao Fiscal do contrato, no prazo de 24 (vinte e quatro) horas, qualquer
+    ocorrência anormal ou acidente que se verifique no local da execução do objeto
+    contratual;
+11.11.​ Paralisar, por determinação do CONTRATANTE, qualquer atividade que não esteja
+    sendo executada de acordo com a boa técnica ou que ponha em risco a segurança de
+    pessoas ou bens de terceiros;
+11.12.​ Manter, durante toda a vigência do contrato, em compatibilidade com as obrigações
+    assumidas, todas as condições exigidas para habilitação na licitação;
+11.13.​ Cumprir, durante todo o período de execução do contrato, a reserva de cargos
+    prevista em lei para pessoa com deficiência, para reabilitado da Previdência Social ou
+    para aprendiz, bem como as reservas de cargos previstas na legislação (Art. 116 da Lei
+    n.º 14.133/ 2021);
+11.14.​ Comprovar a reserva de cargos a que se refere à cláusula acima, no prazo fixado
+    pelo fiscal do contrato, com a indicação dos empregados que preencheram as referidas
+    vagas (Art. 116, parágrafo único, da Lei n.º 14.133/2021);
+11.15.​ Guardar sigilo sobre todas as informações obtidas em decorrência do cumprimento
+    do contrato;
+
+
+
+
+                                       floripa.sc.gov.br                           57 de 69
+   11.16.​ Arcar com o ônus decorrente de eventual equívoco no dimensionamento dos
+      quantitativos de sua proposta, inclusive quanto aos custos variáveis decorrentes de
+      fatores futuros e incertos, devendo complementá-los caso o previsto inicialmente em
+      sua proposta não seja satisfatório para o atendimento do objeto da contratação, exceto
+      quando ocorrer algum dos eventos arrolados no art. 124, II, d, da Lei n.º 14.133/2021;
+   11.17.​ Cumprir, além dos postulados legais vigentes de âmbito federal, estadual ou
+      municipal, as normas de segurança do CONTRATANTE;
+
+
+12.​RESPONSABILIDADES DO CONTRATANTE
+   12.1.​ São obrigações do CONTRATANTE, exigir o cumprimento de todas as obrigações
+      assumidas pelo CONTRATADO;
+   12.2.​ Receber o objeto no prazo e condições estabelecidas neste Termo de Referência;
+   12.3.​ Notificar o CONTRATADO por escrito sobre vícios, defeitos ou incorreções
+      verificadas no objeto fornecido, para que seja por ele substituído, reparado ou corrigido,
+      no total ou em parte, às suas expensas;
+   12.4.​ Acompanhar e fiscalizar a execução do contrato e o cumprimento das obrigações
+      pelo CONTRATADO;
+   12.5.​ Comunicar a empresa para emissão de Nota Fiscal no que for pertinente à parcela
+      incontroversa da execução do objeto, para efeito de liquidação e pagamento, quando
+      houver controvérsia sobre a execução do objeto, quanto à dimensão, qualidade e
+      quantidade, conforme o art. 143 da Lei n.º 14.133/2021;
+   12.6.​ Efetuar o pagamento ao CONTRATADO do valor correspondente à execução do
+      objeto, no prazo, forma e condições estabelecidos no presente Contrato e no Termo de
+      Referência;
+   12.7.​ Aplicar ao CONTRATADO as sanções previstas na lei;
+   12.8.​ Cientificar o órgão de representação da Controladoria Geral do Município para
+      adoção das medidas cabíveis quando do descumprimento de obrigações pelo
+      CONTRATADO;
+   12.9.​ Explicitamente   emitir   decisão   sobre todas as solicitações e reclamações
+      relacionadas à execução do presente contrato, ressalvados os requerimentos
+      manifestamente impertinentes, meramente protelatórios ou de nenhum interesse para a
+      boa execução do ajuste;
+   12.10.​ A Administração não responderá por quaisquer compromissos assumidos pelo
+      CONTRATADO com terceiros, ainda que vinculados à execução do contrato, bem como
+      por qualquer dano causado a terceiros em decorrência de ato do CONTRATADO, de
+      seus empregados, prepostos ou subordinados.
+
+                                         floripa.sc.gov.br                            58 de 69
+13.​INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+   13.1.​ Comete      infração   administrativa,   nos   termos    da   Lei   n.º   14.133/2021,   o
+         CONTRATADO que:
+
+   a)​       Der causa à inexecução parcial do contrato;
+
+   b)​       Der causa à inexecução parcial do contrato que cause grave dano à Administração
+   ou ao funcionamento dos serviços públicos ou ao interesse coletivo;
+
+   c)​       Der causa à inexecução total do contrato;
+
+   d)​       Ensejar o retardamento da execução ou da entrega do objeto da contratação sem
+   motivo justificado;
+
+   e)​       Apresentar documentação falsa ou prestar declaração falsa durante a execução do
+   contrato;
+
+   f)​       Praticar ato fraudulento na execução do contrato;
+
+   g)​       Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+
+   h)​       Praticar ato lesivo previsto no art. 5º da Lei n.º 12.846, de 1º de agosto de 2013.
+   13.2.​ Serão aplicadas ao CONTRATADO que incorrer nas infrações acima descritas as
+         seguintes sanções:
+
+   ●​        Advertência, quando o CONTRATADO der causa à inexecução parcial do contrato,
+   sempre que não se justificar a imposição de penalidade mais grave (Art. 156, §2º, da Lei
+   n.º 14.133/2021);
+
+   ●​        Impedimento de licitar e contratar, quando praticadas as condutas descritas nas
+   alíneas “b”, “c” e “d” do subitem acima deste contrato, sempre que não se justificar a
+   imposição de penalidade mais grave (Art. 156, § 4º, da Lei n.º 14.133/2021);
+
+   ●​        Declaração de inidoneidade para licitar e contratar, quando praticadas as
+   condutas descritas nas alíneas “e”, “f”, “g” e “h” do subitem acima deste contrato, bem
+   como nas alíneas “b”, “c” e “d”, que justifiquem a imposição de penalidade mais grave (Art.
+   156, §5º, da Lei n.º 14.133/2021).
+
+   ●​        Multa:
+
+ I.​ Moratória de 1% (um por cento) por dia de atraso injustificado sobre o valor da parcela
+  inadimplida, até o limite de 20 (vinte) dias;
+
+
+
+
+                                            floripa.sc.gov.br                             59 de 69
+II.​ O atraso superior a 20 (vinte) dias autoriza a Administração a promover a extinção do
+  contrato por descumprimento ou cumprimento irregular de suas cláusulas, conforme dispõe
+  o inciso I do art. 137 da Lei n.º 14.133/2021.
+
+III.​ Compensatória de 20% (vinte por cento) sobre o valor total do contrato, no caso de
+  inexecução total do objeto.
+
+  13.3.​ A aplicação das sanções previstas neste termo não exclui, em hipótese alguma, a
+      obrigação de reparação integral do dano causado ao CONTRATANTE (Art. 156, §9º, da
+      Lei n.º 14.133/2021);
+  13.4.​ Todas as sanções previstas neste termo poderão ser aplicadas cumulativamente
+      com a multa (Art. 156, §7º, da Lei n.º 14.133/2021);
+          13.4.1.​Antes da aplicação da multa será facultada a defesa do interessado no prazo
+  de 15 (quinze) dias úteis, contado da data de sua intimação (Art. 157, da Lei n.º
+  14.133/2021);
+          13.4.2.​Se a multa aplicada e as indenizações cabíveis forem superiores ao valor do
+  pagamento eventualmente devido pelo CONTRATANTE ao CONTRATADO, além da perda
+  desse valor, a diferença será descontada da garantia prestada ou será cobrada
+  judicialmente (Art. 156, §8º, da Lei n.º 14.133/2021);
+          13.4.3.​Previamente ao encaminhamento à cobrança judicial, a multa poderá ser
+  recolhida administrativamente no prazo máximo de 30 (trinta) dias, a contar da data do
+  recebimento da comunicação enviada pela autoridade competente.
+  13.5.​ A aplicação das sanções realizar-se-á em processo administrativo que assegure o
+      contraditório e a ampla defesa ao CONTRATADO, observando-se o procedimento
+      previsto no caput e parágrafos do art. 158 da Lei n.º 14.133/2021, para as penalidades
+      de impedimento de licitar e contratar e de declaração de inidoneidade para licitar ou
+      contratar;
+  13.6.​ Na aplicação das sanções serão considerados (Art. 156, §1º, da Lei n.º
+      14.133/2021):
+
+   14.​     A natureza e a gravidade da infração cometida;
+
+   15.​     As peculiaridades do caso concreto;
+
+   16.​     As circunstâncias agravantes ou atenuantes;
+
+   17.​     Os danos que dela provierem para o CONTRATANTE;
+
+   18.​     A implantação ou o aperfeiçoamento de programa de integridade, conforme normas
+   e orientações dos órgãos de controle.
+
+
+
+                                          floripa.sc.gov.br                        60 de 69
+13.7.​ Os atos previstos como infrações administrativas na Lei n.º 14.133/2021, ou em
+   outras leis de licitações e contratos da Administração Pública que também sejam
+   tipificados como atos lesivos na Lei n.º 12.846, de 2013, serão apurados e julgados
+   conjuntamente, nos mesmos autos, observados o rito procedimental e autoridade
+   competente definidos na referida Lei (Art. 159 da Lei n.º 14.133/2021);
+13.8.​ A personalidade jurídica do CONTRATADO poderá ser desconsiderada sempre que
+   utilizada com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos
+   ilícitos previstos neste Contrato ou para provocar confusão patrimonial, e, nesse caso,
+   todos os efeitos das sanções aplicadas à pessoa jurídica serão estendidos aos seus
+   administradores e sócios com poderes de administração, à pessoa jurídica sucessora
+   ou à empresa do mesmo ramo com relação de coligação ou controle, de fato ou de
+   direito, com o CONTRATADO, observados, em todos os casos, o contraditório, a ampla
+   defesa e a obrigatoriedade de análise jurídica prévia (Art. 160 da Lei n.º 14.133/2021);
+13.9.​     O CONTRATANTE deverá, no prazo máximo 15 (quinze) dias úteis, contado da
+   data de aplicação da sanção, informar e manter atualizados os dados relativos às
+   sanções por ela aplicadas, para fins de publicidade no Cadastro Nacional de Empresas
+   Inidôneas e Suspensas (CEIS) e no Cadastro Nacional de Empresas Punidas (CNEP),
+   instituídos no âmbito do Poder Executivo Federal (Art. 161 da Lei n.º 14.133/2021);
+13.10.​ As sanções de impedimento de licitar e contratar e declaração de inidoneidade para
+   licitar ou contratar são passíveis de reabilitação na forma do art. 163 da Lei n.º
+   14.133/2021;
+13.11.​ Os débitos do CONTRATADO para com a Administração CONTRATANTE,
+   resultantes de multa administrativa e/ou indenizações, não inscritos em dívida ativa,
+   poderão ser compensados, total ou parcialmente, com os créditos devidos pelo referido
+   órgão, decorrentes deste mesmo contrato ou de outros contratos administrativos que o
+   CONTRATADO possua com o mesmo órgão ora CONTRATANTE.
+
+                                                     Florianópolis, 30 de setembro de 2026.
+
+
+
+         _____________________________​          _____________________________
+    Elizeu Eduardo Czekalski​​       ​       ​      Jaúna Argenta
+    Coordenador do Núcleo​ ​         ​           Administradora - SMLCP
+    de Compras da SMLCP
+
+                        __________________________________
+                               Willyan Kayser da Rosa
+                  Subsecretário de Licitações e Contratos da SMLCP
+
+
+
+                                      floripa.sc.gov.br                            61 de 69
+                             ANEXO II - Minuta da Ata de Registro de Preços
+                                               N.º xxx/xxx/20xx
+
+
+O(A)......(órgão ou entidade pública que gerenciará a ata de registro de preços), com sede no(a)
+......, na cidade de ........, inscrito(a) no CNPJ/MF sob o nº ....., neste ato representado(a) pelo(a)
+...... (cargo e nome), nomeado(a) pela Portaria nº ...... de ..... de ...... de 200..., publicada no .......
+de ..... de ....... de ....., portador da matrícula funcional nº ......, considerando o julgamento da
+licitação na modalidade de pregão, na forma eletrônica, para REGISTRO DE PREÇOS nº
+......./20..., publicada no ...... de ...../...../20....., processo administrativo nº ........, RESOLVE registrar
+os preços da(s) empresa(s) indicada(s) e qualificada(s) nesta ATA, de acordo com a classificação
+por ela(s) alcançada(s) e na(s) quantidade(s) cotada(s), atendendo as condições previstas no
+edital, sujeitando-se as partes às normas constantes na Lei 14.133 de 01 de abril de 2021,
+Decreto 10.024/2019 e Decreto Municipal 24.954/2023, e em conformidade com as disposições a
+seguir:
+
+      1.​      DO OBJETO
+
+   1.1.​      A presente Ata tem por objeto o registro de preços para a eventual contratação de ........
+   , especificado(s) no(s) item(ns).......... do .......... Termo de Referência, anexo ...... [do edital de
+   Licitação nº ........../20...] ou [do Aviso da Contratação Direta nº], que é parte integrante desta
+   Ata, assim como as propostas cujos preços tenham sido registrados, independentemente de
+   transcrição.
+
+      2.​      DOS PREÇOS, ESPECIFICAÇÕES E QUANTITATIVOS
+
+O preço registrado, as especificações do objeto, as quantidades mínimas e máximas de cada
+item, fornecedor(es) e as demais condições ofertadas na(s) proposta(s) são as que seguem:
+Item
+ do                  Fornecedor (razão social, CNPJ/MF, endereço, contatos, representante)
+ TR
+                            Marca                                                                   Prazo
+                                                                                Quant
+                             (se         Modelo                     Quantid                         garan
+            Especificaç                                  Unida                   idade     Valor
+ X                          exigida   (se exigido no                  ade                           tia ou
+                ão                                         de                   Mínim       Un
+                              no         edital)                    Máxima                          valida
+                                                                                   a
+                            edital)                                                                   de
+
+
+
+
+                                                   floripa.sc.gov.br                                 62 de 69
+3.​     ÓRGÃO(S) GERENCIADOR E PARTICIPANTES (s) DA ADESÃO À ATA DE
+REGISTRO DE PREÇOS
+
+3.1.​   O órgão gerenciador será o ......(nome do órgão)....
+3.2.​   Conforme previsão no DECRETO Nº 25.488, DE 23 DE AGOSTO DE 2023, a IRP
+deverá ser divulgada no edital e na respectiva Ata de Registro de Preços contendo,
+expressamente, a previsão de adesão de órgãos não participantes e o respectivo limite das
+quantidades disponíveis.
+
+4.​     VALIDADE DA ATA, FORMALIZAÇÃO DA ATA DE REGISTRO DE PREÇOS
+
+4.1.​   A validade da Ata de Registro de Preços será de 1 (um) ano, contado a partir da data de
+sua publicação, podendo ser prorrogada por igual período, mediante a anuência do fornecedor,
+desde que comprovado o preço vantajoso.
+   4.1.1.​ O contrato decorrente desta ata de registro de preços terá sua vigência adstrita ao
+   que determina o art. 84 da Lei nº 14.133/2021.
+   4.1.2.​ Na formalização do contrato ou do instrumento substituto deverá haver a indicação
+   da disponibilidade dos créditos orçamentários respectivos.
+4.2.​   A contratação com os fornecedores registrados na ata será formalizada pelo órgão por
+intermédio de instrumento contratual, emissão de nota de empenho de despesa, autorização de
+compra ou outro instrumento hábil, conforme o art. 95 da Lei nº 14.133, de 2021.
+   4.2.1.​ O instrumento contratual de que trata o item 5.2. deverá ser assinado no prazo de
+   validade da ata de registro de preços.
+4.3.​   Os contratos decorrentes do sistema de registro de preços poderão ser alterados,
+observado o art. 124 da Lei nº 14.133, de 2021.
+4.4.​   Após a homologação da licitação ou da contratação direta, deverão ser observadas as
+seguintes condições para formalização da ata de registro de preços:
+   4.4.1.​ Serão registrados na ata os preços e os quantitativos do adjudicatário, devendo ser
+   observada a possibilidade de o licitante oferecer ou não proposta em quantitativo inferior ao
+   máximo previsto no edital ou no aviso de contratação direta e se obrigar nos limites dela;
+   4.4.2.​ Será respeitada, nas contratações, a ordem de classificação dos licitantes ou dos
+   fornecedores registrados na ata.
+4.5.​   A habilitação dos licitantes que comporão o cadastro de reserva somente será efetuada
+quando houver necessidade de contratação dos licitantes remanescentes, nas seguintes
+hipóteses:
+   4.5.1.​ Quando o licitante vencedor não assinar a ata de registro de preços, no prazo e nas
+   condições estabelecidos no edital ou no aviso de contratação direta; e
+
+
+
+                                            floripa.sc.gov.br                          63 de 69
+   4.5.2.​ Quando houver o cancelamento do registro do licitante ou do registro de preços nas
+   hipóteses previstas no item 8.
+4.6.​   O preço registrado com indicação dos licitantes e fornecedores será divulgado no PNCP
+e ficará disponibilizado durante a vigência da ata de registro de preços.
+4.7.​   Após a homologação da licitação ou da contratação direta, o licitante mais bem
+classificado ou o fornecedor, no caso da contratação direta, será convocado para assinar a ata
+de registro de preços, no prazo e nas condições estabelecidos no edital de licitação ou no aviso
+de contratação direta, sob pena de decair o direito, sem prejuízo das sanções previstas na Lei
+nº 14.133, de 2021.
+   4.7.1.​ O prazo de convocação poderá ser prorrogado 1 (uma) vez, por igual período,
+   mediante solicitação do licitante ou fornecedor convocado, desde que apresentada dentro
+   do prazo, devidamente justificada, e que a justificativa seja aceita pela Administração.
+4.8.​   Quando o convocado não assinar a ata de registro de preços no prazo e nas condições
+estabelecidos no edital ou no aviso de contratação, observando o item 5.7 e subitens, fica
+facultado à Administração convocar os licitantes remanescentes do cadastro de reserva, na
+ordem de classificação, para fazê-lo em igual prazo e nas condições propostas pelo primeiro
+classificado.
+4.9.​   Na hipótese de nenhum dos licitantes que trata o item 5.8., aceitar a contratação nos
+termos do item anterior, a Administração, observados o valor estimado e sua eventual
+atualização nos termos do edital ou do aviso de contratação direta, poderá:
+   4.9.1.​ Convocar para negociação os demais licitantes ou fornecedores remanescentes
+   cujos preços foram registrados sem redução, observada a ordem de classificação, com
+   vistas à obtenção de preço melhor, mesmo que acima do preço do adjudicatário; ou
+   4.9.2.​ Adjudicar e firmar o contrato nas condições ofertadas pelos licitantes ou
+   fornecedores remanescentes, atendida a ordem classificatória, quando frustrada a
+   negociação de melhor condição.
+4.10.​ A existência de preços registrados implicará compromisso de fornecimento nas
+condições estabelecidas, mas não obrigará a Administração a contratar, facultada a realização
+de licitação específica para a aquisição pretendida, desde que devidamente justificada.
+
+5.​     ALTERAÇÃO OU ATUALIZAÇÃO DOS PREÇOS REGISTRADOS
+
+5.1.​   Os preços registrados poderão ser alterados ou atualizados em decorrência de eventual
+redução dos preços praticados no mercado ou de fato que eleve o custo dos bens, das obras
+ou dos serviços registrados, nas seguintes situações:
+   5.1.1.​ Em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos
+   imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução da
+
+
+                                          floripa.sc.gov.br                             64 de 69
+   ata tal como pactuada, nos termos da alínea “d” do inciso II do caput do art. 124 da Lei nº
+   14.133, de 2021;
+   5.1.2.​ Em caso de criação, alteração ou extinção de quaisquer tributos ou encargos legais
+   ou a superveniência de disposições legais, com comprovada repercussão sobre os preços
+   registrados;
+   5.1.3.​ Na hipótese de previsão no edital ou no aviso de contratação direta de cláusula de
+   reajustamento ou repactuação sobre os preços registrados, nos termos da Lei nº 14.133, de
+   2021.
+        5.1.3.1.​      No caso do reajustamento, deverá ser respeitada a contagem da
+        anualidade e o índice previsto para a contratação;
+        5.1.3.2.​      No caso da repactuação, poderá ser a pedido do interessado, conforme
+        critérios definidos para a contratação.
+
+6.​       NEGOCIAÇÃO DE PREÇOS REGISTRADOS
+
+6.1.​    Na hipótese de o preço registrado tornar-se superior ao preço praticado no mercado por
+motivo superveniente, o órgão ou entidade gerenciadora convocará o fornecedor para negociar
+a redução do preço registrado.
+   6.1.1.​ Caso não aceite reduzir seu preço aos valores praticados pelo mercado, o
+   fornecedor será liberado do compromisso assumido quanto ao item registrado, sem
+   aplicação de penalidades administrativas.
+   6.1.2.​ Na hipótese prevista no item anterior, o gerenciador convocará os fornecedores do
+   cadastro de reserva, na ordem de classificação, para verificar se aceitam reduzir seus
+   preços aos valores de mercado e não convocará os licitantes ou fornecedores que tiveram
+   seu registro cancelado.
+   6.1.3.​ Se não obtiver êxito nas negociações, o órgão ou entidade gerenciadora procederá
+   ao cancelamento da ata de registro de preços, adotando as medidas cabíveis para obtenção
+   de contratação mais vantajosa.
+   6.1.4.​ Na hipótese de redução do preço registrado, o gerenciador comunicará aos órgãos e
+   às entidades que tiverem firmado contratos decorrentes da ata de registro de preços para
+   que avaliem a conveniência e a oportunidade de diligenciarem negociação com vistas à
+   alteração contratual, observado o disposto no art. 124 da Lei nº 14.133, de 2021.
+6.2.​    Na hipótese de o preço de mercado tornar-se superior ao preço registrado e o
+fornecedor não poder cumprir as obrigações estabelecidas na ata, será facultado ao fornecedor
+requerer ao gerenciador a alteração do preço registrado, mediante comprovação de fato
+superveniente que supostamente o impossibilite de cumprir o compromisso.
+
+
+
+                                             floripa.sc.gov.br                         65 de 69
+   6.2.1.​ Neste caso, o fornecedor encaminhará, juntamente com o pedido de alteração, a
+   documentação comprobatória ou a planilha de custos que demonstre a inviabilidade do
+   preço registrado em relação às condições inicialmente pactuadas.
+   6.2.2.​ Não hipótese de não comprovação da existência de fato superveniente que
+   inviabilize o preço registrado, o pedido será indeferido pelo órgão ou entidade gerenciadora
+   e o fornecedor deverá cumprir as obrigações estabelecidas na ata, sob pena de
+   cancelamento do seu registro, nos termos do item 8, sem prejuízo das sanções previstas na
+   Lei nº 14.133, de 2021, e na legislação aplicável.
+   6.2.3.​ Na hipótese de cancelamento do registro do fornecedor, nos termos do item anterior,
+   o gerenciador convocará os fornecedores do cadastro de reserva, na ordem de
+   classificação, para verificar se aceitam manter seus preços registrados, observado o
+   disposto no item 5.5.
+   6.2.4.​ Se não obtiver êxito nas negociações, o órgão ou entidade gerenciadora procederá
+   ao cancelamento da ata de registro de preços, nos termos do item 8, e adotará as medidas
+   cabíveis para a obtenção da contratação mais vantajosa.
+   6.2.5.​ Na hipótese de comprovação da majoração do preço de mercado que inviabilize o
+   preço registrado, conforme previsto no item 7.2, o órgão ou entidade gerenciadora atualizará
+   o preço registrado, de acordo com a realidade dos valores praticados pelo mercado.
+   6.2.6.​ O órgão ou entidade gerenciadora comunicará aos órgãos e às entidades que
+   tiverem firmado contratos decorrentes da ata de registro de preços sobre a efetiva alteração
+   do preço registrado, para que avaliem a necessidade de alteração contratual, observado o
+   disposto no art. 124 da Lei nº 14.133, de 2021.
+
+7.​       CANCELAMENTO DO REGISTRO DO LICITANTE VENCEDOR E DOS PREÇOS
+REGISTRADOS
+
+7.1.​    O registro do fornecedor será cancelado pelo gerenciador, quando o fornecedor:
+   7.1.1.​ Descumprir as condições da ata de registro de preços, sem motivo justificado;
+   7.1.2.​ Não retirar a nota de empenho, ou instrumento equivalente, no prazo estabelecido
+   pela Administração sem justificativa razoável;
+   7.1.3.​ Não aceitar manter seu preço registrado, na hipótese prevista no artigo 27, § 2º, do
+   Decreto nº 11.462, de 2023; ou
+   7.1.4.​ Sofrer sanção prevista nos incisos III ou IV do caput do art. 156 da Lei nº 14.133, de
+   2021.
+        7.1.4.1.​    Na hipótese de aplicação de sanção prevista nos incisos III ou IV do caput
+        do art. 156 da Lei nº 14.133, de 2021, caso a penalidade aplicada ao fornecedor não
+        ultrapasse o prazo de vigência da ata de registro de preços, poderá o órgão ou a
+
+
+                                          floripa.sc.gov.br                            66 de 69
+         entidade gerenciadora poderá, mediante decisão fundamentada, decidir pela manutenção
+         do registro de preços, vedadas contratações derivadas da ata enquanto perdurarem os
+         efeitos da sanção.
+7.2.​     O cancelamento de registros nas hipóteses previstas na legislação, será formalizado
+por despacho do órgão ou da entidade gerenciadora, garantidos os princípios do contraditório e
+da ampla defesa.
+7.3.​     Na hipótese de cancelamento do registro do fornecedor, o órgão ou a entidade
+gerenciadora poderá convocar os licitantes que compõem o cadastro de reserva, observada a
+ordem de classificação.
+7.4.​     O cancelamento dos preços registrados poderá ser realizado pelo gerenciador, em
+determinada ata de registro de preços, total ou parcialmente, nas seguintes hipóteses, desde
+que devidamente comprovadas e justificadas:
+   7.4.1.​ Por razão de interesse público;
+   7.4.2.​ A pedido do fornecedor, decorrente de caso fortuito ou força maior; ou
+   7.4.3.​ Se não houver êxito nas negociações, nas hipóteses em que o preço de mercado
+   tornar-se superior ou inferior ao preço registrado, nos termos dos artigos 26, § 3º e 27, § 4º,
+   ambos do Decreto nº 11.462, de 2023.
+
+8.​        CONDIÇÕES DE PAGAMENTO
+
+8.1.​     Os pagamentos serão realizados a partir do dia 21 do mês subsequente ao da entrega
+dos relatórios com as respectivas notas fiscais, de acordo com a Instrução Normativa n.º
+005/SMF/GAB/2025.
+   8.1.1.​ No caso das datas descritas recair em feriado, final de semana ou que não seja
+   possível o expediente público, será efetivada a ação descrita no próximo dia útil;
+   8.1.2.​ Os pagamentos serão efetuados mediante a apresentação de documentos
+   financeiros que deverão ser entregues na Diretoria Financeira da SMF, dentro das condições
+   exigidas pela legislação vigente, até o dia 25 de cada mês, e serão pagas a partir do dia 21
+   do mês subsequente.
+8.2.​     No que se refere à retenção do imposto de renda na fonte, o município de Florianópolis
+aplicará o disposto no Decreto municipal n.º 23.946/2022 e na Instrução Normativa n.º
+002/SMF/2022, de 05/05/2023 que regulamentam a matéria em função da Decisão do Supremo
+Tribunal Federal no Recurso Extraordinário n.º 1.293.453/RS, Tema 1130, com repercussão
+geral.
+
+
+
+
+                                             floripa.sc.gov.br                          67 de 69
+9.​      DAS PENALIDADES
+
+9.1.​    O descumprimento da Ata de Registro de Preços ensejará aplicação das penalidades
+estabelecidas no edital ou no aviso de contratação direta.
+9.2.​    É da competência do gerenciador a aplicação das penalidades decorrentes do
+descumprimento do pactuado nesta ata de registro de preço.
+
+10.​     CONDIÇÕES GERAIS
+
+10.1.​ As condições gerais de execução do objeto, tais como os prazos e endereços para
+entrega e recebimento, as obrigações da Administração e do fornecedor registrado,
+pagamentos, penalidades, publicação e demais condições pertinentes ao objeto, encontram-se
+definidos no Termo de Referência, ANEXO AO EDITAL OU AVISO DE CONTRATAÇÃO
+DIRETA.
+10.2.​ No que se refere à retenção do imposto de renda na fonte, o município de Florianópolis
+aplicará o disposto no Decreto municipal n.23.946/2022 e na Instrução Normativa n.
+002/SMF/2022, de 05/05/2023 que regulamentam a matéria em função da Decisão do Supremo
+Tribunal Federal no Recurso Extraordinário nº 1.293.453/RS, Tema 1130, com repercussão
+geral.
+10.3.​ No caso de adjudicação por preço global de grupo de itens, só será admitida a
+contratação de parte de itens do grupo se houver prévia pesquisa de mercado e demonstração
+de sua vantagem para o órgão ou a entidade.
+10.4.​ Para firmeza e validade do pactuado, a presente Ata foi lavrada em três vias de igual
+teor, que, depois de lida e achada em ordem, vai assinada pelas partes e encaminhada cópia
+aos demais órgãos participantes (se houver).
+                                                                                  Local e data
+                                        Assinaturas
+
+
+Representante legal do órgão gerenciador e representante(s) legal(is) do(s) fornecedor(es).
+
+
+
+
+                                         floripa.sc.gov.br                          68 de 69
+                                   ANEXO III
+       PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS N.º 459/SMLCP/SULIC/2026
+                          Modelo de Proposta de Preços
+
+
+À
+Secretaria Municipal de Licitações Contratos e Parcerias
+Subsecretaria de Licitações e Contratos
+
+Nome: _______ Endereço: ______ Cidade: ______ UF: ____ CEP: ______ CNPJ Nº: _______
+Telefone/Fax: ______
+
+Responsável pela Assinatura do(a) Contrato/Ata:
+Nome: _____________ Cargo/Função: __________ Telefone/Fax: _______ Estado Civil: _____
+RG Nº: __________
+
+Responsável NOMEADO pelo Licitante, para representá-lo:
+Nome: _________ Cargo/Função: _______ Telefone/Fax: ______ Estado Civil: _____ RG Nº:
+_______ E-mail: ____.
+
+A presente proposta tem como objeto a execução dos _____ abaixo discriminados, de acordo com
+as especificações constantes neste Edital.
+
+
+                                                                         Valor       Valor total
+ Item      Qntd      Unid.                 Especificação
+                                                                      unitário R$        R$
+                              XXXXXXXXXXXXXXX:
+                              Xxxxxxxxxx
+  01       00       UNID.                                                               0,00
+                                                                         0,00
+
+
+Valor total da Proposta, por extenso:
+Validade total da Proposta: 60 dias
+Declaro, expressamente, que o preço proposto está relacionado ao fornecimento dos produtos
+previstos neste Edital e seu Termo de Referência.
+
+
+______________, ____ de __________ de 2026.
+
+
+
+
+                          ____________________________________
+                             (Nome e Assinatura do Responsável)
+
+
+
+
+                                            floripa.sc.gov.br                       69 de 69
+

@@ -3,6 +3,7 @@ import type { DatabaseSync } from "node:sqlite";
 
 import { analyzePrices } from "../../core/analysis.ts";
 import type { PriceAnalysis } from "../../core/types.ts";
+import { consultarNorma } from "../normas/index.ts";
 import { ConsultaInvalidaError, pesquisarPrecos, type ResultadoPesquisa } from "../pesquisa.ts";
 import type { PncpSource } from "../types.ts";
 
@@ -100,6 +101,34 @@ export const TOOLS: Anthropic.Beta.BetaTool[] = [
       type: "object",
       properties: { aba: { type: "string", enum: ["etp", "mapa"] } },
       required: ["aba"],
+      additionalProperties: false,
+    },
+    strict: true,
+  },
+  {
+    name: "consultar_norma",
+    description:
+      "Busca trechos da base normativa: Lei 14.133/2021 (por artigo), Decreto Municipal 24.954/2023 " +
+      "de Florianópolis (regulamenta a lei no município) e Edital PE 459/2026 de Florianópolis " +
+      "(registro de preços de computadores e notebooks, com o Termo de Referência no anexo I). " +
+      "Devolve os trechos mais relevantes com fonte, referência (artigo ou página/item) e texto. " +
+      "Use para qualquer pergunta sobre regra, prazo, procedimento, requisito ou fundamento legal, " +
+      "e para justificar a pesquisa de preços no ETP. Se a pergunta citar um artigo, inclua-o na consulta " +
+      '(ex.: "art. 23 parâmetros pesquisa de preços").',
+    input_schema: {
+      type: "object",
+      properties: {
+        consulta: {
+          type: "string",
+          description: "Termos da busca em português, com as palavras que devem aparecer no texto.",
+        },
+        fonte: {
+          type: "string",
+          enum: ["todas", "lei_14133", "decreto_24954", "edital_459"],
+          description: "Restringe a um documento; use todas quando não souber onde está.",
+        },
+      },
+      required: ["consulta", "fonte"],
       additionalProperties: false,
     },
     strict: true,
@@ -236,6 +265,34 @@ export async function executarTool(
       if (aba !== "etp" && aba !== "mapa")
         return { conteudo: { erro: "aba inválida" }, erro: true };
       return { conteudo: { ok: true }, acao: { type: "tab", tab: aba } };
+    }
+
+    case "consultar_norma": {
+      const consulta = typeof entrada.consulta === "string" ? entrada.consulta.trim() : "";
+      if (consulta.length < 3) return { conteudo: { erro: "consulta vazia" }, erro: true };
+      const fonte =
+        typeof entrada.fonte === "string" && entrada.fonte !== "todas" ? entrada.fonte : undefined;
+      const r = await consultarNorma(consulta, { fonteId: fonte });
+      return {
+        conteudo: {
+          trechos: r.trechos.map((t) => ({
+            fonte: t.fonte,
+            referencia: t.referencia,
+            relevancia: t.relevancia,
+            link: t.url,
+            texto: t.texto,
+          })),
+          ...(r.trechos.length
+            ? {}
+            : { aviso: "Nada encontrado na base normativa para essa consulta." }),
+          ...(r.indisponiveis.length
+            ? {
+                indisponiveis: r.indisponiveis,
+                avisoIndisponiveis: "Fora da base agora; não cite de memória.",
+              }
+            : {}),
+        },
+      };
     }
 
     default:

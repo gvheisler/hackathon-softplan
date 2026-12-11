@@ -1,0 +1,23 @@
+[
+  {
+    "id": "lei_14133",
+    "arquivo": "lei-14133-2021.txt",
+    "fonte": "Lei 14.133/2021",
+    "tipo": "lei",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+  },
+  {
+    "id": "decreto_24954",
+    "arquivo": "decreto-24954-2023-florianopolis.txt",
+    "fonte": "Decreto Municipal 24.954/2023 (Florianópolis)",
+    "tipo": "decreto",
+    "url": null
+  },
+  {
+    "id": "edital_459",
+    "arquivo": "edital-pe-459-2026-florianopolis.txt",
+    "fonte": "Edital PE 459/2026 (Florianópolis)",
+    "tipo": "edital",
+    "url": "https://wbc.pmf.sc.gov.br/"
+  }
+]

@@ -29,7 +29,7 @@ server/              backend (Node, sem Next): base SQLite, cliente do PNCP, col
 app/api/             rotas /api/pesquisa, /api/chat e /api/coleta
 ```
 
-Fora de `src`: `prompts/system.md` (system prompt do chat), `data/seed/` (base inicial versionada), `scripts/coletar.ts` (refresh manual).
+Fora de `src`: `prompts/system.md` (system prompt do chat), `data/seed/` (base inicial versionada), `data/normas/` (base normativa do chat), `scripts/coletar.ts` (refresh manual) e `scripts/baixar-normas.ts`.
 
 `src/core` e `src/server` não importam nada do Next: dá para extrair para um serviço próprio sem alterações.
 
@@ -51,6 +51,7 @@ Abra http://localhost:3000.
 | `npm run build`     | build de produção                               |
 | `npm test`          | testes de `src/core` e `src/server` (node:test) |
 | `npm run coleta`    | refresh da base a partir do PNCP                |
+| `npm run normas`    | baixa a Lei 14.133/2021 do Planalto             |
 | `npm run typecheck` | TypeScript                                      |
 | `npm run lint`      | ESLint                                          |
 | `npm run format`    | Prettier                                        |
@@ -84,7 +85,20 @@ A base sobe sozinha na primeira consulta a partir de `data/seed/precos-pncp.json
 
 ### Chat
 
-`/api/chat` usa o Claude (`ANTHROPIC_MODEL`, padrão `claude-sonnet-5-5`) com as tools de `src/server/chat/tools.ts`: `pesquisar_precos`, `analisar_pesquisa_atual` e as ações na tela `desconsiderar_precos`, `restaurar_precos`, `abrir_documento`. O modelo nunca calcula: os números vêm das tools. O system prompt fica em `etto/prompts/system.md` (placeholder; os comentários HTML não vão para o modelo). Variáveis em `etto/.env.example`.
+`/api/chat` usa o Claude (`ANTHROPIC_MODEL`, padrão `claude-sonnet-5-5`) com as tools de `src/server/chat/tools.ts`: `pesquisar_precos`, `analisar_pesquisa_atual`, `consultar_norma` e as ações na tela `desconsiderar_precos`, `restaurar_precos`, `abrir_documento`. O modelo nunca calcula: os números vêm das tools, e toda regra citada vem de `consultar_norma` com fonte e referência. O system prompt fica em `etto/prompts/system.md` (os comentários HTML não vão para o modelo). Variáveis em `etto/.env.example`.
+
+### Base normativa (`consultar_norma`)
+
+`src/server/normas/` divide os documentos de `etto/data/normas/` em trechos citáveis e busca com BM25 (em memória, sem dependência):
+
+| Fonte (`id`)                                                   | Como é dividida                       | Referência devolvida     |
+| -------------------------------------------------------------- | ------------------------------------- | ------------------------ |
+| Lei 14.133/2021 (`lei_14133`)                                  | por artigo, texto vigente do Planalto | `art. 23`, link `#art23` |
+| Decreto Municipal 24.954/2023, Florianópolis (`decreto_24954`) | por artigo                            | `art. 25`                |
+| Edital PE 459/2026, Florianópolis (`edital_459`)               | por página, com anexo e item          | `p. 18, item 9.9.1`      |
+
+- A lei não está versionada ainda: rode `npm run normas` (gera `data/normas/lei-14133-2021.txt`) e faça commit. Sem o arquivo, a primeira consulta tenta baixá-la do Planalto (15 s) e guarda em memória; `ETTO_NORMAS_OFFLINE=1` desliga isso. Enquanto a lei não estiver na base, a tool avisa o modelo para não citá-la de memória.
+- Novo documento (manual, modelo de ETP, outro decreto): salve o `.txt` em `data/normas/` (páginas separadas por `\f`, como sai do `pdftotext`) e registre em `fontes.json`. Cabeçalho e rodapé repetidos são removidos sozinhos. Para aparecer como opção de filtro, inclua o `id` no `enum` da tool.
 
 ## Deploy na Vercel
 
@@ -106,4 +120,4 @@ Para adicionar componentes do shadcn: `cd etto && npx shadcn@latest add <compone
 
 - `etto/src/config/site.ts`: resumo do caso real.
 - `/pesquisa`: busca e chat ligados nas rotas reais; se a API falhar, a busca cai nos dados ilustrativos e o chat no assistente simulado.
-- Próximos passos: system prompt final, tool `consultar_norma`, servidor MCP (stdio) reaproveitando `src/server`, cron diário de `/api/coleta`.
+- Próximos passos: versionar a Lei 14.133 (`npm run normas`), incluir a IN SEGES 65/2021 na base normativa, servidor MCP (stdio) reaproveitando `src/server`, cron diário de `/api/coleta`.
