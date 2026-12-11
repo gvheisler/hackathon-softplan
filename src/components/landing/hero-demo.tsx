@@ -112,8 +112,11 @@ export function HeroDemo() {
           <div className="flex min-w-0 items-center gap-2.5">
             <LogoMark className="size-[22px]" />
             <span className="truncate text-sm text-muted-foreground">
-              Pesquisas <span className="text-input">/</span>{" "}
-              <span className="font-semibold text-foreground">Nova pesquisa de preços</span>
+              <span className="hidden sm:inline">
+                Pesquisas <span className="text-input">/</span>{" "}
+              </span>
+              <span className="font-semibold text-foreground">Nova pesquisa</span>
+              <span className="hidden font-semibold text-foreground sm:inline"> de preços</span>
             </span>
           </div>
           <Badge variant={status.variant} size="sm" className="gap-2">
@@ -155,7 +158,7 @@ export function HeroDemo() {
 
           {/* Tabela */}
           <div className="overflow-hidden rounded-2xl border border-border">
-            <div className="grid h-9 grid-cols-[minmax(0,1fr)_96px_108px] items-center gap-2 sm:gap-3 border-b border-border bg-[#fbfaf6] px-4 text-[11px] font-bold tracking-[0.06em] text-muted-foreground uppercase sm:grid-cols-[minmax(0,1fr)_112px_128px_128px]">
+            <div className="grid h-9 grid-cols-[minmax(0,1fr)_96px_108px] items-center gap-2 border-b border-border bg-[#fbfaf6] px-4 text-[11px] font-bold tracking-[0.06em] text-muted-foreground uppercase sm:grid-cols-[minmax(0,1fr)_112px_128px_128px] sm:gap-3">
               <span>Órgão</span>
               <span className="hidden sm:block">Homologação</span>
               <span className="text-right">Valor unitário</span>
@@ -168,7 +171,7 @@ export function HeroDemo() {
                 <div
                   key={row.orgao}
                   className={cn(
-                    "grid h-[42px] grid-cols-[minmax(0,1fr)_96px_108px] items-center gap-2 sm:gap-3 px-4 transition-colors duration-500 sm:grid-cols-[minmax(0,1fr)_112px_128px_128px]",
+                    "grid h-[42px] grid-cols-[minmax(0,1fr)_96px_108px] items-center gap-2 px-4 transition-colors duration-500 sm:grid-cols-[minmax(0,1fr)_112px_128px_128px] sm:gap-3",
                     i > 0 && "border-t border-sand",
                     out ? "bg-[#fffbfa]" : "bg-card",
                   )}
