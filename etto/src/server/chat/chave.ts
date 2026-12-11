@@ -1,12 +1,19 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 
+/** Lê texto em UTF-8 ou UTF-16 (o `>` do PowerShell grava UTF-16LE). */
+function lerTexto(arquivo: string): string {
+  const buf = readFileSync(arquivo);
+  const utf16 = (buf[0] === 0xff && buf[1] === 0xfe) || (buf.length > 1 && buf[1] === 0);
+  return buf.toString(utf16 ? "utf16le" : "utf8").replace(/^\uFEFF/, "");
+}
+
 const NOMES = ["ANTHROPIC_API_KEY", "LLM_API_KEY"] as const;
 
 function lerArquivo(arquivo: string): Record<string, string> {
   const out: Record<string, string> = {};
   if (!existsSync(arquivo)) return out;
-  const texto = readFileSync(arquivo, "utf8").replace(/^﻿/, "");
+  const texto = lerTexto(arquivo).replace(/^﻿/, "");
   for (const linha of texto.split(/\r?\n/)) {
     const m = linha.match(/^\s*(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
     if (!m) continue;
@@ -44,7 +51,7 @@ export function garantirChaveAnthropic(): string | null {
     const vars = lerArquivo(arquivo);
     // último recurso: qualquer sk-ant-... no arquivo (aspas curvas, lixo de copiar/colar)
     const solta = existsSync(arquivo)
-      ? readFileSync(arquivo, "utf8").match(/sk-ant-[A-Za-z0-9_-]{20,}/)?.[0]
+      ? lerTexto(arquivo).match(/sk-ant-[A-Za-z0-9_-]{20,}/)?.[0]
       : undefined;
     const chave = NOMES.map((n) => vars[n]).find(Boolean) ?? solta;
     if (chave) {

@@ -7,6 +7,13 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import path from "node:path";
 
+/** Lê texto em UTF-8 ou UTF-16 (o `>` do PowerShell grava UTF-16LE). */
+function lerTexto(arquivo) {
+  const buf = readFileSync(arquivo);
+  const utf16 = (buf[0] === 0xff && buf[1] === 0xfe) || (buf.length > 1 && buf[1] === 0);
+  return buf.toString(utf16 ? "utf16le" : "utf8").replace(/^\uFEFF/, "");
+}
+
 const etto = path.resolve(import.meta.dirname, "..");
 const agente = path.resolve(etto, "..", "revisa-preco");
 const win = process.platform === "win32";
@@ -17,7 +24,7 @@ const marcador = path.join(venv, ".instalado");
 function lerEnv(arquivo) {
   if (!existsSync(arquivo)) return {};
   const out = {};
-  for (const linha of readFileSync(arquivo, "utf8")
+  for (const linha of lerTexto(arquivo)
     .replace(/^\uFEFF/, "")
     .split(/\r?\n/)) {
     const m = linha.match(/^\s*(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
@@ -46,7 +53,7 @@ if (!env.ANTHROPIC_API_KEY) {
     path.join(etto, "..", ".env.local"),
     path.join(agente, ".env"),
   ]) {
-    const k = existsSync(f) && readFileSync(f, "utf8").match(/sk-ant-[A-Za-z0-9_-]{20,}/)?.[0];
+    const k = existsSync(f) && lerTexto(f).match(/sk-ant-[A-Za-z0-9_-]{20,}/)?.[0];
     if (k) {
       env.ANTHROPIC_API_KEY = k;
       break;
