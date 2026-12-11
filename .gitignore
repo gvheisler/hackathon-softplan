@@ -37,3 +37,6 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# base local de preços (SQLite); o seed versionado fica em frontend/data/seed
+frontend/data/*.sqlite*

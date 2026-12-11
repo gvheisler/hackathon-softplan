@@ -13,7 +13,8 @@ import { REGIONS, type ResearchDataset } from "./datasets";
  * mantendo o mesmo contrato de ações.
  */
 export type AssistantAction =
-  | { type: "exclude"; ids: string[]; justificativa: string; region: string }
+  /** `region` só quando a exclusão é um filtro por região (vira chip com "Desfazer"). */
+  | { type: "exclude"; ids: string[]; justificativa: string; region?: string }
   | { type: "reset" }
   | { type: "tab"; tab: DocumentTab };
 

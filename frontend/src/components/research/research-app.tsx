@@ -11,6 +11,7 @@ import {
   type AssistantReply,
   type DocumentTab,
 } from "@/lib/research/assistant";
+import { conversar, pesquisar } from "@/lib/research/api";
 import { findDataset, type ResearchDataset } from "@/lib/research/datasets";
 import { statusById } from "@/lib/research/status";
 import { downloadText } from "@/lib/download";
@@ -50,7 +51,13 @@ const clock = () => new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", mi
 function chipFor(actions: AssistantAction[]): ChatAction | undefined {
   const a = actions[0];
   if (!a) return undefined;
-  if (a.type === "exclude") return { kind: "filter", label: `Filtro: região ${a.region}` };
+  if (a.type === "exclude")
+    return a.region
+      ? { kind: "filter", label: `Filtro: região ${a.region}` }
+      : {
+          kind: "filter",
+          label: `${a.ids.length} ${a.ids.length === 1 ? "preço desconsiderado" : "preços desconsiderados"}`,
+        };
   if (a.type === "reset") return { kind: "reset", label: "Exclusões desfeitas" };
   return { kind: "tab", label: `Aba: ${TAB_LABEL[a.tab]}`, tab: a.tab };
 }
@@ -75,6 +82,7 @@ export function ResearchApp() {
   const [typing, setTyping] = useState(false);
 
   const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  const busca = useRef<AbortController | null>(null);
   const nextId = useRef(0);
   const docRef = useRef<HTMLElement>(null);
 
@@ -127,7 +135,9 @@ export function ResearchApp() {
 
   function start(q: string) {
     clearTimers();
-    const found = findDataset(q);
+    busca.current?.abort();
+    const controle = new AbortController();
+    busca.current = controle;
     setQuery(q);
     setDataset(null);
     setExclusions({});
@@ -137,10 +147,26 @@ export function ResearchApp() {
     setPhase(0);
     setView("loading");
 
-    const phases = phasesFor(found);
+    const phases = phasesFor(findDataset(q));
     phases.forEach((_, i) => later(() => setPhase(i + 1), PHASE_MS * (i + 1)));
-    later(
-      () => {
+    const animacao = new Promise((r) => later(() => r(null), PHASE_MS * (phases.length + 1)));
+
+    // Busca real (base local + PNCP sob demanda). Se a rota falhar, cai nos dados ilustrativos.
+    Promise.all([pesquisar(q, controle.signal), animacao])
+      .then(([resposta]) => {
+        if (controle.signal.aborted) return;
+        let found: ResearchDataset | null = null;
+        let avisos: string[] = [];
+        if (resposta.ok) {
+          found = resposta.dataset.fontes.length ? resposta.dataset : null;
+          avisos = resposta.avisos;
+        } else if (resposta.motivo === "falha") {
+          console.warn(
+            "[pesquisa] API indisponível, usando dados ilustrativos:",
+            resposta.mensagem,
+          );
+          found = findDataset(q);
+        }
         if (!found) {
           setView("empty");
           return;
@@ -149,12 +175,14 @@ export function ResearchApp() {
         setDataset(found);
         setMessages([
           message("user", q),
-          message("assistant", summarize({ dataset: found, analysis: initial })),
+          message(
+            "assistant",
+            [summarize({ dataset: found, analysis: initial }), ...avisos].join("\n\n"),
+          ),
         ]);
         setView("dash");
-      },
-      PHASE_MS * (phases.length + 1),
-    );
+      })
+      .catch(() => {});
   }
 
   function reset() {
@@ -178,7 +206,7 @@ export function ResearchApp() {
           ...prev,
           ...Object.fromEntries(action.ids.map((id) => [id, action.justificativa])),
         }));
-        setRegion(action.region);
+        if (action.region) setRegion(action.region);
       } else if (action.type === "reset") {
         setExclusions({});
         setRegion(null);
@@ -188,10 +216,8 @@ export function ResearchApp() {
     }
   }
 
-  function send(text: string) {
+  function respondMock(text: string) {
     if (!dataset || !analysis) return;
-    setMessages((m) => [...m, message("user", text)]);
-    setTyping(true);
     const reply = respond(text, {
       dataset,
       analysis,
@@ -202,6 +228,56 @@ export function ResearchApp() {
       setMessages((m) => [...m, message("assistant", reply.text, reply)]);
       apply(reply.actions);
     }, REPLY_MS);
+  }
+
+  /** Chat real (/api/chat, Claude + tools) com streaming; sem chave no servidor, usa o simulado. */
+  async function send(text: string) {
+    if (!dataset || !analysis) return;
+    const historico = [...messages, message("user", text)];
+    setMessages(historico);
+    setTyping(true);
+
+    const id = nextId.current++;
+    const acoes: AssistantAction[] = [];
+    let texto = "";
+    const atualizar = () =>
+      setMessages((m) => {
+        const atual: ChatMessage = {
+          id,
+          role: "assistant",
+          text: texto,
+          time: clock(),
+          action: chipFor(acoes),
+        };
+        return m.some((x) => x.id === id) ? m.map((x) => (x.id === id ? atual : x)) : [...m, atual];
+      });
+
+    try {
+      const status = await conversar(
+        historico.map((m) => ({ role: m.role, text: m.text })),
+        { consulta: query, exclusoes: exclusions },
+        (ev) => {
+          if (ev.type === "text") {
+            texto += ev.delta;
+            setTyping(false);
+            atualizar();
+          } else if (ev.type === "action") {
+            acoes.push(ev.action);
+            apply([ev.action]);
+            atualizar();
+          } else if (ev.type === "error") {
+            texto += `${texto ? "\n\n" : ""}${ev.message}`;
+            atualizar();
+          }
+        },
+      );
+      if (status === "indisponivel") return respondMock(text);
+      setTyping(false);
+    } catch {
+      setTyping(false);
+      texto += `${texto ? "\n\n" : ""}Não consegui falar com o assistente agora.`;
+      atualizar();
+    }
   }
 
   function toggle(id: string, include: boolean) {
