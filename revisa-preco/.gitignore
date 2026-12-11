@@ -1,0 +1,11 @@
+# Segredos (chave do LLM)
+.env
+
+# Cache bruto das respostas do PNCP (data/itens_homologados.csv continua versionado)
+data/_cache/
+
+# Python e ferramentas
+__pycache__/
+.venv/
+.pytest_cache/
+.hypothesis/

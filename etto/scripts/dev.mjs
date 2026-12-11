@@ -1,0 +1,128 @@
+// Sobe o painel (next dev) e o agente Python Revisa Preço (uvicorn) com um comando só.
+//   npm run dev
+// A chave fica só em etto/.env.local (ANTHROPIC_API_KEY); o agente recebe a mesma.
+// Na primeira vez cria revisa-preco/.venv e instala as dependências.
+import { spawn, spawnSync } from "node:child_process";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
+import path from "node:path";
+
+const etto = path.resolve(import.meta.dirname, "..");
+const agente = path.resolve(etto, "..", "revisa-preco");
+const win = process.platform === "win32";
+const venv = path.join(agente, ".venv");
+const py = path.join(venv, win ? "Scripts" : "bin", win ? "python.exe" : "python");
+const marcador = path.join(venv, ".instalado");
+
+function lerEnv(arquivo) {
+  if (!existsSync(arquivo)) return {};
+  const out = {};
+  for (const linha of readFileSync(arquivo, "utf8").split(/\r?\n/)) {
+    const m = linha.match(/^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
+    if (!m) continue;
+    let v = m[2];
+    if (/^(["']).*\1$/.test(v)) v = v.slice(1, -1);
+    else v = v.replace(/\s+#.*$/, "");
+    out[m[1]] = v;
+  }
+  return out;
+}
+
+const env = {
+  ...lerEnv(path.join(etto, ".env")),
+  ...lerEnv(path.join(etto, ".env.local")),
+  ...process.env,
+};
+const porta = env.REVISA_PRECO_PORT || "8000";
+const filhos = [];
+
+function pythonDoSistema() {
+  for (const cmd of win ? ["py", "python", "python3"] : ["python3", "python"]) {
+    const r = spawnSync(cmd, ["--version"], { encoding: "utf8" });
+    const v = `${r.stdout}${r.stderr}`.match(/Python (\d+)\.(\d+)/);
+    if (r.status === 0 && v && (+v[1] > 3 || (+v[1] === 3 && +v[2] >= 12))) return cmd;
+  }
+  return null;
+}
+
+function prepararAgente() {
+  if (!existsSync(agente)) return false;
+  if (existsSync(py) && existsSync(marcador)) return true;
+  const sistema = pythonDoSistema();
+  if (!sistema) {
+    console.warn(
+      "[agente] Python 3.12+ não encontrado: /revisar fica indisponível (o resto funciona).",
+    );
+    return false;
+  }
+  console.log(
+    "[agente] primeira execução: criando revisa-preco/.venv e instalando dependências...",
+  );
+  const passos = [
+    [sistema, ["-m", "venv", venv]],
+    [py, ["-m", "pip", "install", "-q", "-r", path.join(agente, "requirements.txt")]],
+  ];
+  for (const [cmd, args] of passos) {
+    if (existsSync(py) && cmd === sistema) continue;
+    const r = spawnSync(cmd, args, { stdio: "inherit", cwd: agente });
+    if (r.status !== 0) {
+      console.warn("[agente] falha na instalação: /revisar fica indisponível (o resto funciona).");
+      return false;
+    }
+  }
+  writeFileSync(marcador, new Date().toISOString());
+  return true;
+}
+
+function prefixar(stream, rotulo) {
+  let resto = "";
+  stream.on("data", (chunk) => {
+    const linhas = (resto + chunk).split(/\r?\n/);
+    resto = linhas.pop() ?? "";
+    for (const l of linhas) if (l.trim()) console.log(`${rotulo} ${l}`);
+  });
+}
+
+function encerrar(codigo = 0) {
+  for (const f of filhos) if (f.exitCode === null) f.kill("SIGTERM");
+  process.exit(codigo);
+}
+process.on("SIGINT", () => encerrar(0));
+process.on("SIGTERM", () => encerrar(0));
+
+const temAgente = prepararAgente();
+if (temAgente) {
+  const filho = spawn(py, ["-m", "uvicorn", "api:app", "--port", porta], {
+    cwd: agente,
+    env: {
+      ...env,
+      LLM_MODEL: env.LLM_MODEL || env.ANTHROPIC_MODEL || "claude-sonnet-5-5",
+      PYTHONUNBUFFERED: "1",
+    },
+  });
+  prefixar(filho.stdout, "[agente]");
+  prefixar(filho.stderr, "[agente]");
+  filho.on(
+    "exit",
+    (c) => c && console.warn(`[agente] saiu com código ${c}; /revisar fica indisponível.`),
+  );
+  filhos.push(filho);
+  if (!env.ANTHROPIC_API_KEY && !env.LLM_API_KEY)
+    console.warn(
+      "[agente] sem ANTHROPIC_API_KEY em etto/.env.local: o agente responde 'não configurado'.",
+    );
+}
+
+const nextBin = createRequire(import.meta.url).resolve("next/dist/bin/next");
+const next = spawn(process.execPath, [nextBin, "dev", ...process.argv.slice(2)], {
+  cwd: etto,
+  stdio: "inherit",
+  env: {
+    ...process.env,
+    ...(temAgente && !env.REVISA_PRECO_URL
+      ? { REVISA_PRECO_URL: `http://localhost:${porta}` }
+      : {}),
+  },
+});
+filhos.push(next);
+next.on("exit", (c) => encerrar(c ?? 0));
