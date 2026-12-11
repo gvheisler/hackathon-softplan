@@ -61,7 +61,7 @@ CAMINHO_ENV = RAIZ / ".env"
 load_dotenv(CAMINHO_ENV)
 
 MAX_RODADAS = 8      # chamadas à API por pergunta
-MAX_TOKENS = 1500    # tokens de saída por chamada
+MAX_TOKENS = 8000    # tokens de saída por chamada (o Sonnet 5.5 pensa antes de responder; 1500 cortava a resposta)
 
 
 def configuracao() -> tuple[str | None, str | None]:
