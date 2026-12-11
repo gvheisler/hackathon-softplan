@@ -39,10 +39,15 @@ const COLUNAS = {
 type Campo = keyof typeof COLUNAS;
 const CAMPOS = Object.keys(COLUNAS) as Campo[];
 
-/** Normaliza a unidade de fornecimento: "UNIDADE", "Und", "un." → "UN". */
+/** Normaliza a unidade de fornecimento: "UNIDADE (UN)", "Und", "UNITÁRIO", "un." → "UN". */
 export function normalizarUnidade(u: string | null | undefined): string {
-  const t = (u ?? "").trim().toUpperCase().replace(/\.$/, "");
-  if (!t || /^(UN|UND|UNID|UNIDADE|UNIDADES|UNIT|UNID\.)$/.test(t)) return "UN";
+  const t = (u ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .trim()
+    .toUpperCase()
+    .replace(/\.$/, "");
+  if (!t || /^UN[A-Z]*\b/.test(t) || /\bUNIDADES?\b|\(UN\)/.test(t)) return "UN";
   return t;
 }
 

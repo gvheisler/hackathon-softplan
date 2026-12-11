@@ -83,6 +83,9 @@ export function ResearchApp() {
 
   const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const busca = useRef<AbortController | null>(null);
+  const regionIds = useRef<string[]>([]);
+  const [fonte, setFonte] = useState<"pncp" | "ilustrativo" | null>(null);
+  const [chatMode, setChatMode] = useState<"ia" | "simulado" | null>(null);
   const nextId = useRef(0);
   const docRef = useRef<HTMLElement>(null);
 
@@ -160,12 +163,14 @@ export function ResearchApp() {
         if (resposta.ok) {
           found = resposta.dataset.fontes.length ? resposta.dataset : null;
           avisos = resposta.avisos;
+          setFonte("pncp");
         } else if (resposta.motivo === "falha") {
           console.warn(
             "[pesquisa] API indisponível, usando dados ilustrativos:",
             resposta.mensagem,
           );
           found = findDataset(q);
+          setFonte("ilustrativo");
         }
         if (!found) {
           setView("empty");
@@ -206,7 +211,10 @@ export function ResearchApp() {
           ...prev,
           ...Object.fromEntries(action.ids.map((id) => [id, action.justificativa])),
         }));
-        if (action.region) setRegion(action.region);
+        if (action.region) {
+          setRegion(action.region);
+          regionIds.current = action.ids;
+        }
       } else if (action.type === "reset") {
         setExclusions({});
         setRegion(null);
@@ -271,7 +279,11 @@ export function ResearchApp() {
           }
         },
       );
-      if (status === "indisponivel") return respondMock(text);
+      if (status === "indisponivel") {
+        setChatMode("simulado");
+        return respondMock(text);
+      }
+      setChatMode("ia");
       setTyping(false);
     } catch {
       setTyping(false);
@@ -291,10 +303,12 @@ export function ResearchApp() {
 
   function clearRegion() {
     if (!region) return;
-    const tag = `região ${region}`;
+    // Desfaz pelos ids do filtro (a justificativa do chat real não segue um padrão de texto).
+    const ids = new Set(regionIds.current);
     setExclusions((prev) =>
-      Object.fromEntries(Object.entries(prev).filter(([, j]) => !j.includes(tag))),
+      Object.fromEntries(Object.entries(prev).filter(([id]) => !ids.has(id))),
     );
+    regionIds.current = [];
     setRegion(null);
   }
 
@@ -321,7 +335,10 @@ export function ResearchApp() {
 
   return (
     <div className="flex min-h-dvh flex-col bg-secondary lg:h-dvh lg:overflow-hidden">
-      <AppHeader onNewSearch={view === "home" ? undefined : reset} />
+      <AppHeader
+        onNewSearch={view === "home" ? undefined : reset}
+        fonte={view === "dash" ? fonte : null}
+      />
 
       {view === "home" ? <SearchHome onSearch={start} /> : null}
       {view === "loading" ? (
@@ -365,6 +382,7 @@ export function ResearchApp() {
             </div>
           </main>
           <ChatPanel
+            mode={chatMode}
             messages={messages}
             typing={typing}
             hints={hints}

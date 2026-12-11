@@ -42,6 +42,8 @@ interface Props {
   onSend: (text: string) => void;
   onUndo: () => void;
   onOpenTab: (tab: DocumentTab) => void;
+  /** "simulado" quando o servidor não tem chave da Anthropic. */
+  mode?: "ia" | "simulado" | null;
 }
 
 const toneStyles: Record<ReplyItem["tone"], { dot: string; label: string }> = {
@@ -94,11 +96,14 @@ function ActionChip({
   undoable,
   onUndo,
   onOpenTab,
+  mode,
 }: {
   action: ChatAction;
   undoable: boolean;
   onUndo: () => void;
   onOpenTab: (tab: DocumentTab) => void;
+  /** "simulado" quando o servidor não tem chave da Anthropic. */
+  mode?: "ia" | "simulado" | null;
 }) {
   const Icon = action.kind === "tab" ? FileText : action.kind === "reset" ? RotateCcw : Check;
   return (
@@ -138,6 +143,7 @@ export function ChatPanel({
   onSend,
   onUndo,
   onOpenTab,
+  mode,
 }: Props) {
   const [draft, setDraft] = useState("");
   const [collapsed, setCollapsed] = useState(false);
@@ -306,7 +312,9 @@ export function ChatPanel({
           </Button>
         </form>
         <p className="text-center text-[11px] text-muted-foreground">
-          Protótipo: respostas simuladas, sem IA real.
+          {mode === "simulado"
+            ? "Protótipo: respostas simuladas, sem IA real."
+            : "Os números vêm das ferramentas de cálculo; confira as fontes antes de usar."}
         </p>
       </div>
     </aside>

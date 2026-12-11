@@ -84,15 +84,15 @@ export function normalizarTexto(texto: string): string {
 
 // A ordem importa: "computador portátil" é notebook, não desktop.
 const RX_CATEGORIA: Array<[Categoria, RegExp]> = [
-  ["chromebook", /\bchromebook\b/],
+  ["chromebook", /\bchromebooks?\b/],
   [
     "notebook",
-    /\b(notebook|note book|laptop|ultrabook|ultra book|netbook|(micro)?computador(es)? (tipo )?(portatil|portateis|notebook)|estacao de trabalho portatil|workstation portatil|2 em 1)\b/,
+    /\b(notebooks?|note books?|laptops?|ultrabooks?|ultra books?|netbooks?|(micro)?computador(es)? (tipo )?(portatil|portateis|notebook)|estacao de trabalho portatil|workstation portatil|2 em 1)\b/,
   ],
   ["all_in_one", /\b(all[ -]?in[ -]?one|tudo em um|aio)\b/],
   [
     "desktop",
-    /\b(desktop|micro ?computador(es)?|computador(es)?|estacao(oes)? de trabalho|workstation|mini ?pc)\b/,
+    /\b(desktops?|micro ?computador(es)?|computador(es)?|estacao(oes)? de trabalho|workstation|mini ?pc)\b/,
   ],
 ];
 

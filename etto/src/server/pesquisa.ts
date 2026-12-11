@@ -12,7 +12,7 @@ import {
 } from "../core/spec.ts";
 import type { PriceAnalysis, PriceSource } from "../core/types.ts";
 import { coletar, TERMOS, type OpcoesColeta, type ResumoColeta } from "./coleta.ts";
-import { listarValidos, ultimaColeta } from "./repositorio.ts";
+import { listarValidos, normalizarUnidade, ultimaColeta } from "./repositorio.ts";
 import type { PncpSource, PrecoArmazenado } from "./types.ts";
 
 /** Abaixo disso de preços com spec confirmada, a pesquisa vai ao PNCP antes de responder. */
@@ -117,7 +117,8 @@ function paraFonte(p: PrecoArmazenado, similaridade: Similaridade): FontePesquis
     uf: p.uf ?? undefined,
     fornecedor: p.fornecedor ?? undefined,
     descricao: p.descricao,
-    unidade: p.unidadeMedida,
+    // Normaliza de novo na leitura: base gravada com regra antiga continua coerente.
+    unidade: normalizarUnidade(p.unidadeMedida),
     dataHomologacao: p.dataResultado ?? "",
     valorUnitario: p.valorUnitario,
     url: p.link,
