@@ -42,7 +42,11 @@ export function garantirChaveAnthropic(): string | null {
   ];
   for (const arquivo of candidatos) {
     const vars = lerArquivo(arquivo);
-    const chave = NOMES.map((n) => vars[n]).find(Boolean);
+    // último recurso: qualquer sk-ant-... no arquivo (aspas curvas, lixo de copiar/colar)
+    const solta = existsSync(arquivo)
+      ? readFileSync(arquivo, "utf8").match(/sk-ant-[A-Za-z0-9_-]{20,}/)?.[0]
+      : undefined;
+    const chave = NOMES.map((n) => vars[n]).find(Boolean) ?? solta;
     if (chave) {
       process.env.ANTHROPIC_API_KEY = chave;
       if (vars.ANTHROPIC_MODEL && !process.env.ANTHROPIC_MODEL)

@@ -38,6 +38,21 @@ const env = {
   ...Object.fromEntries(Object.entries(process.env).filter(([, v]) => v)),
 };
 if (!env.ANTHROPIC_API_KEY && env.LLM_API_KEY) env.ANTHROPIC_API_KEY = env.LLM_API_KEY;
+if (!env.ANTHROPIC_API_KEY) {
+  // aspas curvas ou lixo de copiar/colar: pega qualquer sk-ant-... dos arquivos
+  for (const f of [
+    path.join(etto, ".env.local"),
+    path.join(etto, ".env"),
+    path.join(etto, "..", ".env.local"),
+    path.join(agente, ".env"),
+  ]) {
+    const k = existsSync(f) && readFileSync(f, "utf8").match(/sk-ant-[A-Za-z0-9_-]{20,}/)?.[0];
+    if (k) {
+      env.ANTHROPIC_API_KEY = k;
+      break;
+    }
+  }
+}
 console.log(
   env.ANTHROPIC_API_KEY
     ? `[eto] chave Anthropic encontrada (${env.ANTHROPIC_API_KEY.slice(0, 10)}...): chat com IA ligado.`
