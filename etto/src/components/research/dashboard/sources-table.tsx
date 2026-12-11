@@ -1,4 +1,7 @@
-import { ExternalLink } from "lucide-react";
+"use client";
+
+import { useMemo, useState } from "react";
+import { ArrowDown, ArrowUp, ArrowUpDown, ExternalLink } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -13,10 +16,71 @@ interface Props {
   onToggle: (id: string, include: boolean) => void;
 }
 
+type Ordem = "padrao" | "asc" | "desc";
+type FiltroSituacao = "todos" | "validos" | "regra" | "servidor";
+
+const SITUACOES: Array<{ id: FiltroSituacao; label: string }> = [
+  { id: "todos", label: "Todos" },
+  { id: "validos", label: "Válidos" },
+  { id: "regra", label: "Desconsiderados" },
+  { id: "servidor", label: "Excluídos pelo servidor" },
+];
+
+function casaSituacao(s: SourceStatus, f: FiltroSituacao) {
+  if (f === "todos") return true;
+  if (f === "validos") return s.kind === "valido";
+  if (f === "servidor") return s.kind === "servidor";
+  return s.kind === "destoante" || s.kind === "unidade";
+}
+
+const selectClass =
+  "h-9 cursor-pointer rounded-full border border-border bg-background px-3.5 text-[13px] font-semibold text-foreground outline-none hover:border-gold-300 focus-visible:ring-[3px] focus-visible:ring-ring/30";
+
 const th =
   "px-3 py-3 text-left text-xs font-bold tracking-[0.04em] text-muted-foreground uppercase";
 
 export function SourcesTable({ fontes, status, onToggle }: Props) {
+  const [ordem, setOrdem] = useState<Ordem>("padrao");
+  const [uf, setUf] = useState("");
+  const [situacao, setSituacao] = useState<FiltroSituacao>("todos");
+
+  const statusDe = (id: string): SourceStatus => status.get(id) ?? { kind: "valido" };
+
+  const ufs = useMemo(() => {
+    const cont = new Map<string, number>();
+    for (const f of fontes) if (f.uf) cont.set(f.uf, (cont.get(f.uf) ?? 0) + 1);
+    return [...cont.entries()].sort(([a], [b]) => a.localeCompare(b));
+  }, [fontes]);
+
+  const contagem = useMemo(() => {
+    const c: Record<FiltroSituacao, number> = { todos: 0, validos: 0, regra: 0, servidor: 0 };
+    for (const f of fontes) {
+      if (uf && f.uf !== uf) continue;
+      const s = status.get(f.id) ?? { kind: "valido" as const };
+      for (const { id } of SITUACOES) if (casaSituacao(s, id)) c[id] += 1;
+    }
+    return c;
+  }, [fontes, status, uf]);
+
+  const visiveis = useMemo(() => {
+    const lista = fontes.filter(
+      (f) => (!uf || f.uf === uf) && casaSituacao(status.get(f.id) ?? { kind: "valido" }, situacao),
+    );
+    if (ordem === "padrao") return lista;
+    const sinal = ordem === "asc" ? 1 : -1;
+    return [...lista].sort((a, b) => sinal * (a.valorUnitario - b.valorUnitario));
+  }, [fontes, status, uf, situacao, ordem]);
+
+  const filtrado = uf !== "" || situacao !== "todos" || ordem !== "padrao";
+  const limpar = () => {
+    setOrdem("padrao");
+    setUf("");
+    setSituacao("todos");
+  };
+  const alternarOrdem = () =>
+    setOrdem((o) => (o === "asc" ? "desc" : o === "desc" ? "padrao" : "asc"));
+  const IconeOrdem = ordem === "asc" ? ArrowUp : ordem === "desc" ? ArrowDown : ArrowUpDown;
+
   return (
     <section className="overflow-hidden rounded-3xl border border-border bg-background">
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border px-5 py-4 sm:px-6">
@@ -25,6 +89,76 @@ export function SourcesTable({ fontes, status, onToggle }: Props) {
           Desmarque um preço para excluí-lo. A justificativa é registrada no mapa de preços.
         </p>
       </div>
+      <div className="flex flex-wrap items-center gap-2 border-b border-border bg-[#fbfaf6] px-5 py-3 sm:px-6">
+        <div role="group" aria-label="Filtrar por situação" className="flex flex-wrap gap-1.5">
+          {SITUACOES.map(({ id, label }) => {
+            const on = situacao === id;
+            return (
+              <button
+                key={id}
+                type="button"
+                aria-pressed={on}
+                onClick={() => setSituacao(id)}
+                disabled={!on && contagem[id] === 0}
+                className={cn(
+                  "inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-full border px-3.5 text-[13px] font-semibold transition-colors disabled:cursor-default disabled:opacity-40",
+                  on
+                    ? "border-navy bg-navy text-white"
+                    : "border-border bg-background text-foreground/80 hover:border-gold-300 hover:bg-accent",
+                )}
+              >
+                {label}
+                <span
+                  className={cn("tabular-nums", on ? "text-white/70" : "text-muted-foreground")}
+                >
+                  {contagem[id]}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="ml-auto flex flex-wrap items-center gap-2">
+          <select
+            aria-label="Filtrar por estado"
+            value={uf}
+            onChange={(e) => setUf(e.target.value)}
+            className={selectClass}
+          >
+            <option value="">Todos os estados</option>
+            {ufs.map(([sigla, n]) => (
+              <option key={sigla} value={sigla}>
+                {sigla} ({n})
+              </option>
+            ))}
+          </select>
+          <select
+            aria-label="Ordenar"
+            value={ordem}
+            onChange={(e) => setOrdem(e.target.value as Ordem)}
+            className={selectClass}
+          >
+            <option value="padrao">Mais recentes</option>
+            <option value="asc">Menor valor primeiro</option>
+            <option value="desc">Maior valor primeiro</option>
+          </select>
+          {filtrado ? (
+            <button
+              type="button"
+              onClick={limpar}
+              className="h-9 cursor-pointer px-2 text-[13px] font-semibold text-link hover:underline"
+            >
+              Limpar
+            </button>
+          ) : null}
+        </div>
+      </div>
+      {filtrado ? (
+        <p className="border-b border-border px-5 py-2 text-xs text-muted-foreground sm:px-6">
+          Mostrando {visiveis.length} de {fontes.length}. Os filtros só mudam a visualização; o
+          cálculo continua usando todos os preços válidos.
+        </p>
+      ) : null}
       <div className="overflow-x-auto">
         <table className="w-full min-w-[920px] border-collapse text-sm">
           <thead className="bg-[#fbfaf6]">
@@ -36,14 +170,40 @@ export function SourcesTable({ fontes, status, onToggle }: Props) {
               <th className={th}>Item</th>
               <th className={th}>Un.</th>
               <th className={th}>Homologação</th>
-              <th className={cn(th, "text-right")}>Valor unitário</th>
+              <th
+                className={cn(th, "text-right")}
+                aria-sort={ordem === "asc" ? "ascending" : ordem === "desc" ? "descending" : "none"}
+              >
+                <button
+                  type="button"
+                  onClick={alternarOrdem}
+                  className="inline-flex cursor-pointer items-center gap-1 whitespace-nowrap uppercase hover:text-foreground"
+                >
+                  Valor unitário
+                  <IconeOrdem className="size-3.5" aria-hidden />
+                </button>
+              </th>
               <th className={th}>Situação</th>
               <th className={cn(th, "pr-5 sm:pr-6")}>Fonte</th>
             </tr>
           </thead>
           <tbody>
-            {fontes.map((f) => {
-              const s = status.get(f.id) ?? { kind: "valido" as const };
+            {visiveis.length === 0 ? (
+              <tr>
+                <td colSpan={8} className="px-6 py-10 text-center text-muted-foreground">
+                  Nenhum preço com esses filtros.{" "}
+                  <button
+                    type="button"
+                    onClick={limpar}
+                    className="cursor-pointer font-semibold text-link hover:underline"
+                  >
+                    Limpar filtros
+                  </button>
+                </td>
+              </tr>
+            ) : null}
+            {visiveis.map((f) => {
+              const s = statusDe(f.id);
               const active = s.kind === "valido";
               const toggleable = s.kind === "valido" || s.kind === "servidor";
               return (
