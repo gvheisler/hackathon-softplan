@@ -143,3 +143,54 @@ export const faq = [
       "O sistema avisa quando há menos de três preços válidos, conforme a IN SEGES nº 65/2021, para que o servidor complemente a pesquisa com outras fontes.",
   },
 ] as const;
+
+/** Caso real que motivou o projeto (dados dos slides 1 a 3 do deck). */
+export const problema = {
+  eyebrow: "O problema",
+  titulo: "Preço de referência, justificado à mão",
+  descricao:
+    "No Pregão 459/2026, a Prefeitura de Florianópolis estimou R$ 21,3 milhões em computadores e notebooks. O preço de referência precisa se sustentar, mas o caminho até ele ainda é manual.",
+  pontos: [
+    {
+      icon: "regra",
+      titulo: "A regra",
+      texto:
+        "O ETP precisa mostrar que o preço de referência é compatível com o mercado (art. 23 da Lei 14.133/2021).",
+    },
+    {
+      icon: "processo",
+      titulo: "O processo",
+      texto:
+        "Pesquisa manual, demorada e sem um jeito fácil de comparar com o que outros órgãos pagaram.",
+    },
+    {
+      icon: "atalho",
+      titulo: "O atalho",
+      texto:
+        "Sem regra de uso de IA, o servidor recorre a ferramentas genéricas, que não conhecem a prefeitura nem os preços reais.",
+    },
+  ],
+  caso: {
+    titulo: "Um notebook, três preços",
+    spec: "i5 13ª geração · 16 GB · SSD 512 GB · 158 unidades",
+    barras: [
+      { rotulo: "Referência do edital (Pregão 459/2026)", valor: 6767.71, destaque: true },
+      { rotulo: "Mediana de 6 compras recentes no PNCP", valor: 4250, destaque: false },
+      {
+        rotulo: "Prefeitura de Dolcinópolis (SP), mesma configuração",
+        valor: 4110,
+        destaque: false,
+      },
+    ],
+    diferenca: "R$ 398 mil",
+    diferencaTexto: "de diferença para a mediana do PNCP nas 158 unidades do edital.",
+  },
+  numeros: [
+    { valor: "R$ 21,3 mi", texto: "estimados no Pregão 459/2026 de Florianópolis" },
+    { valor: "R$ 2.517,71", texto: "acima da mediana do PNCP, por notebook" },
+    {
+      valor: "5.570",
+      texto: "municípios compram sob a Lei 14.133/2021, com a mesma exigência de pesquisa",
+    },
+  ],
+} as const;

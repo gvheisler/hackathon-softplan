@@ -5,7 +5,14 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/landing/logo";
 
-export function AppHeader({ onNewSearch }: { onNewSearch?: () => void }) {
+export function AppHeader({
+  onNewSearch,
+  fonte,
+}: {
+  onNewSearch?: () => void;
+  /** Origem dos dados da pesquisa aberta. */
+  fonte?: "pncp" | "ilustrativo" | null;
+}) {
   return (
     <header className="shrink-0 border-b border-border bg-background">
       <div className="h-1 bg-primary" />
@@ -14,9 +21,11 @@ export function AppHeader({ onNewSearch }: { onNewSearch?: () => void }) {
           <Logo />
         </Link>
         <div className="flex items-center gap-2">
-          <Badge variant="default" className="hidden sm:inline-flex">
-            Dados ilustrativos
-          </Badge>
+          {fonte ? (
+            <Badge variant="default" className="hidden sm:inline-flex">
+              {fonte === "pncp" ? "Dados do PNCP" : "Dados ilustrativos"}
+            </Badge>
+          ) : null}
           {onNewSearch ? (
             <Button variant="outline" size="sm" onClick={onNewSearch}>
               <Plus />

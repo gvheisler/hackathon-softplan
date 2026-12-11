@@ -13,7 +13,7 @@ import type { PncpSource } from "../types.ts";
  */
 
 export type AcaoTela =
-  | { type: "exclude"; ids: string[]; justificativa: string }
+  | { type: "exclude"; ids: string[]; justificativa: string; region?: string }
   | { type: "reset" }
   | { type: "tab"; tab: "etp" | "mapa" };
 
@@ -86,6 +86,24 @@ export const TOOLS: Anthropic.Beta.BetaTool[] = [
     },
     strict: true,
     eager_input_streaming: true,
+  },
+  {
+    name: "restringir_ufs",
+    description:
+      "AÇÃO NA TELA: mantém só os preços de órgãos das UFs informadas e desconsidera os demais, " +
+      'com justificativa. Para regiões, passe as UFs (ex.: Sul = ["PR", "SC", "RS"]). ' +
+      "Não aplica se sobrarem menos de 3 preços. Devolve a análise recalculada.",
+    input_schema: {
+      type: "object",
+      properties: {
+        ufs: { type: "array", items: { type: "string" }, description: "Siglas das UFs a manter" },
+        rotulo: { type: "string", description: 'Nome curto do filtro, ex.: "Sul"' },
+        justificativa: { type: "string", description: "Motivo, como constará no mapa de preços." },
+      },
+      required: ["ufs", "rotulo", "justificativa"],
+      additionalProperties: false,
+    },
+    strict: true,
   },
   {
     name: "restaurar_precos",
@@ -224,6 +242,54 @@ export async function executarTool(
         conteudo: resumirAnalise(analise, pesquisa),
         acao: { type: "exclude", ids, justificativa: justificativa.trim() },
       };
+    }
+
+    case "restringir_ufs": {
+      const { ufs, rotulo, justificativa } = entrada;
+      if (
+        !isStringArray(ufs) ||
+        !ufs.length ||
+        typeof justificativa !== "string" ||
+        !justificativa.trim()
+      )
+        return { conteudo: { erro: "Informe ufs (lista de siglas) e justificativa." }, erro: true };
+      const pesquisa = await pesquisaDaTela(deps);
+      if (!pesquisa) return semTela;
+      const manter = new Set(ufs.map((u) => u.trim().toUpperCase()));
+      const atual = analyzePrices(pesquisa.fontes, {
+        unidade: pesquisa.unidade,
+        exclusoesServidor: deps.contexto.exclusoes ?? {},
+      });
+      const fora = atual.validos
+        .filter((f) => !f.uf || !manter.has(f.uf.toUpperCase()))
+        .map((f) => f.id);
+      if (!fora.length)
+        return {
+          conteudo: {
+            aviso: "Todos os preços válidos já são dessas UFs.",
+            ...resumirAnalise(atual, pesquisa),
+          },
+        };
+      if (atual.validos.length - fora.length < 3)
+        return {
+          conteudo: {
+            aviso: `Sobrariam ${atual.validos.length - fora.length} preço(s); o filtro não foi aplicado para manter o mínimo de 3.`,
+          },
+        };
+      return executarTool("desconsiderar_precos", { ids: fora, justificativa }, deps).then((r) =>
+        r.acao?.type === "exclude"
+          ? {
+              ...r,
+              acao: {
+                ...r.acao,
+                region:
+                  typeof rotulo === "string" && rotulo.trim()
+                    ? rotulo.trim()
+                    : [...manter].join(", "),
+              },
+            }
+          : r,
+      );
     }
 
     case "restaurar_precos": {

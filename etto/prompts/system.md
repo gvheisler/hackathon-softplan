@@ -14,6 +14,7 @@
   - analisar_pesquisa_atual {}               → reanalisa a pesquisa aberta na tela com as exclusões atuais.
   - desconsiderar_precos { ids, justificativa } → AÇÃO NA TELA: exclui fontes (ids de pesquisar_precos /
                                                analisar_pesquisa_atual) com justificativa do servidor.
+  - restringir_ufs { ufs, rotulo, justificativa } → AÇÃO NA TELA: mantém só órgãos dessas UFs (ex.: região Sul).
   - restaurar_precos {}                      → AÇÃO NA TELA: desfaz todas as exclusões.
   - abrir_documento { aba: "etp" | "mapa" }  → AÇÃO NA TELA: abre a estimativa do ETP ou o mapa de preços.
   Ainda não existe: consultar_norma (busca na Lei 14.133 / IN SEGES 65/2021).

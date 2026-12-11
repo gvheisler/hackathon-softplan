@@ -5,6 +5,7 @@ import { Faq } from "@/components/landing/faq";
 import { Hero } from "@/components/landing/hero";
 import { HowItWorks } from "@/components/landing/how-it-works";
 import { LegalBasis } from "@/components/landing/legal-basis";
+import { Problem } from "@/components/landing/problem";
 import { SiteFooter } from "@/components/landing/site-footer";
 import { SiteHeader } from "@/components/landing/site-header";
 
@@ -14,6 +15,7 @@ export default function HomePage() {
       <SiteHeader />
       <main className="flex-1">
         <Hero />
+        <Problem />
         <Comparison />
         <HowItWorks />
         <LegalBasis />

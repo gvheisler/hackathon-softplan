@@ -234,3 +234,27 @@ test("falha da busca numa página não invalida o que já foi coletado", async (
   assert.equal(r.erro, null);
   assert.equal(r.comprasVarridas, 1);
 });
+
+test("tool restringir_ufs exclui quem está fora e respeita o mínimo de 3", async () => {
+  const db = base([
+    ...notebooks,
+    preco("f", "Notebook Core i5 16GB RAM", 4550, "2026-10-05", { uf: "BA" }),
+  ]);
+  const deps = {
+    db,
+    fonte: pncpFalso().fonte,
+    contexto: { consulta: "notebook i5 16gb", exclusoes: {} },
+  };
+  const ok = await executarTool(
+    "restringir_ufs",
+    { ufs: ["SC"], rotulo: "SC", justificativa: "Só SC" },
+    deps,
+  );
+  assert.deepEqual(ok.acao, { type: "exclude", ids: ["f"], justificativa: "Só SC", region: "SC" });
+  const negado = await executarTool(
+    "restringir_ufs",
+    { ufs: ["BA"], rotulo: "BA", justificativa: "Só BA" },
+    deps,
+  );
+  assert.equal(negado.acao, undefined);
+});
