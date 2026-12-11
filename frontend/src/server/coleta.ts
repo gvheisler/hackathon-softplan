@@ -151,11 +151,21 @@ export async function coletar(
     erro: null,
   };
   const vistas = new Set<string>();
+  const falhasBusca: string[] = [];
   try {
     termos: for (const termo of TERMOS[categoria]) {
       for (let pagina = 1; pagina <= maxPaginasPorTermo; pagina++) {
         if (signal.aborted) break termos;
-        const compras = await fonte.buscarCompras(termo, pagina, signal);
+        let compras: CompraPncp[];
+        try {
+          compras = await fonte.buscarCompras(termo, pagina, signal);
+        } catch (e) {
+          if (signal.aborted) break termos;
+          // Busca do PNCP instável: perde só o resto deste termo, segue para o próximo.
+          falhasBusca.push((e as Error).message);
+          log(`busca "${termo}" pág. ${pagina} falhou: ${(e as Error).message}`);
+          break;
+        }
         if (!compras.length) break;
         const fila = compras.filter((c) => {
           const chave = `${c.cnpj}/${c.ano}/${c.sequencial}`;
@@ -189,6 +199,8 @@ export async function coletar(
   } catch (e) {
     if (!signal.aborted) resumo.erro = (e as Error).message;
   } finally {
+    // Só é erro se nada foi varrido: falha parcial da busca não invalida o que entrou.
+    if (!resumo.erro && falhasBusca.length && !resumo.comprasVarridas) resumo.erro = falhasBusca[0];
     clearTimeout(timer);
     resumo.interrompida = signal.aborted;
     registrarColeta(db, {

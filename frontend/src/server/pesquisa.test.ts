@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 
 import { executarTool } from "./chat/tools.ts";
+import { coletar } from "./coleta.ts";
 import { abrirDb } from "./db.ts";
 import { ConsultaInvalidaError, pesquisarPrecos } from "./pesquisa.ts";
 import { enriquecer, salvarPrecos } from "./repositorio.ts";
@@ -217,4 +218,19 @@ test("tool desconsiderar_precos valida ids e devolve ação + análise recalcula
   const conteudo = ok.conteudo as { desconsiderados: Array<{ id: string }> };
   assert.ok(conteudo.desconsiderados.some((d) => d.id === "e"));
   assert.deepEqual(deps.contexto.exclusoes, { e: "Fora da região" });
+});
+
+test("falha da busca numa página não invalida o que já foi coletado", async () => {
+  const db = base([]);
+  const { fonte } = pncpFalso();
+  const instavel: PncpSource = {
+    ...fonte,
+    buscarCompras: async (termo, pagina, signal) => {
+      if (pagina > 1) throw new Error("HTTP 503");
+      return fonte.buscarCompras(termo, pagina, signal);
+    },
+  };
+  const r = await coletar(db, instavel, { categoria: "desktop", gatilho: "periodica", hoje: HOJE });
+  assert.equal(r.erro, null);
+  assert.equal(r.comprasVarridas, 1);
 });
