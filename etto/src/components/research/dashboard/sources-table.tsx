@@ -5,6 +5,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { formatCurrency, formatDate, type PriceSource } from "@/core";
 import { statusLabel, statusVariant, type SourceStatus } from "@/lib/research/status";
 import { cn } from "@/lib/utils";
+import { ItemDescription } from "./item-description";
 
 interface Props {
   fontes: PriceSource[];
@@ -70,7 +71,9 @@ export function SourcesTable({ fontes, status, onToggle }: Props) {
                     </div>
                     <div className="text-xs text-muted-foreground">{f.fornecedor}</div>
                   </td>
-                  <td className="max-w-[280px] min-w-[200px] px-3 py-3">{f.descricao}</td>
+                  <td className="max-w-[280px] min-w-[200px] px-3 py-3">
+                    <ItemDescription texto={f.descricao} />
+                  </td>
                   <td className="px-3 py-3">{f.unidade}</td>
                   <td className="px-3 py-3 tabular-nums">{formatDate(f.dataHomologacao)}</td>
                   <td
