@@ -96,14 +96,11 @@ function ActionChip({
   undoable,
   onUndo,
   onOpenTab,
-  mode,
 }: {
   action: ChatAction;
   undoable: boolean;
   onUndo: () => void;
   onOpenTab: (tab: DocumentTab) => void;
-  /** "simulado" quando o servidor não tem chave da Anthropic. */
-  mode?: "ia" | "simulado" | null;
 }) {
   const Icon = action.kind === "tab" ? FileText : action.kind === "reset" ? RotateCcw : Check;
   return (

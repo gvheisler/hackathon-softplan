@@ -1,6 +1,5 @@
 import { Check, CircleX } from "lucide-react";
 
-import { siteConfig } from "@/config/site";
 import { comparison } from "@/content/landing";
 import { SectionHeading } from "./section-heading";
 
@@ -54,15 +53,6 @@ export function Comparison() {
               ))}
             </ul>
           </div>
-        </div>
-
-        <div className="reveal mx-auto mt-5 flex max-w-[960px] flex-wrap items-baseline gap-x-5 gap-y-3 rounded-3xl bg-navy px-7 py-6 text-white">
-          <span className="text-[28px] font-extrabold text-primary">
-            {siteConfig.caseHighlight}
-          </span>
-          <span className="flex-[1_1_420px] text-base leading-normal text-[#e5e7eb]">
-            {siteConfig.caseSummary}
-          </span>
         </div>
       </div>
     </section>
