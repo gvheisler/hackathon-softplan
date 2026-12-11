@@ -15,12 +15,15 @@ Dentro de `frontend/src`:
 
 ```
 app/                 rotas (/, /pesquisa) e design system (globals.css)
-components/ui/       componentes base no padrão shadcn (Button, Badge, Card, Accordion)
+components/ui/       componentes base no padrão shadcn (Button, Badge, Card, Accordion, Tabs, Checkbox, Input)
 components/landing/  seções da página inicial
+components/research/ protótipo /pesquisa: busca, carregamento, dashboard e chat
+lib/research/        dados ilustrativos e assistente simulado (troca pela API real depois)
 content/             textos e dados ilustrativos
 config/site.ts       nome, rota do protótipo e campos a preencher (time, caso)
 core/                regra de negócio em TypeScript puro, sem dependência do Next:
-                     mediana, quartis (método do Excel), cerca de Tukey e análise da pesquisa
+                     mediana, quartis (método do Excel), cerca de Tukey, análise da pesquisa,
+                     texto do ETP e mapa de preços (CSV), sempre por template
 ```
 
 `src/core` não importa nada do Next: pode ser movido para `backend/` sem alterações quando houver um serviço próprio.
@@ -65,4 +68,4 @@ Para adicionar componentes do shadcn: `cd frontend && npx shadcn@latest add <com
 ## Pendências de conteúdo
 
 - `frontend/src/config/site.ts`: nomes do time e resumo do caso real.
-- `/pesquisa`: placeholder; o protótipo (chat + dashboard) é a próxima etapa.
+- `/pesquisa`: protótipo visual com dados ilustrativos (notebook, papel A4, pneu). Próximo passo: cliente do PNCP em `core/`, rota `/api/chat` (LLM com tools) e endpoint MCP, mantendo o contrato de ações de `lib/research/assistant.ts`.
