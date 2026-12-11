@@ -6,59 +6,63 @@ Projeto do hackathon Softplan.
 
 ## Estrutura
 
-Monorepo com npm workspaces. Um único deploy: o "backend" HTTP são as rotas `/api/*` do Next, e a regra de negócio fica isolada em `packages/core`, sem dependência de framework (o chat e o MCP usam o mesmo código).
+```
+frontend/   Next.js 16: páginas, componentes, rotas /api e regra de negócio (src/core)
+backend/    reservado (vazio por enquanto)
+```
+
+Dentro de `frontend/src`:
 
 ```
-apps/
-  web/                 Next.js: páginas, componentes e rotas /api (deploy na Vercel)
-    src/app/             rotas (/, /pesquisa) e design system (globals.css)
-    src/components/ui/   componentes base no padrão shadcn (Button, Badge, Card, Accordion)
-    src/components/landing/  seções da página inicial
-    src/content/         textos e dados ilustrativos
-    src/config/site.ts   nome, rota do protótipo e campos a preencher (time, caso)
-packages/
-  core/                regra de negócio em TypeScript puro
-    src/stats.ts         mediana, quartis (método do Excel), cerca de Tukey
-    src/analysis.ts      critérios da pesquisa: exclusões com motivo, resumo, mínimo de 3 preços
+app/                 rotas (/, /pesquisa) e design system (globals.css)
+components/ui/       componentes base no padrão shadcn (Button, Badge, Card, Accordion)
+components/landing/  seções da página inicial
+content/             textos e dados ilustrativos
+config/site.ts       nome, rota do protótipo e campos a preencher (time, caso)
+core/                regra de negócio em TypeScript puro, sem dependência do Next:
+                     mediana, quartis (método do Excel), cerca de Tukey e análise da pesquisa
 ```
+
+`src/core` não importa nada do Next: pode ser movido para `backend/` sem alterações quando houver um serviço próprio.
 
 ## Rodando local
 
-Requer Node.js 20.9+.
+Requer Node.js 20.9+ (os testes usam Node 22.18+).
 
 ```bash
+cd frontend
 npm install
 npm run dev
 ```
 
-Abra http://localhost:3000. Rode os comandos na raiz do repositório.
+Abra http://localhost:3000.
 
-| Script              | O que faz                                 |
-| ------------------- | ----------------------------------------- |
-| `npm run dev`       | servidor de desenvolvimento do `apps/web` |
-| `npm run build`     | build de produção                         |
-| `npm test`          | testes do `packages/core` (`node --test`) |
-| `npm run typecheck` | TypeScript em todos os pacotes            |
-| `npm run lint`      | ESLint do `apps/web`                      |
-| `npm run format`    | Prettier                                  |
+| Script (em `frontend/`) | O que faz                        |
+| ----------------------- | -------------------------------- |
+| `npm run dev`           | servidor de desenvolvimento      |
+| `npm run build`         | build de produção                |
+| `npm test`              | testes de `src/core` (node:test) |
+| `npm run typecheck`     | TypeScript                       |
+| `npm run lint`          | ESLint                           |
+| `npm run format`        | Prettier                         |
 
 ## Deploy na Vercel
 
 1. vercel.com/new → importar este repositório.
-2. **Root Directory: `apps/web`** (a Vercel detecta o Next e instala o workspace a partir da raiz).
+2. **Root Directory: `frontend`**.
 3. Deploy.
 
-As funções rodam em São Paulo (`gru1`, em `apps/web/vercel.json`), perto do PNCP.
+As funções rodam em São Paulo (`gru1`, em `frontend/vercel.json`), perto do PNCP.
 
 ## Design system
 
-- Paleta clara navy (`#0B1F3A`) + dourado (`#FFCD07`), em variáveis CSS (`apps/web/src/app/globals.css`).
+- Paleta clara navy (`#0B1F3A`) + dourado (`#FFCD07`), em variáveis CSS (`frontend/src/app/globals.css`).
 - Formas arredondadas: botões, campos, chips e badges em pílula (`rounded-full`); cards com raio grande.
 - Fonte Public Sans (via `next/font`). Animações respeitam `prefers-reduced-motion`.
 
-Para adicionar componentes do shadcn, rode dentro de `apps/web`: `npx shadcn@latest add <componente>`.
+Para adicionar componentes do shadcn: `cd frontend && npx shadcn@latest add <componente>`.
 
 ## Pendências de conteúdo
 
-- `apps/web/src/config/site.ts`: nomes do time e resumo do caso real.
+- `frontend/src/config/site.ts`: nomes do time e resumo do caso real.
 - `/pesquisa`: placeholder; o protótipo (chat + dashboard) é a próxima etapa.
