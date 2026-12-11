@@ -1,5 +1,6 @@
 "use client";
 
+import { ChatMarkdown } from "./chat-markdown";
 import { useState } from "react";
 import {
   ArrowUp,
@@ -224,8 +225,8 @@ export function ChatPanel({
               <div key={m.id} className="flex animate-fade-up items-start gap-2">
                 <AssistantAvatar className="mt-0.5" />
                 <div className="flex max-w-[88%] min-w-0 flex-col gap-1">
-                  <div className="rounded-3xl rounded-tl-md bg-secondary px-4 py-3 text-[14.5px] leading-relaxed whitespace-pre-line text-foreground">
-                    {m.text}
+                  <div className="rounded-3xl rounded-tl-md bg-secondary px-4 py-3 text-[14.5px] leading-relaxed text-foreground">
+                    <ChatMarkdown text={m.text} />
                     {m.items?.length ? <ItemList items={m.items} /> : null}
                     {m.note ? (
                       <p className="mt-2 text-[12.5px] text-muted-foreground">{m.note}</p>
