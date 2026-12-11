@@ -37,19 +37,23 @@ Fora de `src`: `prompts/system.md` (system prompt do chat), `data/seed/` (base i
 
 ## Rodando local
 
-Requer Node.js 22.18+ (`node:sqlite` e TypeScript nativo nos testes e scripts).
+Requer Node.js 22.18+ (`node:sqlite` e TypeScript nativo nos testes e scripts) e Python 3.12+ (agente de `/revisar`).
 
 ```bash
 cd etto
 npm install
+echo "ANTHROPIC_API_KEY=sua-chave" > .env.local   # uma chave só, para o chat e para o agente
 npm run dev
 ```
 
-Abra http://localhost:3000.
+`npm run dev` sobe o painel (Next) e o agente Python (`revisa-preco/`, porta 8000) juntos. Na primeira vez ele cria `revisa-preco/.venv` e instala as dependências (1 a 2 minutos). Sem Python, o painel sobe sozinho e só `/revisar` fica indisponível. Para subir só o Next: `npm run dev:next`.
+
+Abra http://localhost:3000 (pesquisa em `/pesquisa`, revisão em `/revisar`).
 
 | Script (em `etto/`) | O que faz                                       |
 | ------------------- | ----------------------------------------------- |
-| `npm run dev`       | servidor de desenvolvimento                     |
+| `npm run dev`       | painel + agente Python juntos                   |
+| `npm run dev:next`  | só o painel (Next)                              |
 | `npm run build`     | build de produção                               |
 | `npm test`          | testes de `src/core` e `src/server` (node:test) |
 | `npm run coleta`    | refresh da base a partir do PNCP                |
@@ -103,13 +107,7 @@ A tela `/revisar` recebe o item e o preço de referência que o servidor já tem
                                                      └─► agente.responder: Claude + buscar_precos / buscar_normas
 ```
 
-Para rodar local, suba o serviço (detalhes em `revisa-preco/README.md`):
-
-```bash
-cd revisa-preco && .venv/bin/uvicorn api:app --port 8000
-```
-
-Depois, defina `REVISA_PRECO_URL=http://localhost:8000` em `etto/.env.local`. Sem essa variável, `/api/revisar` responde 503 e a tela mostra o aviso.
+Local, `npm run dev` já sobe o serviço e aponta `REVISA_PRECO_URL` para ele, repassando `ANTHROPIC_API_KEY` e `ANTHROPIC_MODEL` de `etto/.env.local` (o agente usa `claude-sonnet-5-5` se nada for definido). Para subir o serviço à parte, veja `revisa-preco/README.md`. Sem `REVISA_PRECO_URL`, `/api/revisar` responde 503 e a tela mostra o aviso.
 
 | Rota                | O que faz                                                                                   |
 | ------------------- | ------------------------------------------------------------------------------------------- |
