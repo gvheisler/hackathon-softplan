@@ -2,6 +2,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { NextResponse, type NextRequest } from "next/server";
 
 import { baseLocal, pncpLive } from "@/server";
+import { garantirChaveAnthropic } from "@/server/chat/chave";
 import { conversar, type MensagemChat } from "@/server/chat/run";
 import type { ContextoTela } from "@/server/chat/tools";
 
@@ -21,11 +22,12 @@ interface Corpo {
  * 503 quando não há chave da Anthropic: o front mostra como configurar.
  */
 export async function POST(request: NextRequest) {
-  // LLM_API_KEY é o nome usado pelo agente Python (revisa-preco/.env); vale para os dois.
-  if (!process.env.ANTHROPIC_API_KEY && process.env.LLM_API_KEY)
-    process.env.ANTHROPIC_API_KEY = process.env.LLM_API_KEY;
-  if (!process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN)
+  if (!garantirChaveAnthropic()) {
+    console.warn(
+      `[chat] sem ANTHROPIC_API_KEY (cwd ${process.cwd()}): crie etto/.env.local e reinicie.`,
+    );
     return NextResponse.json({ erro: "Chat sem credencial da Anthropic." }, { status: 503 });
+  }
 
   let corpo: Corpo;
   try {

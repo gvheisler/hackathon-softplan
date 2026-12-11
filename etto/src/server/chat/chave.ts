@@ -1,0 +1,54 @@
+import { existsSync, readFileSync } from "node:fs";
+import path from "node:path";
+
+const NOMES = ["ANTHROPIC_API_KEY", "LLM_API_KEY"] as const;
+
+function lerArquivo(arquivo: string): Record<string, string> {
+  const out: Record<string, string> = {};
+  if (!existsSync(arquivo)) return out;
+  const texto = readFileSync(arquivo, "utf8").replace(/^﻿/, "");
+  for (const linha of texto.split(/\r?\n/)) {
+    const m = linha.match(/^\s*(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
+    if (!m) continue;
+    let v = m[2];
+    if (/^(["']).*\1$/.test(v)) v = v.slice(1, -1);
+    else v = v.replace(/\s+#.*$/, "");
+    if (v) out[m[1]] = v;
+  }
+  return out;
+}
+
+/**
+ * Garante ANTHROPIC_API_KEY no process.env. Se o Next não carregou (variável vazia
+ * exportada no shell, arquivo no lugar errado, servidor antigo), lê direto do disco:
+ * etto/.env.local, etto/.env, raiz do repo e revisa-preco/.env.
+ * Devolve o arquivo de onde veio, ou null se não achou.
+ */
+export function garantirChaveAnthropic(): string | null {
+  if (process.env.ANTHROPIC_API_KEY) return "process.env";
+  if (process.env.LLM_API_KEY) {
+    process.env.ANTHROPIC_API_KEY = process.env.LLM_API_KEY;
+    return "process.env";
+  }
+  if (process.env.ANTHROPIC_AUTH_TOKEN) return "process.env";
+  const cwd = process.cwd();
+  const candidatos = [
+    path.join(cwd, ".env.local"),
+    path.join(cwd, ".env"),
+    path.join(cwd, "etto", ".env.local"),
+    path.join(cwd, "..", ".env.local"),
+    path.join(cwd, "..", ".env"),
+    path.join(cwd, "..", "revisa-preco", ".env"),
+  ];
+  for (const arquivo of candidatos) {
+    const vars = lerArquivo(arquivo);
+    const chave = NOMES.map((n) => vars[n]).find(Boolean);
+    if (chave) {
+      process.env.ANTHROPIC_API_KEY = chave;
+      if (vars.ANTHROPIC_MODEL && !process.env.ANTHROPIC_MODEL)
+        process.env.ANTHROPIC_MODEL = vars.ANTHROPIC_MODEL;
+      return arquivo;
+    }
+  }
+  return null;
+}
