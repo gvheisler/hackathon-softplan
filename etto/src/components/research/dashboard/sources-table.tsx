@@ -1,7 +1,15 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ArrowDown, ArrowUp, ArrowUpDown, ExternalLink } from "lucide-react";
+import {
+  ArrowDown,
+  ArrowUp,
+  ArrowUpDown,
+  ChevronDown,
+  ExternalLink,
+  MapPin,
+  X,
+} from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -33,8 +41,10 @@ function casaSituacao(s: SourceStatus, f: FiltroSituacao) {
   return s.kind === "destoante" || s.kind === "unidade";
 }
 
+const selectWrap =
+  "relative inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-full px-2.5 transition-colors hover:bg-accent has-[:focus-visible]:ring-[3px] has-[:focus-visible]:ring-ring/30";
 const selectClass =
-  "h-9 cursor-pointer rounded-full border border-border bg-background px-3.5 text-[13px] font-semibold text-foreground outline-none hover:border-gold-300 focus-visible:ring-[3px] focus-visible:ring-ring/30";
+  "cursor-pointer appearance-none bg-transparent [field-sizing:content] text-[13px] font-semibold text-foreground outline-none";
 
 const th =
   "px-3 py-3 text-left text-xs font-bold tracking-[0.04em] text-muted-foreground uppercase";
@@ -89,76 +99,88 @@ export function SourcesTable({ fontes, status, onToggle }: Props) {
           Desmarque um preço para excluí-lo. A justificativa é registrada no mapa de preços.
         </p>
       </div>
-      <div className="flex flex-wrap items-center gap-2 border-b border-border bg-[#fbfaf6] px-5 py-3 sm:px-6">
-        <div role="group" aria-label="Filtrar por situação" className="flex flex-wrap gap-1.5">
-          {SITUACOES.map(({ id, label }) => {
-            const on = situacao === id;
-            return (
-              <button
-                key={id}
-                type="button"
-                aria-pressed={on}
-                onClick={() => setSituacao(id)}
-                disabled={!on && contagem[id] === 0}
-                className={cn(
-                  "inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-full border px-3.5 text-[13px] font-semibold transition-colors disabled:cursor-default disabled:opacity-40",
-                  on
-                    ? "border-navy bg-navy text-white"
-                    : "border-border bg-background text-foreground/80 hover:border-gold-300 hover:bg-accent",
-                )}
-              >
-                {label}
-                <span
-                  className={cn("tabular-nums", on ? "text-white/70" : "text-muted-foreground")}
+      <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-2 border-b border-border px-5 sm:px-6">
+        <div role="tablist" aria-label="Filtrar por situação" className="-mb-px flex gap-5">
+          {SITUACOES.filter(({ id }) => id === "todos" || contagem[id] > 0 || situacao === id).map(
+            ({ id, label }) => {
+              const on = situacao === id;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  role="tab"
+                  aria-selected={on}
+                  onClick={() => setSituacao(id)}
+                  className={cn(
+                    "inline-flex cursor-pointer items-center gap-1.5 border-b-2 py-3 text-[13px] font-semibold whitespace-nowrap transition-colors",
+                    on
+                      ? "border-gold-600 text-foreground"
+                      : "border-transparent text-muted-foreground hover:text-foreground",
+                  )}
                 >
-                  {contagem[id]}
-                </span>
-              </button>
-            );
-          })}
+                  {label}
+                  <span className="text-xs font-medium text-muted-foreground tabular-nums">
+                    {contagem[id]}
+                  </span>
+                </button>
+              );
+            },
+          )}
         </div>
 
-        <div className="ml-auto flex flex-wrap items-center gap-2">
-          <select
-            aria-label="Filtrar por estado"
-            value={uf}
-            onChange={(e) => setUf(e.target.value)}
-            className={selectClass}
-          >
-            <option value="">Todos os estados</option>
-            {ufs.map(([sigla, n]) => (
-              <option key={sigla} value={sigla}>
-                {sigla} ({n})
-              </option>
-            ))}
-          </select>
-          <select
-            aria-label="Ordenar"
-            value={ordem}
-            onChange={(e) => setOrdem(e.target.value as Ordem)}
-            className={selectClass}
-          >
-            <option value="padrao">Mais recentes</option>
-            <option value="asc">Menor valor primeiro</option>
-            <option value="desc">Maior valor primeiro</option>
-          </select>
+        <div className="flex items-center gap-1 py-2">
+          {filtrado ? (
+            <span
+              className="mr-1 text-xs text-muted-foreground tabular-nums"
+              title="Os filtros só mudam a visualização; o cálculo continua usando todos os preços válidos."
+            >
+              {visiveis.length} de {fontes.length}
+            </span>
+          ) : null}
+          <label className={selectWrap}>
+            <MapPin className="size-3.5 text-muted-foreground" aria-hidden />
+            <select
+              aria-label="Filtrar por estado"
+              value={uf}
+              onChange={(e) => setUf(e.target.value)}
+              className={selectClass}
+            >
+              <option value="">Todos os estados</option>
+              {ufs.map(([sigla, n]) => (
+                <option key={sigla} value={sigla}>
+                  {sigla} ({n})
+                </option>
+              ))}
+            </select>
+            <ChevronDown className="size-3.5 text-muted-foreground" aria-hidden />
+          </label>
+          <label className={selectWrap}>
+            <ArrowUpDown className="size-3.5 text-muted-foreground" aria-hidden />
+            <select
+              aria-label="Ordenar"
+              value={ordem}
+              onChange={(e) => setOrdem(e.target.value as Ordem)}
+              className={selectClass}
+            >
+              <option value="padrao">Mais recentes</option>
+              <option value="asc">Menor valor</option>
+              <option value="desc">Maior valor</option>
+            </select>
+            <ChevronDown className="size-3.5 text-muted-foreground" aria-hidden />
+          </label>
           {filtrado ? (
             <button
               type="button"
               onClick={limpar}
-              className="h-9 cursor-pointer px-2 text-[13px] font-semibold text-link hover:underline"
+              aria-label="Limpar filtros"
+              title="Limpar filtros"
+              className="ml-0.5 flex size-8 cursor-pointer items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
             >
-              Limpar
+              <X className="size-4" />
             </button>
           ) : null}
         </div>
       </div>
-      {filtrado ? (
-        <p className="border-b border-border px-5 py-2 text-xs text-muted-foreground sm:px-6">
-          Mostrando {visiveis.length} de {fontes.length}. Os filtros só mudam a visualização; o
-          cálculo continua usando todos os preços válidos.
-        </p>
-      ) : null}
       <div className="overflow-x-auto">
         <table className="w-full min-w-[920px] border-collapse text-sm">
           <thead className="bg-[#fbfaf6]">
