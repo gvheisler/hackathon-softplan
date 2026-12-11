@@ -72,6 +72,7 @@ const slug = (s: string) =>
 
 export function ResearchApp() {
   const [view, setView] = useState<View>("home");
+  const [consultaIncompleta, setConsultaIncompleta] = useState<string | null>(null);
   const [query, setQuery] = useState("");
   const [dataset, setDataset] = useState<ResearchDataset | null>(null);
   const [phase, setPhase] = useState(0);
@@ -171,6 +172,12 @@ export function ResearchApp() {
           found = findDataset(q);
           setFonte("ilustrativo");
         }
+        setConsultaIncompleta(
+          !resposta.ok && resposta.motivo === "consulta_invalida" ? resposta.mensagem : null,
+        );
+        setConsultaIncompleta(
+          !resposta.ok && resposta.motivo === "consulta_invalida" ? resposta.mensagem : null,
+        );
         if (!found) {
           setView("empty");
           return;
@@ -348,7 +355,9 @@ export function ResearchApp() {
         {view === "loading" ? (
           <SearchProgress query={query} phases={phasesFor(findDataset(query))} phase={phase} />
         ) : null}
-        {view === "empty" ? <EmptyResult query={query} onSearch={start} /> : null}
+        {view === "empty" ? (
+          <EmptyResult query={query} mensagem={consultaIncompleta} onSearch={start} />
+        ) : null}
 
         {view === "dash" && dataset && analysis ? (
           <div className="flex flex-1 flex-col lg:min-h-0 lg:flex-row">
