@@ -1,7 +1,7 @@
 "use client";
 
 import { forwardRef, useState } from "react";
-import { Check, Copy, Download, FileText, Table2 } from "lucide-react";
+import { Check, Copy, Download, FileDown, FileText, Table2 } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -16,10 +16,12 @@ interface Props {
   etp: string[];
   rows: PriceMapRow[];
   onExportCsv: () => void;
+  /** Abre a impressão do relatório de pesquisa de preços (Salvar como PDF). */
+  onPrint: () => void;
 }
 
 export const DocumentPanel = forwardRef<HTMLElement, Props>(function DocumentPanel(
-  { tab, onTabChange, etp, rows, onExportCsv },
+  { tab, onTabChange, etp, rows, onExportCsv, onPrint },
   ref,
 ) {
   const [copied, setCopied] = useState(false);
@@ -51,17 +53,23 @@ export const DocumentPanel = forwardRef<HTMLElement, Props>(function DocumentPan
               Mapa de preços
             </TabsTrigger>
           </TabsList>
-          {tab === "etp" ? (
-            <Button variant="outline" size="sm" onClick={copy}>
-              {copied ? <Check /> : <Copy />}
-              {copied ? "Copiado" : "Copiar texto"}
+          <div className="flex flex-wrap gap-2">
+            {tab === "etp" ? (
+              <Button variant="outline" size="sm" onClick={copy}>
+                {copied ? <Check /> : <Copy />}
+                {copied ? "Copiado" : "Copiar texto"}
+              </Button>
+            ) : (
+              <Button variant="outline" size="sm" onClick={onExportCsv}>
+                <Download />
+                Exportar (.csv)
+              </Button>
+            )}
+            <Button size="sm" onClick={onPrint}>
+              <FileDown />
+              Baixar relatório (PDF)
             </Button>
-          ) : (
-            <Button variant="outline" size="sm" onClick={onExportCsv}>
-              <Download />
-              Exportar (.csv)
-            </Button>
-          )}
+          </div>
         </div>
 
         <TabsContent value="etp">

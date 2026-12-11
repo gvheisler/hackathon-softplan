@@ -209,3 +209,17 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Relatório de pesquisa de preços (impressão / Salvar como PDF). */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 12mm 16mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

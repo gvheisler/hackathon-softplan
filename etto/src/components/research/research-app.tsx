@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { MessageSquare } from "lucide-react";
 
 import { analyzePrices, buildEtpEstimate, buildPriceMap, priceMapToCsv } from "@/core";
@@ -26,6 +27,7 @@ import { SummaryHeader } from "./dashboard/summary-header";
 import { EmptyResult } from "./empty-result";
 import { SearchHome } from "./search-home";
 import { SearchProgress } from "./search-progress";
+import { PriceReport } from "./report/price-report";
 
 type View = "home" | "loading" | "dash" | "empty";
 
@@ -312,6 +314,24 @@ export function ResearchApp() {
     setRegion(null);
   }
 
+  // Data do relatório: definida na hora de imprimir (botão ou Ctrl+P), nunca no render.
+  const [geradoEm, setGeradoEm] = useState<Date | null>(null);
+  useEffect(() => {
+    const antes = () => flushSync(() => setGeradoEm(new Date()));
+    window.addEventListener("beforeprint", antes);
+    return () => window.removeEventListener("beforeprint", antes);
+  }, []);
+
+  /** Relatório em PDF via "Salvar como PDF" do navegador; o título vira o nome do arquivo. */
+  function printReport() {
+    if (!dataset) return;
+    flushSync(() => setGeradoEm(new Date()));
+    const titulo = document.title;
+    document.title = `relatorio-pesquisa-precos-${slug(dataset.titulo)}`;
+    window.print();
+    document.title = titulo;
+  }
+
   function exportCsv() {
     if (!dataset) return;
     downloadText(`mapa-de-precos-${slug(dataset.titulo)}.csv`, priceMapToCsv(rows), "text/csv");
@@ -334,65 +354,79 @@ export function ResearchApp() {
   ];
 
   return (
-    <div className="flex min-h-dvh flex-col bg-secondary lg:h-dvh lg:overflow-hidden">
-      <AppHeader
-        onNewSearch={view === "home" ? undefined : reset}
-        fonte={view === "dash" ? fonte : null}
-      />
+    <>
+      <div className="flex min-h-dvh flex-col bg-secondary lg:h-dvh lg:overflow-hidden print:hidden">
+        <AppHeader
+          onNewSearch={view === "home" ? undefined : reset}
+          fonte={view === "dash" ? fonte : null}
+        />
 
-      {view === "home" ? <SearchHome onSearch={start} /> : null}
-      {view === "loading" ? (
-        <SearchProgress query={query} phases={phasesFor(findDataset(query))} phase={phase} />
-      ) : null}
-      {view === "empty" ? <EmptyResult query={query} onSearch={start} /> : null}
+        {view === "home" ? <SearchHome onSearch={start} /> : null}
+        {view === "loading" ? (
+          <SearchProgress query={query} phases={phasesFor(findDataset(query))} phase={phase} />
+        ) : null}
+        {view === "empty" ? <EmptyResult query={query} onSearch={start} /> : null}
 
-      {view === "dash" && dataset && analysis ? (
-        <div className="flex flex-1 flex-col lg:min-h-0 lg:flex-row">
-          <main className="min-w-0 flex-1 lg:overflow-y-auto">
-            <div className="mx-auto flex max-w-[1240px] animate-fade-up flex-col gap-5 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
-              <SummaryHeader
-                dataset={dataset}
-                analysis={analysis}
-                region={region}
-                onClearRegion={clearRegion}
-                onGenerateEtp={() => focusDocument("etp")}
-                onExportCsv={exportCsv}
-              />
-              <KpiGrid analysis={analysis} />
-              <PriceDistribution fontes={dataset.fontes} analysis={analysis} status={status} />
-              <SourcesTable fontes={dataset.fontes} status={status} onToggle={toggle} />
-              <DocumentPanel
-                ref={docRef}
-                tab={tab}
-                onTabChange={setTab}
-                etp={etp}
-                rows={rows}
-                onExportCsv={exportCsv}
-              />
-            </div>
-            {/* Mobile: atalho para o chat; sticky dentro do <main>, some ao chegar no painel. */}
-            <div className="pointer-events-none sticky bottom-4 flex justify-end px-4 pb-4 lg:hidden">
-              <a
-                href="#assistente"
-                className="pointer-events-auto flex h-12 items-center gap-2 rounded-full bg-navy pr-5 pl-4 text-sm font-bold text-white shadow-[0_12px_28px_-8px_rgb(11_31_58/0.5)]"
-              >
-                <MessageSquare className="size-[18px]" />
-                Assistente
-              </a>
-            </div>
-          </main>
-          <ChatPanel
-            mode={chatMode}
-            messages={messages}
-            typing={typing}
-            hints={hints}
-            undoableId={undoableId}
-            onSend={send}
-            onUndo={undoFilter}
-            onOpenTab={focusDocument}
-          />
-        </div>
+        {view === "dash" && dataset && analysis ? (
+          <div className="flex flex-1 flex-col lg:min-h-0 lg:flex-row">
+            <main className="min-w-0 flex-1 lg:overflow-y-auto">
+              <div className="mx-auto flex max-w-[1240px] animate-fade-up flex-col gap-5 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+                <SummaryHeader
+                  dataset={dataset}
+                  analysis={analysis}
+                  region={region}
+                  onClearRegion={clearRegion}
+                  onGenerateEtp={() => focusDocument("etp")}
+                  onExportCsv={exportCsv}
+                />
+                <KpiGrid analysis={analysis} />
+                <PriceDistribution fontes={dataset.fontes} analysis={analysis} status={status} />
+                <SourcesTable fontes={dataset.fontes} status={status} onToggle={toggle} />
+                <DocumentPanel
+                  ref={docRef}
+                  tab={tab}
+                  onTabChange={setTab}
+                  etp={etp}
+                  rows={rows}
+                  onExportCsv={exportCsv}
+                  onPrint={printReport}
+                />
+              </div>
+              {/* Mobile: atalho para o chat; sticky dentro do <main>, some ao chegar no painel. */}
+              <div className="pointer-events-none sticky bottom-4 flex justify-end px-4 pb-4 lg:hidden">
+                <a
+                  href="#assistente"
+                  className="pointer-events-auto flex h-12 items-center gap-2 rounded-full bg-navy pr-5 pl-4 text-sm font-bold text-white shadow-[0_12px_28px_-8px_rgb(11_31_58/0.5)]"
+                >
+                  <MessageSquare className="size-[18px]" />
+                  Assistente
+                </a>
+              </div>
+            </main>
+            <ChatPanel
+              mode={chatMode}
+              messages={messages}
+              typing={typing}
+              hints={hints}
+              undoableId={undoableId}
+              onSend={send}
+              onUndo={undoFilter}
+              onOpenTab={focusDocument}
+            />
+          </div>
+        ) : null}
+      </div>
+      {view === "dash" && dataset && analysis && geradoEm ? (
+        <PriceReport
+          dataset={dataset}
+          analysis={analysis}
+          etp={etp}
+          consulta={query}
+          regiao={region}
+          ilustrativo={fonte === "ilustrativo"}
+          geradoEm={geradoEm}
+        />
       ) : null}
-    </div>
+    </>
   );
 }
