@@ -7,13 +7,14 @@ Projeto do hackathon Softplan.
 ## Estrutura
 
 ```
-etto/   Next.js 16: páginas, componentes, rotas /api (front e back no mesmo app)
+etto/           Next.js 16: páginas, componentes, rotas /api (front e back no mesmo app)
+revisa-preco/   agente Python (Claude + ferramentas de preço e normas) servido por FastAPI; atende a tela /revisar
 ```
 
 Dentro de `etto/src`:
 
 ```
-app/                 rotas (/, /pesquisa) e design system (globals.css)
+app/                 rotas (/, /pesquisa, /revisar) e design system (globals.css)
 components/ui/       componentes base no padrão shadcn (Button, Badge, Card, Accordion, Tabs, Checkbox, Input)
 components/landing/  seções da página inicial
 components/research/ protótipo /pesquisa: busca, carregamento, dashboard e chat
@@ -26,7 +27,8 @@ core/                regra de negócio em TypeScript puro, sem dependência do N
                      parser de spec de computador, equivalência, janela de 12 meses
 server/              backend (Node, sem Next): base SQLite, cliente do PNCP, coleta,
                      pesquisa (cache-aside) e o loop do chat com Claude
-app/api/             rotas /api/pesquisa, /api/chat e /api/coleta
+app/api/             rotas /api/pesquisa, /api/chat, /api/coleta e /api/revisar
+components/revisar/  tela /revisar (revisão do preço de referência pelo agente Python)
 ```
 
 Fora de `src`: `prompts/system.md` (system prompt do chat), `data/seed/` (base inicial versionada), `scripts/coletar.ts` (refresh manual).
@@ -86,11 +88,39 @@ A base sobe sozinha na primeira consulta a partir de `data/seed/precos-pncp.json
 
 `/api/chat` usa o Claude (`ANTHROPIC_MODEL`, padrão `claude-sonnet-5-5`) com as tools de `src/server/chat/tools.ts`: `pesquisar_precos`, `analisar_pesquisa_atual` e as ações na tela `desconsiderar_precos`, `restaurar_precos`, `abrir_documento`. O modelo nunca calcula: os números vêm das tools. O system prompt fica em `etto/prompts/system.md` (placeholder; os comentários HTML não vão para o modelo). Variáveis em `etto/.env.example`.
 
+## Revisão do preço de referência (`/revisar`)
+
+A tela `/revisar` recebe o item e o preço de referência que o servidor já tem. Ela pergunta ao agente Python em `revisa-preco/` se esse preço está no mercado e mostra:
+
+- a classificação: acima, abaixo, coerente ou dados insuficientes;
+- a mediana, a faixa Q1 a Q3 e os limites do IQR;
+- as compras similares, com prioridade para SC;
+- a resposta do agente, com a base legal e a seção "O que revisar";
+- um chat para perguntas de acompanhamento.
+
+```
+/revisar ──► POST /api/revisar (Next, só repassa) ──► POST {REVISA_PRECO_URL}/responder (FastAPI)
+                                                     └─► agente.responder: Claude + buscar_precos / buscar_normas
+```
+
+Para rodar local, suba o serviço (detalhes em `revisa-preco/README.md`):
+
+```bash
+cd revisa-preco && .venv/bin/uvicorn api:app --port 8000
+```
+
+Depois, defina `REVISA_PRECO_URL=http://localhost:8000` em `etto/.env.local`. Sem essa variável, `/api/revisar` responde 503 e a tela mostra o aviso.
+
+| Rota                | O que faz                                                                                   |
+| ------------------- | ------------------------------------------------------------------------------------------- |
+| `POST /api/revisar` | `{ pergunta, historico: [{ role, text }] }` → resposta do agente (texto, dashboard, fontes) |
+
 ## Deploy na Vercel
 
 1. vercel.com/new → importar este repositório.
 2. **Root Directory: `etto`**.
 3. Deploy.
+4. Para a tela `/revisar`: suba `revisa-preco/` em outro host (ver o `Dockerfile` dele). Depois, defina `REVISA_PRECO_URL` e `REVISA_PRECO_TOKEN` nas variáveis do projeto.
 
 As funções rodam em São Paulo (`gru1`, em `etto/vercel.json`), perto do PNCP.
 

@@ -1,9 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { ArrowRight, Search } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { siteConfig } from "@/config/site";
 import { SUGGESTIONS } from "@/lib/research/datasets";
 
 export function SearchHome({ onSearch }: { onSearch: (query: string) => void }) {
@@ -74,6 +76,12 @@ export function SearchHome({ onSearch }: { onSearch: (query: string) => void }) 
         <p className="text-center text-[13px] text-muted-foreground">
           Fonte: PNCP · contratações dos últimos 12 meses · Lei nº 14.133/2021, art. 23, §1º, II
         </p>
+        <Link
+          href={siteConfig.revisarHref}
+          className="text-center text-sm font-semibold text-navy underline decoration-gold-500 decoration-2 underline-offset-4 hover:decoration-navy"
+        >
+          Já tem o preço de referência? Revise antes de publicar o edital
+        </Link>
       </div>
     </main>
   );

@@ -8,8 +8,11 @@ import { Logo } from "@/components/landing/logo";
 export function AppHeader({
   onNewSearch,
   fonte,
+  novaLabel = "Nova pesquisa",
 }: {
   onNewSearch?: () => void;
+  /** Texto do botão de recomeçar. */
+  novaLabel?: string;
   /** Origem dos dados da pesquisa aberta. */
   fonte?: "pncp" | "ilustrativo" | null;
 }) {
@@ -29,7 +32,7 @@ export function AppHeader({
           {onNewSearch ? (
             <Button variant="outline" size="sm" onClick={onNewSearch}>
               <Plus />
-              Nova pesquisa
+              {novaLabel}
             </Button>
           ) : null}
         </div>

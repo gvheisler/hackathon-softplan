@@ -1,0 +1,13 @@
+requests
+pandas
+numpy
+scikit-learn
+streamlit
+plotly
+anthropic
+python-dotenv
+pytest
+hypothesis
+fastapi
+uvicorn[standard]
+httpx
