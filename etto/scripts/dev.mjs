@@ -34,7 +34,8 @@ const env = {
   ...lerEnv(path.join(agente, ".env")),
   ...lerEnv(path.join(etto, ".env")),
   ...lerEnv(path.join(etto, ".env.local")),
-  ...process.env,
+  // variável vazia no shell (ex.: `export ANTHROPIC_API_KEY=`) não pode apagar a do arquivo
+  ...Object.fromEntries(Object.entries(process.env).filter(([, v]) => v)),
 };
 if (!env.ANTHROPIC_API_KEY && env.LLM_API_KEY) env.ANTHROPIC_API_KEY = env.LLM_API_KEY;
 console.log(
