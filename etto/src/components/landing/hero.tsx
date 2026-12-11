@@ -57,9 +57,9 @@ export function Hero() {
           className="max-w-[680px] animate-fade-up text-[17px] leading-relaxed text-pretty text-foreground/75 md:text-[19px]"
           style={{ animationDelay: "160ms" }}
         >
-          Informe o item a ser contratado. O PreçoCerto reúne contratações similares de outros
-          órgãos públicos, calcula a estimativa com critério documentado e prepara a seção de
-          estimativa de valor do ETP, com todas as fontes citadas.
+          Informe o item a ser contratado. O Etto reúne contratações similares de outros órgãos
+          públicos, calcula a estimativa com critério documentado e prepara a seção de estimativa de
+          valor do ETP, com todas as fontes citadas.
         </p>
 
         <div

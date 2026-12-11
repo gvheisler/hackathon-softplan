@@ -38,7 +38,7 @@ export function Comparison() {
 
           <div className="reveal rounded-3xl border-2 border-primary bg-gold-50 p-7 shadow-[0_24px_48px_-24px_rgb(166_124_0/0.45)]">
             <h3 className="text-sm font-extrabold tracking-[0.06em] text-accent-foreground uppercase">
-              Com o PreçoCerto
+              Com o Etto
             </h3>
             <ul className="mt-5 flex flex-col gap-3.5">
               {comparison.after.map((item) => (
