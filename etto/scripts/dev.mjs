@@ -68,11 +68,17 @@ console.log(
 const porta = env.REVISA_PRECO_PORT || "8000";
 const filhos = [];
 
+const achados = [];
 function pythonDoSistema() {
-  for (const cmd of win ? ["py", "python", "python3"] : ["python3", "python"]) {
+  const candidatos = win
+    ? ["py", "python", "python3"]
+    : ["python3.13", "python3.12", "python3.11", "python3", "python"];
+  for (const cmd of candidatos) {
     const r = spawnSync(cmd, ["--version"], { encoding: "utf8" });
     const v = `${r.stdout}${r.stderr}`.match(/Python (\d+)\.(\d+)/);
-    if (r.status === 0 && v && (+v[1] > 3 || (+v[1] === 3 && +v[2] >= 12))) return cmd;
+    if (r.status !== 0 || !v) continue;
+    achados.push(`${cmd} ${v[1]}.${v[2]}`);
+    if (+v[1] > 3 || (+v[1] === 3 && +v[2] >= 11)) return cmd;
   }
   return null;
 }
@@ -83,7 +89,7 @@ function prepararAgente() {
   const sistema = pythonDoSistema();
   if (!sistema) {
     console.warn(
-      "[agente] Python 3.12+ não encontrado: /revisar fica indisponível (o resto funciona).",
+      `[agente] Python 3.11+ não encontrado (${achados.join(", ") || "nenhum Python no PATH"}): /revisar fica indisponível. Instale com: winget install -e --id Python.Python.3.12 e abra um terminal novo.`,
     );
     return false;
   }
