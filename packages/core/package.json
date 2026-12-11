@@ -1,0 +1,18 @@
+{
+  "name": "@precocerto/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Regras de negócio do PreçoCerto: consulta ao PNCP, análise estatística e texto do ETP. Sem dependência de framework.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  }
+}
