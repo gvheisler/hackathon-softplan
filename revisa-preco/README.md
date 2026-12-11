@@ -11,7 +11,7 @@ No painel Eto, o agente atende a tela **`/revisar`**. O painel chama `POST /resp
 
 ## Configuração
 
-Requer Python 3.12 ou mais novo.
+Requer Python 3.11 ou mais novo.
 
 ```bash
 cd revisa-preco

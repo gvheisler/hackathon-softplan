@@ -37,7 +37,7 @@ Fora de `src`: `prompts/system.md` (system prompt do chat), `data/seed/` (base i
 
 ## Rodando local
 
-Requer Node.js 22.18+ (`node:sqlite` e TypeScript nativo nos testes e scripts) e Python 3.12+ (agente de `/revisar`).
+Requer Node.js 22.18+ (`node:sqlite` e TypeScript nativo nos testes e scripts) e Python 3.11+ (agente de `/revisar`).
 
 ```bash
 cd etto

@@ -25,7 +25,11 @@ const erro = (mensagem: string, status: number) =>
  */
 export async function POST(request: NextRequest) {
   const base = process.env.REVISA_PRECO_URL?.trim().replace(/\/+$/, "");
-  if (!base) return erro("Serviço de revisão de preço não configurado (REVISA_PRECO_URL).", 503);
+  if (!base)
+    return erro(
+      "O agente de revisão não está rodando. Veja as linhas [agente] no terminal do npm run dev (normalmente falta Python 3.11+).",
+      503,
+    );
 
   let corpo: Corpo;
   try {
