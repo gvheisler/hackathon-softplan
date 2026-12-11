@@ -1,4 +1,4 @@
-"""API HTTP do agente Revisa Preço, consumida pelo painel Etto (rota /revisar).
+"""API HTTP do agente Revisa Preço, consumida pelo painel Eto (rota /revisar).
 
 Expõe `agente.responder` sem mudar o agente: mesmo prompt, mesmas ferramentas
 (`buscar_precos` e `buscar_normas`), mesma guarda de números.

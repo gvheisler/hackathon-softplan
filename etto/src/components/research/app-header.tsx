@@ -20,7 +20,7 @@ export function AppHeader({
     <header className="shrink-0 border-b border-border bg-background">
       <div className="h-1 bg-primary" />
       <div className="flex h-16 items-center justify-between gap-3 px-4 sm:px-6">
-        <Link href="/" aria-label="Etto, página inicial" className="rounded-full">
+        <Link href="/" aria-label="Eto, página inicial" className="rounded-full">
           <Logo />
         </Link>
         <div className="flex items-center gap-2">

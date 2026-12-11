@@ -19,7 +19,7 @@ export function SiteHeader() {
         aria-label="Principal"
         className="mx-auto flex h-[68px] max-w-[1160px] items-center justify-between gap-4 px-5 md:px-6"
       >
-        <Link href="/" aria-label="Etto, página inicial" className="rounded-full">
+        <Link href="/" aria-label="Eto, página inicial" className="rounded-full">
           <Logo />
         </Link>
         <div className="flex items-center gap-1 md:gap-2">

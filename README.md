@@ -1,4 +1,4 @@
-# Etto
+# Eto
 
 Pesquisa de preços para o ETP com dados oficiais do PNCP (Lei nº 14.133/2021, art. 23, §1º, II; IN SEGES nº 65/2021).
 
