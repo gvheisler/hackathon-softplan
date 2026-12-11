@@ -1,0 +1,211 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/*
+ * Design system PreçoCerto
+ * Paleta clara inspirada em serviços públicos (navy + dourado), sem marca de terceiros.
+ * Formas arredondadas: botões, campos, chips e badges em pílula; cards com raio grande.
+ */
+
+:root {
+  --radius: 1.5rem;
+
+  --background: #ffffff;
+  --foreground: #0b1f3a;
+
+  --card: #ffffff;
+  --card-foreground: #0b1f3a;
+  --popover: #ffffff;
+  --popover-foreground: #0b1f3a;
+
+  --primary: #ffcd07;
+  --primary-hover: #ffd83d;
+  --primary-foreground: #0b1f3a;
+
+  --secondary: #f8f7f2;
+  --secondary-foreground: #0b1f3a;
+
+  --muted: #f8f7f2;
+  --muted-foreground: #4b5563;
+
+  --accent: #fff4cc;
+  --accent-foreground: #6b5200;
+
+  --destructive: #b42318;
+  --destructive-soft: #fee4e2;
+  --success: #05603a;
+  --success-soft: #ecfdf3;
+
+  --border: #ece8da;
+  --input: #d6d0bc;
+  --ring: #0b1f3a;
+
+  --navy: #0b1f3a;
+  --gold-50: #fffbea;
+  --gold-100: #fff4cc;
+  --gold-300: #f5d96b;
+  --gold-500: #ffcd07;
+  --gold-600: #e0a800;
+  --gold-700: #a67c00;
+  --gold-900: #6b5200;
+  --link: #1351b4;
+  --sand: #f1eee3;
+}
+
+@theme inline {
+  --font-sans: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-soft: var(--destructive-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-navy: var(--navy);
+  --color-gold-50: var(--gold-50);
+  --color-gold-100: var(--gold-100);
+  --color-gold-300: var(--gold-300);
+  --color-gold-500: var(--gold-500);
+  --color-gold-600: var(--gold-600);
+  --color-gold-700: var(--gold-700);
+  --color-gold-900: var(--gold-900);
+  --color-link: var(--link);
+  --color-sand: var(--sand);
+
+  --radius-sm: calc(var(--radius) - 12px);
+  --radius-md: calc(var(--radius) - 8px);
+  --radius-lg: calc(var(--radius) - 4px);
+  --radius-xl: var(--radius);
+  --radius-2xl: calc(var(--radius) + 4px);
+  --radius-3xl: calc(var(--radius) + 12px);
+
+  --animate-fade-up: fade-up 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-fade-down: fade-down 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-soft-pulse: soft-pulse 1.6s ease-in-out infinite;
+  --animate-skeleton: skeleton 1.2s ease-in-out infinite;
+  --animate-glow: glow 6s ease-in-out infinite;
+  --animate-draw: draw 1.1s 0.6s cubic-bezier(0.6, 0.1, 0.2, 1) both;
+  --animate-progress: progress 5s linear both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes fade-down {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes soft-pulse {
+    50% {
+      opacity: 0.3;
+    }
+  }
+  @keyframes skeleton {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.45;
+    }
+  }
+  @keyframes glow {
+    0%,
+    100% {
+      opacity: 0.6;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+  @keyframes draw {
+    from {
+      stroke-dashoffset: 420;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  ::selection {
+    background: var(--gold-100);
+  }
+}
+
+@layer components {
+  /* Entrada ao rolar a página (progressive enhancement: sem suporte, aparece direto). */
+  .reveal {
+    animation: fade-up 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation-timeline: view();
+      animation-range: entry 0% cover 22%;
+    }
+  }
+
+  /* Pontilhado dourado usado nos fundos. */
+  .dot-grid {
+    background-image: radial-gradient(rgb(166 124 0 / 0.22) 1.2px, transparent 1.5px);
+    background-size: 22px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
