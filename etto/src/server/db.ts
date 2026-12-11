@@ -51,10 +51,10 @@ CREATE INDEX IF NOT EXISTS ix_coletas_cat ON coletas (categoria, iniciada_em);
 `;
 
 export function caminhoPadraoDb(): string {
-  if (process.env.PRECOCERTO_DB) return path.resolve(process.env.PRECOCERTO_DB);
+  if (process.env.ETTO_DB) return path.resolve(process.env.ETTO_DB);
   // Em serverless só /tmp é gravável (e efêmero): serve para demo, não para produção.
-  if (process.env.VERCEL) return "/tmp/precocerto.sqlite";
-  return path.resolve(process.cwd(), "data", "precocerto.sqlite");
+  if (process.env.VERCEL) return "/tmp/etto.sqlite";
+  return path.resolve(process.cwd(), "data", "etto.sqlite");
 }
 
 export function abrirDb(arquivo: string = caminhoPadraoDb()): DatabaseSync {
@@ -65,10 +65,10 @@ export function abrirDb(arquivo: string = caminhoPadraoDb()): DatabaseSync {
   return db;
 }
 
-const globalDb = globalThis as unknown as { __precocertoDb?: DatabaseSync };
+const globalDb = globalThis as unknown as { __ettoDb?: DatabaseSync };
 
 /** Conexão única por processo (sobrevive ao HMR do `next dev`). */
 export function db(): DatabaseSync {
-  globalDb.__precocertoDb ??= abrirDb();
-  return globalDb.__precocertoDb;
+  globalDb.__ettoDb ??= abrirDb();
+  return globalDb.__ettoDb;
 }

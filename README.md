@@ -1,4 +1,4 @@
-# PreçoCerto
+# Etto
 
 Pesquisa de preços para o ETP com dados oficiais do PNCP (Lei nº 14.133/2021, art. 23, §1º, II; IN SEGES nº 65/2021).
 
@@ -7,11 +7,10 @@ Projeto do hackathon Softplan.
 ## Estrutura
 
 ```
-frontend/   Next.js 16: páginas, componentes, rotas /api e regra de negócio (src/core)
-backend/    reservado (vazio por enquanto)
+etto/   Next.js 16: páginas, componentes, rotas /api (front e back no mesmo app)
 ```
 
-Dentro de `frontend/src`:
+Dentro de `etto/src`:
 
 ```
 app/                 rotas (/, /pesquisa) e design system (globals.css)
@@ -32,29 +31,29 @@ app/api/             rotas /api/pesquisa, /api/chat e /api/coleta
 
 Fora de `src`: `prompts/system.md` (system prompt do chat), `data/seed/` (base inicial versionada), `scripts/coletar.ts` (refresh manual).
 
-`src/core` não importa nada do Next: pode ser movido para `backend/` sem alterações quando houver um serviço próprio.
+`src/core` e `src/server` não importam nada do Next: dá para extrair para um serviço próprio sem alterações.
 
 ## Rodando local
 
 Requer Node.js 22.18+ (`node:sqlite` e TypeScript nativo nos testes e scripts).
 
 ```bash
-cd frontend
+cd etto
 npm install
 npm run dev
 ```
 
 Abra http://localhost:3000.
 
-| Script (em `frontend/`) | O que faz                                       |
-| ----------------------- | ----------------------------------------------- |
-| `npm run dev`           | servidor de desenvolvimento                     |
-| `npm run build`         | build de produção                               |
-| `npm test`              | testes de `src/core` e `src/server` (node:test) |
-| `npm run coleta`        | refresh da base a partir do PNCP                |
-| `npm run typecheck`     | TypeScript                                      |
-| `npm run lint`          | ESLint                                          |
-| `npm run format`        | Prettier                                        |
+| Script (em `etto/`) | O que faz                                       |
+| ------------------- | ----------------------------------------------- |
+| `npm run dev`       | servidor de desenvolvimento                     |
+| `npm run build`     | build de produção                               |
+| `npm test`          | testes de `src/core` e `src/server` (node:test) |
+| `npm run coleta`    | refresh da base a partir do PNCP                |
+| `npm run typecheck` | TypeScript                                      |
+| `npm run lint`      | ESLint                                          |
+| `npm run format`    | Prettier                                        |
 
 ## Backend de preços
 
@@ -85,26 +84,26 @@ A base sobe sozinha na primeira consulta a partir de `data/seed/precos-pncp.json
 
 ### Chat
 
-`/api/chat` usa o Claude (`ANTHROPIC_MODEL`, padrão `claude-sonnet-5-5`) com as tools de `src/server/chat/tools.ts`: `pesquisar_precos`, `analisar_pesquisa_atual` e as ações na tela `desconsiderar_precos`, `restaurar_precos`, `abrir_documento`. O modelo nunca calcula: os números vêm das tools. O system prompt fica em `frontend/prompts/system.md` (placeholder; os comentários HTML não vão para o modelo). Variáveis em `frontend/.env.example`.
+`/api/chat` usa o Claude (`ANTHROPIC_MODEL`, padrão `claude-sonnet-5-5`) com as tools de `src/server/chat/tools.ts`: `pesquisar_precos`, `analisar_pesquisa_atual` e as ações na tela `desconsiderar_precos`, `restaurar_precos`, `abrir_documento`. O modelo nunca calcula: os números vêm das tools. O system prompt fica em `etto/prompts/system.md` (placeholder; os comentários HTML não vão para o modelo). Variáveis em `etto/.env.example`.
 
 ## Deploy na Vercel
 
 1. vercel.com/new → importar este repositório.
-2. **Root Directory: `frontend`**.
+2. **Root Directory: `etto`**.
 3. Deploy.
 
-As funções rodam em São Paulo (`gru1`, em `frontend/vercel.json`), perto do PNCP.
+As funções rodam em São Paulo (`gru1`, em `etto/vercel.json`), perto do PNCP.
 
 ## Design system
 
-- Paleta clara navy (`#0B1F3A`) + dourado (`#FFCD07`), em variáveis CSS (`frontend/src/app/globals.css`).
+- Paleta clara navy (`#0B1F3A`) + dourado (`#FFCD07`), em variáveis CSS (`etto/src/app/globals.css`).
 - Formas arredondadas: botões, campos, chips e badges em pílula (`rounded-full`); cards com raio grande.
 - Fonte Public Sans (via `next/font`). Animações respeitam `prefers-reduced-motion`.
 
-Para adicionar componentes do shadcn: `cd frontend && npx shadcn@latest add <componente>`.
+Para adicionar componentes do shadcn: `cd etto && npx shadcn@latest add <componente>`.
 
 ## Pendências de conteúdo
 
-- `frontend/src/config/site.ts`: nomes do time e resumo do caso real.
+- `etto/src/config/site.ts`: resumo do caso real.
 - `/pesquisa`: busca e chat ligados nas rotas reais; se a API falhar, a busca cai nos dados ilustrativos e o chat no assistente simulado.
 - Próximos passos: system prompt final, tool `consultar_norma`, servidor MCP (stdio) reaproveitando `src/server`, cron diário de `/api/coleta`.

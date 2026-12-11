@@ -26,7 +26,7 @@ async function getJson<T>(url: string, signal?: AbortSignal): Promise<T | null> 
     try {
       const timeout = AbortSignal.timeout(TIMEOUT_MS);
       const r = await fetch(url, {
-        headers: { accept: "application/json", "user-agent": "precocerto/0.1" },
+        headers: { accept: "application/json", "user-agent": "etto/0.1" },
         signal: signal ? AbortSignal.any([signal, timeout]) : timeout,
         cache: "no-store",
       });
