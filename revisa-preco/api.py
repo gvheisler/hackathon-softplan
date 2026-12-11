@@ -110,3 +110,21 @@ def responder(corpo: Pergunta, authorization: str | None = Header(default=None))
     historico = [m.model_dump() for m in corpo.historico]
     resposta = agente.responder(corpo.pergunta, historico)
     return JSONResponse(corpo_resposta(resposta), status_code=_status(resposta["erro"]))
+
+
+class ChamadaFerramenta(BaseModel):
+    entrada: dict[str, Any] = Field(default_factory=dict)
+
+
+@app.post("/ferramentas/{nome}")
+def ferramenta(nome: str, corpo: ChamadaFerramenta,
+               authorization: str | None = Header(default=None)) -> dict[str, Any]:
+    """Executa uma ferramenta do agente sem passar pelo LLM.
+
+    Usado pelo chat do painel (/api/chat), que tem o próprio loop com o Claude e
+    chama `buscar_normas` daqui. Erros de entrada voltam no corpo, no campo "erro".
+    """
+    _autorizar(authorization)
+    if nome not in agente.FERRAMENTAS:
+        raise HTTPException(status_code=404, detail=f"ferramenta desconhecida: {nome}")
+    return agente.despachar(nome, corpo.entrada)

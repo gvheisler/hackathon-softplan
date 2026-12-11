@@ -102,3 +102,19 @@ def test_token_exigido_quando_definido(http, configurado, usar_cliente, monkeypa
 def test_historico_com_papel_invalido_e_recusado(http, configurado):
     r = http.post("/responder", json={"pergunta": "oi", "historico": [{"role": "system", "content": "x"}]})
     assert r.status_code == 422
+
+
+def test_ferramenta_buscar_normas_sem_llm(http, monkeypatch):
+    monkeypatch.delenv("REVISA_PRECO_TOKEN", raising=False)
+    r = http.post("/ferramentas/buscar_normas", json={"entrada": {"pergunta": "pesquisa de preços art. 23"}})
+    assert r.status_code == 200
+    corpo = r.json()
+    assert corpo["ferramenta"] == "buscar_normas"
+    assert "erro" not in corpo and corpo["n_trechos"] > 0
+
+
+def test_ferramenta_desconhecida_e_token(http, monkeypatch):
+    monkeypatch.delenv("REVISA_PRECO_TOKEN", raising=False)
+    assert http.post("/ferramentas/apagar_tudo", json={"entrada": {}}).status_code == 404
+    monkeypatch.setenv("REVISA_PRECO_TOKEN", "segredo")
+    assert http.post("/ferramentas/buscar_normas", json={"entrada": {"pergunta": "x"}}).status_code == 401
