@@ -17,8 +17,10 @@ const marcador = path.join(venv, ".instalado");
 function lerEnv(arquivo) {
   if (!existsSync(arquivo)) return {};
   const out = {};
-  for (const linha of readFileSync(arquivo, "utf8").split(/\r?\n/)) {
-    const m = linha.match(/^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
+  for (const linha of readFileSync(arquivo, "utf8")
+    .replace(/^\uFEFF/, "")
+    .split(/\r?\n/)) {
+    const m = linha.match(/^\s*(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
     if (!m) continue;
     let v = m[2];
     if (/^(["']).*\1$/.test(v)) v = v.slice(1, -1);
@@ -29,10 +31,17 @@ function lerEnv(arquivo) {
 }
 
 const env = {
+  ...lerEnv(path.join(agente, ".env")),
   ...lerEnv(path.join(etto, ".env")),
   ...lerEnv(path.join(etto, ".env.local")),
   ...process.env,
 };
+if (!env.ANTHROPIC_API_KEY && env.LLM_API_KEY) env.ANTHROPIC_API_KEY = env.LLM_API_KEY;
+console.log(
+  env.ANTHROPIC_API_KEY
+    ? `[eto] chave Anthropic encontrada (${env.ANTHROPIC_API_KEY.slice(0, 10)}...): chat com IA ligado.`
+    : "[eto] SEM chave Anthropic: crie etto/.env.local com ANTHROPIC_API_KEY=sk-ant-... e reinicie.",
+);
 const porta = env.REVISA_PRECO_PORT || "8000";
 const filhos = [];
 
@@ -119,6 +128,8 @@ const next = spawn(process.execPath, [nextBin, "dev", ...process.argv.slice(2)],
   stdio: "inherit",
   env: {
     ...process.env,
+    ...(env.ANTHROPIC_API_KEY ? { ANTHROPIC_API_KEY: env.ANTHROPIC_API_KEY } : {}),
+    ...(env.ANTHROPIC_MODEL ? { ANTHROPIC_MODEL: env.ANTHROPIC_MODEL } : {}),
     ...(temAgente && !env.REVISA_PRECO_URL
       ? { REVISA_PRECO_URL: `http://localhost:${porta}` }
       : {}),
